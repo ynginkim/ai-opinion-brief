@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>agi-tracker · 오늘의 브리프</title>
+  <link rel="stylesheet" href="../styles.css" />
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand"><a href="../">agi-<span>tracker</span></a></div>
+      <div class="meta-top">2026.11.28 · 서울 06:00</div>
+    </header>
+
+    <nav class="tabs" aria-label="주요 메뉴">
+      <a class="tab on" href="../">오늘의 브리프</a>
+      <a class="tab" href="../timeline.html">타임라인</a>
+    </nav>
+
+    <div class="tldr">
+      <strong>TODAY TLDR</strong>
+      마이클 닐슨이 유명한 딥러닝 입문서를 내리고 “프론티어 랩에서 일하지 말라”는 글을 올렸다. 테렌스 타오는 Hard Fork에서 지금 AI가 통찰 없이 답만 준다고 말했다. Dwarkesh 팟캐스트에선 Kokotajlo와 Erdil이 초지능 시기를 두고 마주 앉았는데, 생각보다 많이 동의했다. SemiAnalysis는 에이전트 추론 이익률에서 Trainium3가 GB300을 앞섰다고 분석했다.
+    </div>
+
+    <div class="nav-dates">
+      <a href="../">오늘</a>
+      <span class="on">11/28</span>
+      <a href="2026-11-27.html">11/27</a>
+      <a href="2026-11-26.html">11/26</a>
+      <a href="2026-11-25.html">11/25</a>
+      <a href="2026-11-24.html">11/24</a>
+      <a class="nav-all" href="../archive.html">전체 브리프 →</a>
+    </div>
+
+    <article class="item">
+      <div class="who">Michael Nielsen</div>
+      <h2 class="title">
+        <a href="articles-2026-11-28/nielsen-book-down.html">마이클 닐슨, 딥러닝 입문서를 내렸다 “프론티어 랩에 가지 마라”</a>
+        <span class="domain">(neuralnetworksanddeeplearning.com)</span>
+        <a class="ext-link" href="https://neuralnetworksanddeeplearning.com/" target="_blank" rel="noopener">원문</a>
+      </h2>
+      <ul class="summary">
+        <li>마이클 닐슨이 2011~2015년에 쓴 무료 온라인 책 『Neural Networks and Deep Learning』을 내렸다.</li>
+        <li>그는 프론티어 랩들의 무모한 경쟁 탓에 AI가 자기 예상보다 훨씬 빨리 왔다고 적었다.</li>
+        <li>책이 있던 자리에는 이유를 담은 글이 올라왔고, 끝에서 그는 프론티어 랩에서 일하지 말라고 썼다.</li>
+      </ul>
+      <div class="why"><em>왜</em> 이 책으로 딥러닝을 배우던 사람은 다른 자료를 찾아야 한다. 랩 밖 유명 연구자가 랩 취업 자체를 말리고 나선 만큼, 안전 논쟁은 더 거칠어질 수 있다.</div>
+    </article>
+    <article class="item">
+      <div class="who">SemiAnalysis · Dylan Patel</div>
+      <h2 class="title">
+        <a href="articles-2026-11-28/semianalysis-trainium3-margin.html">SemiAnalysis “에이전트 추론 이익률, Trainium3가 GB300 앞섰다”</a>
+        <span class="domain">(newsletter.semianalysis.com)</span>
+        <a class="ext-link" href="https://newsletter.semianalysis.com/p/trainium3-inferencex" target="_blank" rel="noopener">원문</a>
+      </h2>
+      <ul class="summary">
+        <li>SemiAnalysis가 AWS Trainium3의 추론 성능과 칩 구조를 뜯어본 긴 분석을 냈다.</li>
+        <li>사용자당 초당 135토큰 속도에서 Trainium3 서버의 이익률은 73.5%로, 2위 GB300(53%)보다 높았다고 계산했다.</li>
+        <li>다만 첫 토큰이 나오기까지 걸리는 시간(TTFT)은 일부 구간에서 아직 GB300에 밀린다.</li>
+      </ul>
+      <div class="why"><em>왜</em> 에이전트를 많이 돌리는 회사라면 추론 견적에 Trainium도 넣어 볼 만하다. 달러당 성능 1위는 여전히 NVIDIA Vera Rubin이다.</div>
+    </article>
+    <article class="item">
+      <div class="who">Varun Mohan · Google Antigravity</div>
+      <h2 class="title">
+        <a href="articles-2026-11-28/antigravity-auto-approvals.html">Antigravity, 자동 모드의 쓸데없는 승인 요청 15% 더 줄였다</a>
+        <span class="domain">(x.com)</span>
+        <a class="ext-link" href="https://x.com/_mohansolo/status/2126383370091556884" target="_blank" rel="noopener">원문</a>
+      </h2>
+      <ul class="summary">
+        <li>Varun Mohan이 추수감사절 다음 날 Google Antigravity 새 버전이 나왔다고 X에 알렸다.</li>
+        <li>자동(Auto) 모드에서 굳이 필요 없는 승인 요청을 15% 더 줄였다.</li>
+        <li>GitHub PR 링크를 채팅에 붙이면 상태·브랜치·댓글을 바로 보여 주는 기능도 들어갔다.</li>
+      </ul>
+      <div class="why"><em>왜</em> Antigravity에 긴 작업을 맡기는 사람은 중간에 확인 버튼을 누를 일이 줄어든다. PR 리뷰를 같은 창에서 이어 가기도 쉬워졌다.</div>
+    </article>
+    <article class="item">
+      <div class="who">Dwarkesh Podcast · Daniel Kokotajlo · Ege Erdil</div>
+      <h2 class="title">
+        <a href="articles-2026-11-28/dwarkesh-kokotajlo-erdil.html">Kokotajlo와 Erdil, 초지능 시기는 갈렸지만 결론은 비슷했다</a>
+        <span class="domain">(dwarkesh.com)</span>
+        <a class="ext-link" href="https://www.dwarkesh.com/p/daniel-kokotajlo-ege-erdil" target="_blank" rel="noopener">원문</a>
+      </h2>
+      <ul class="summary">
+        <li>Dwarkesh Patel이 AI 2027 저자 Daniel Kokotajlo와 Google DeepMind 연구자 Ege Erdil의 대담을 올렸다.</li>
+        <li>Kokotajlo는 2027년에 AI 연구가 완전히 자동화될 가능성이 반보다 조금 높다고 봤고, Erdil은 3년 안 지능 폭발 확률을 10~20%로 잡았다.</li>
+        <li>그래도 Erdil은 20%라도 결과가 나쁘면 대비해야 한다고 말해, 둘은 생각보다 많이 동의했다.</li>
+      </ul>
+      <div class="why"><em>왜</em> 초지능 시기를 두고 고민 중이라면 양쪽 근거를 한 번에 들을 수 있다. 2027년 매출·로봇·게임 예측도 나와 내년에 맞춰 보기 좋다.</div>
+    </article>
+    <article class="item">
+      <div class="who">Hard Fork (NYT) · Max Read · Terence Tao</div>
+      <h2 class="title">
+        <a href="articles-2026-11-28/hardfork-tao-math.html">테렌스 타오 “지금 AI는 통찰 없이 답만 준다”</a>
+        <span class="domain">(nytimes.com)</span>
+        <a class="ext-link" href="https://www.nytimes.com/2026/11/27/podcasts/hardfork-terence-tao.html" target="_blank" rel="noopener">원문</a>
+      </h2>
+      <ul class="summary">
+        <li>NYT 팟캐스트 Hard Fork에서 객원 진행자 Max Read가 테렌스 타오를 인터뷰했다.</li>
+        <li>타오는 지금 AI가 이해와 통찰 없이 답만 준다며, 창문 없는 헬기로 폭포까지 곧장 날아가는 것과 같다고 했다.</li>
+        <li>랩들이 외부 학자와 협업하지 않고, 증명을 동료 심사 없이 공개한다는 점도 짚었다.</li>
+      </ul>
+      <div class="why"><em>왜</em> AI 수학 성과를 볼 때 “풀었다”와 “이해했다”를 나눠 보라는 조언이다. 41분 분량이고 YouTube로도 볼 수 있다.</div>
+    </article>
+    <article class="item">
+      <div class="who">Latent Space · Jeff Barg (Clay)</div>
+      <h2 class="title">
+        <a href="articles-2026-11-28/latent-clay-gtm.html">Clay “4천만 개 회사 전부 걸러도 1,500달러면 된다”</a>
+        <span class="domain">(latent.space)</span>
+        <a class="ext-link" href="https://latent.space/p/how-clay-builds-gtm-agents-jeff-barg-head-of-ai/" target="_blank" rel="noopener">원문</a>
+      </h2>
+      <ul class="summary">
+        <li>Latent Space가 영업·마케팅 데이터 회사 Clay의 AI 책임자 Jeff Barg를 인터뷰했다.</li>
+        <li>Clay DB의 4천만 개 회사를 고객 조건에 맞는지 분류하는 데 약 1,500달러면 된다는 계산을 소개했다.</li>
+        <li>Clay 자체 에이전트와 Claude Code 같은 외부 도구로 쓰는 비율이 이미 50 대 50에 가깝다고 했다.</li>
+      </ul>
+      <div class="why"><em>왜</em> 서비스에 에이전트를 붙이려는 팀이라면 CLI와 외부 에이전트 지원부터 챙길 만하다. 자체 모델 학습은 추론비가 1천만~1억 달러는 넘어야 득이라는 기준도 참고할 만하다.</div>
+    </article>
+
+    <footer>agi-tracker · GeekNews 스타일 · 점수/댓글 없음</footer>
+  </div>
+</body>
+</html>

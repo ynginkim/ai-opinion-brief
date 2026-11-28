@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>이미지 모델보다 코드로 그린 그림이 더 쓸모 있다 — agi-tracker</title>
+  <link rel="stylesheet" href="../styles.css" />
+</head>
+<body>
+  <div class="wrap">
+    <a class="back" href="../">← 피드로</a>
+
+    <div class="article-who">Simon Willison · <span class="article-date">2026-11-29 Seoul</span></div>
+    <h1 class="article-title">이미지 모델보다 코드로 그린 그림이 더 쓸모 있다</h1>
+    <div class="source-line">
+      원문 · <a href="https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/" target="_blank" rel="noopener">Simon Willison 블로그</a> · <a href="https://x.com/simonw/status/2126735062469370191" target="_blank" rel="noopener">Simon Willison X</a>
+    </div>
+
+    <div class="article-body">
+      <h2>한눈에</h2>
+
+      <p>
+        Simon Willison이 11월 28일 블로그에 글을 올렸다. 올해 하반기에 나온 텍스트 모델들이 시각 추론과 디자인을 훨씬 잘하게 됐다는 내용이다.
+      </p>
+
+      <p>
+        이 모델들에게 SVG 같은 코드로 그림을 그려 달라고 하면 쓸 만한 결과가 나온다. 코드로 만든 그림이라 나중에 고치기도 쉽다.
+      </p>
+
+      <h2>직접 해 본 것</h2>
+
+      <p>
+        Willison은 Google AI Studio에서 Gemini 4 Neon에게 카카포(뉴질랜드 앵무새) 보호 프로젝트 포스터를 부탁했다. 먼저 자료를 찾고, 1970년대 그래픽 디자인 느낌으로 SVG를 만들라고 했다.
+      </p>
+
+      <p>
+        몇 번 고쳐 달라고 한 끝에 꽤 괜찮은 포스터가 나왔다. 포스터 속 숫자는 AI Studio가 Google 검색으로 찾았고, 그가 확인해 보니 모두 맞았다.
+      </p>
+
+      <p>
+        그가 꼽은 장점은 모든 요소를 고칠 수 있다는 점이다. SVG 안의 글자를 직접 바꾸거나, Inkscape나 Illustrator로 열어 손볼 수 있다.
+      </p>
+
+      <h2>이미지 모델과 비교하면</h2>
+
+      <p>
+        Nano Banana나 ChatGPT Images 같은 모델은 이미지 편집을 꽤 잘한다. 하지만 확대하면 이상한 부분이 보이고, 글자 모양도 일정하지 않다.
+      </p>
+
+      <p>
+        요소 하나를 집어 원하는 대로 옮기는 식의 조작도 안 된다. 코드로 만든 그림은 이 문제가 없다.
+      </p>
+
+      <p>
+        Willison은 사진 같은 그림에는 여전히 이미지 모델이 맞다고 했다. 대신 설명용 도식, 포스터, UI 부품, 시각화, 게임 에셋에는 코드 쪽이 낫다고 봤다.
+      </p>
+
+      <h2>왜 중요한가</h2>
+
+      <p>
+        그는 OpenAI와 Google에는 좋은 이미지 모델이 있는데 Anthropic에는 없어서 제품 공백이 크다고 생각했다고 적었다.
+      </p>
+
+      <p>
+        지금 Claude는 발표 자료와 웹사이트 디자인을 잘 만들고, Claude Design이라는 디자인 시스템 도구도 있다. 모두 코드로 그리는 방식이다.
+      </p>
+
+      <p>
+        Willison은 이를 “쓴 교훈(bitter lesson)”의 한 변형으로 봤다. 전용 모델이 필요하다고 믿었는데, 텍스트 모델이 계속 좋아지면서 코드로 디자인까지 해냈다는 것이다.
+      </p>
+
+      <h2>어떻게 바뀌나</h2>
+
+      <p>
+        코딩 에이전트와 붙이면 SVG뿐 아니라 HTML·CSS, Canvas, Blender 스크립트, WebGPU 셰이더, PDF까지 만들 수 있다. 최근 “바이브 게임 개발”이 늘어난 이유도 여기 있다고 그는 봤다.
+      </p>
+    </div>
+  </div>
+</body>
+</html>
