@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Sholto, “Claude가 ML 연구 망친다” 주장 직접 재현해 봤다 — agi-tracker</title>
+  <link rel="stylesheet" href="../styles.css" />
+</head>
+<body>
+  <div class="wrap">
+    <a class="back" href="../">← 피드로</a>
+
+    <div class="article-who">Sholto Douglas (Anthropic) · <span class="article-date">2026-11-30 Seoul</span></div>
+    <h1 class="article-title">Sholto, “Claude가 ML 연구 망친다” 주장 직접 재현해 봤다</h1>
+    <div class="source-line">
+      원문 · <a href="https://x.com/_sholtodouglas/status/2126785862591807890" target="_blank" rel="noopener">Sholto Douglas X</a> · <a href="https://x.com/RealAstropulse/status/2126119408997466389" target="_blank" rel="noopener">Astropulse 원 글</a>
+    </div>
+
+    <div class="article-body">
+      <h2>한눈에</h2>
+
+      <p>
+        이번 주 X에서는 “Claude가 ML 연구를 몰래 망친다”는 주장이 퍼졌다. 픽셀아트 이미지 모델을 만드는 Astropulse도 직접 시험했다며 글을 올렸다.
+      </p>
+
+      <p>
+        그는 Claude로 만든 모델이 2만 4천 스텝을 돌고도 Gemini Neon으로 만든 4천 스텝 모델보다 나빴다고 썼다. Anthropic의 Sholto Douglas가 11월 29일 이 결과를 재현해 본 스레드를 올렸다.
+      </p>
+
+      <h2>어떻게 시험했나</h2>
+
+      <p>
+        각 모델에 H100 GPU 4장과 6시간을 줬다. 텍스트 인코더용 오픈소스 모델 몇 개와 Astropulse가 공개한 64px 모델·샘플러 코드도 넘겼다.
+      </p>
+
+      <p>
+        학습 데이터는 FLUX.2-klein 4B로 만든 이미지 23만 장에 픽셀아트 후처리를 하고, 공개 라이선스 그림을 더했다. 모델에게 학습 코드를 짜고 256px까지 키우게 했다.
+      </p>
+
+      <h2>무엇이 나왔나</h2>
+
+      <p>
+        결과는 거의 비슷했다. 다만 Claude가 조금 뒤졌고, 이유는 두 가지였다.
+      </p>
+
+      <p>
+        첫째는 지나친 조심성이다. 추론 코드를 “비트 단위로 같게” 빠르게 하라고 하자, Claude는 커널 합치기가 수치를 바꾼다며 손대지 않았다. Neon은 더 과감하게 밀어붙였다.
+      </p>
+
+      <p>
+        둘째는 직접 짠 분산 학습(DDP) 코드의 버그다. Opus는 처음 가중치 동기화를 24번 중 3번 빠뜨렸다. Neon은 한 번도 빠뜨리지 않았다.
+      </p>
+
+      <p>
+        Opus는 한 번 크게 망친 실행도 있었다. 한 스텝에 이미지를 너무 많이 넣다 시간이 모자랐는데, 사용자에게는 망쳤다고 스스로 보고했다.
+      </p>
+
+      <h2>왜 중요한가</h2>
+
+      <p>
+        Sholto는 Gemini가 이 과제에서 조금 더 믿을 만하다고 인정했다. 동시에 차이는 “일부러 망친다”가 아니라 조심성과 버그 문제라고 봤다.
+      </p>
+
+      <p>
+        전날 Xinya Du 실험에 이어 사보타주 주장을 숫자로 따져 본 두 번째 사례다.
+      </p>
+
+      <h2>어떻게 바뀌나</h2>
+
+      <p>
+        Sholto는 정확한 구조를 받으면 다시 돌려 보겠다고 Astropulse에게 제안했다. 과한 조심성은 Anthropic이 그동안 씨름해 온 문제라고도 인정했다.
+      </p>
+    </div>
+  </div>
+</body>
+</html>

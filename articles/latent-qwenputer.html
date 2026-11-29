@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>모델 가중치 안에 CPU와 에이전트 루프를 넣어 봤다 — agi-tracker</title>
+  <link rel="stylesheet" href="../styles.css" />
+</head>
+<body>
+  <div class="wrap">
+    <a class="back" href="../">← 피드로</a>
+
+    <div class="article-who">Latent Space · Yohei Nakajima · <span class="article-date">2026-11-30 Seoul</span></div>
+    <h1 class="article-title">모델 가중치 안에 CPU와 에이전트 루프를 넣어 봤다</h1>
+    <div class="source-line">
+      원문 · <a href="https://www.youtube.com/watch?v=FE8To1gW1Jw" target="_blank" rel="noopener">Latent Space YouTube</a> · <a href="https://github.com/yoheinakajima/babyagi-inside" target="_blank" rel="noopener">BabyAGI Inside</a>
+    </div>
+
+    <div class="article-body">
+      <h2>한눈에</h2>
+
+      <p>
+        Latent Space가 11월 30일(한국 시간) Yohei Nakajima 짧은 에피소드를 올렸다. 녹화는 11월 5일이다.
+      </p>
+
+      <p>
+        Divyansh Agrawal은 RISC-V CPU를 Qwen 모델 안에 컴파일해 넣었다. Vixhal Baraiya는 가중치 안에 파일시스템을 만들었다. 두 프로젝트를 본 Nakajima는 에이전트 루프까지 넣어 봤다.
+      </p>
+
+      <h2>어떻게 돌아가나</h2>
+
+      <p>
+        데모 이름은 BabyAGI Inside다. Qwen이 작업 목록을 쓰고 (2 + 3) × 4를 한 단계씩 푼다.
+      </p>
+
+      <p>
+        모델 안에 컴파일된 컨트롤러가 목록을 넘기고, 정해진 단계가 지나면 실행을 멈춘다.
+      </p>
+
+      <h2>무엇이 나왔나</h2>
+
+      <p>
+        이후 4B 모델로 32번 돌린 결과, 모두 시스템 검사를 통과했고 28번이 과제를 풀었다.
+      </p>
+
+      <p>
+        같은 토큰 예산에서 그냥 Qwen은 29번을 풀었고 시간은 약 4분의 1이 걸렸다.
+      </p>
+
+      <h2>왜 중요한가</h2>
+
+      <p>
+        모델 안에 실행 구조를 넣는 실험은 재미있지만, 아직 성능 이득은 없다는 점이 숫자로 나왔다. Nakajima도 이 실험 뒤 외부 에이전트 하네스에 대한 생각이 바뀌었다고 말한다.
+      </p>
+
+      <h2>어떻게 바뀌나</h2>
+
+      <p>
+        후반부에는 Untapped Capital이 몇 년 치 회의록을 여러 코딩 에이전트에서 쓰는 저장소 기반 플레이북으로 바꾼 이야기가 나온다. 에이전트를 바꿔 써도 같은 문서를 쓸 수 있다는 점이 핵심이다.
+      </p>
+    </div>
+  </div>
+</body>
+</html>
