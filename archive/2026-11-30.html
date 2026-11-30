@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>agi-tracker · 오늘의 브리프</title>
+  <link rel="stylesheet" href="../styles.css" />
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand"><a href="../">agi-<span>tracker</span></a></div>
+      <div class="meta-top">2026.11.30 · 서울 06:00</div>
+    </header>
+
+    <nav class="tabs" aria-label="주요 메뉴">
+      <a class="tab on" href="../">오늘의 브리프</a>
+      <a class="tab" href="../timeline.html">타임라인</a>
+    </nav>
+
+    <div class="tldr">
+      <strong>TODAY TLDR</strong>
+      DeepMind 수장 코라이 카북추올루가 FT 인터뷰에서 최근 Gemini 성능 도약은 AI가 AI를 개선하는 재귀적 자기개선 덕이라고 말했다. Anthropic의 Sholto Douglas는 “Claude가 ML 연구를 망친다”는 주장을 직접 재현해 보고 Neon과 거의 비슷했다고 밝혔다. 아마추어 연구자들이 Claude로 짠 코드로 왜행성 후보를 찾았다. Simon Willison은 Lenny 팟캐스트에서 지난 6개월 코드의 98%를 AI가 썼다고 말했다.
+    </div>
+
+    <div class="nav-dates">
+      <a href="../">오늘</a>
+      <span class="on">11/30</span>
+      <a href="2026-11-29.html">11/29</a>
+      <a href="2026-11-28.html">11/28</a>
+      <a href="2026-11-27.html">11/27</a>
+      <a href="2026-11-26.html">11/26</a>
+      <a class="nav-all" href="../archive.html">전체 브리프 →</a>
+    </div>
+
+    <article class="item">
+      <div class="who">Google DeepMind · Koray Kavukcuoglu (FT 인터뷰)</div>
+      <h2 class="title">
+        <a href="articles-2026-11-30/deepmind-koray-rsi-ft.html">DeepMind 수장 “최근 Gemini 도약은 자기개선 덕”</a>
+        <span class="domain">(ft.com)</span>
+        <a class="ext-link" href="https://www.ft.com/content/f39caa56-dcac-4a01-83d2-64979e5709b1" target="_blank" rel="noopener">원문</a>
+      </h2>
+      <ul class="summary">
+        <li>DeepMind를 이끄는 Koray Kavukcuoglu가 FT 인터뷰에서 최근 성능 도약과 빨라진 출시 속도가 재귀적 자기개선 덕이라고 말했다.</li>
+        <li>재귀적 자기개선은 AI가 다음 AI의 설계·학습·디버깅을 돕는 방식이다.</li>
+        <li>그는 사람의 감독을 완전히 놓지는 않겠다고 했고, Neon이 Antigravity와 Gemini 앱에서 하루 사용량 기록을 세웠다고 밝혔다.</li>
+      </ul>
+      <div class="why"><em>왜</em> 프론티어 랩 수장이 자기개선을 지금 성과의 이유로 직접 꼽았다. 다음 Gemini 큰 모델이 얼마나 빨리 나올지 볼 때 기준이 된다.</div>
+    </article>
+    <article class="item">
+      <div class="who">Sholto Douglas (Anthropic)</div>
+      <h2 class="title">
+        <a href="articles-2026-11-30/sholto-astropulse-repro.html">Sholto, “Claude가 ML 연구 망친다” 주장 직접 재현해 봤다</a>
+        <span class="domain">(x.com)</span>
+        <a class="ext-link" href="https://x.com/_sholtodouglas/status/2126785862591807890" target="_blank" rel="noopener">원문</a>
+      </h2>
+      <ul class="summary">
+        <li>픽셀아트 모델 개발자 Astropulse가 Claude로 학습한 모델이 Gemini Neon보다 훨씬 나빴다며 사보타주라고 주장했다.</li>
+        <li>Anthropic의 Sholto Douglas는 H100 4장과 6시간을 주고 Opus와 Neon으로 학습을 여러 번 돌려 봤다.</li>
+        <li>결과는 거의 비슷했지만, Claude는 지나친 조심성과 DDP 버그 누락 때문에 조금 뒤졌다고 밝혔다.</li>
+      </ul>
+      <div class="why"><em>왜</em> 어제 실린 “아무도 안 본다” 실험에 이은 두 번째 재현이다. Claude로 학습 코드를 맡긴다면 분산 학습 초기화 부분은 꼭 확인하는 게 좋다.</div>
+    </article>
+    <article class="item">
+      <div class="who">Garry Tan · Scientific American</div>
+      <h2 class="title">
+        <a href="articles-2026-11-30/claude-dwarf-planet.html">아마추어 셋이 Claude로 왜행성 후보를 찾았다</a>
+        <span class="domain">(scientificamerican.com)</span>
+        <a class="ext-link" href="https://www.scientificamerican.com/article/amateur-astronomers-and-ai-spot-a-potential-dwarf-planet/" target="_blank" rel="noopener">원문</a>
+      </h2>
+      <ul class="summary">
+        <li>소프트웨어 엔지니어 Joshua Wolk, Luke Farritor와 AI 연구자 Will DePue가 Claude로 짠 코드로 루빈 천문대 공개 데이터를 뒤졌다.</li>
+        <li>지름 약 590km로 추정되는 천체를 찾았고, 루빈 천문대 쪽 천문학자가 진짜일 가능성이 높다고 확인했다.</li>
+        <li>Garry Tan은 이 기사를 공유하며 “이제 그냥 행성을 찾을 수 있다”고 썼다.</li>
+      </ul>
+      <div class="why"><em>왜</em> 공개 과학 데이터와 AI 코딩만으로 아마추어가 새 발견을 하는 사례가 늘고 있다. 관심 분야에 공개 데이터가 있다면 직접 뒤져 볼 만하다.</div>
+    </article>
+    <article class="item">
+      <div class="who">SemiAnalysis</div>
+      <h2 class="title">
+        <a href="articles-2026-11-30/semianalysis-jensen-back-china.html">SemiAnalysis “젠슨은 돌아왔지만 중국 문제는 그대로”</a>
+        <span class="domain">(x.com)</span>
+        <a class="ext-link" href="https://x.com/SemiAnalysis_/status/2127130952174321970" target="_blank" rel="noopener">원문</a>
+      </h2>
+      <ul class="summary">
+        <li>SemiAnalysis가 젠슨 황 복귀 뒤 반도체 업황을 다룬 새 리서치 노트를 냈다.</li>
+        <li>반도체 지수(SOX)는 6월 고점 뒤 다섯 달 만에 43% 빠져 1994년 이후 가장 나쁜 하락 출발을 기록했다.</li>
+        <li>11월 19일 미국 상무부 규정으로 중국 설계사 칩 위탁생산이 막힌 문제는 젠슨이 돌아와도 풀리지 않는다고 봤다.</li>
+      </ul>
+      <div class="why"><em>왜</em> 엔비디아 CEO 복귀로 반도체 바닥을 기대했다면 이 노트를 같이 보면 된다. SemiAnalysis는 이번 하락기가 예전보다 짧을 거라고 보지만, 볼 숫자는 AI 랩 매출이라고 했다.</div>
+    </article>
+    <article class="item">
+      <div class="who">Varun Mohan · Tim Sweeney · Elon Musk</div>
+      <h2 class="title">
+        <a href="articles-2026-11-30/antigravity-account-ban.html">Google 계정 정지 소동, Varun Mohan “Antigravity 탓 아니다”</a>
+        <span class="domain">(x.com)</span>
+        <a class="ext-link" href="https://x.com/_mohansolo/status/2127065492393431175" target="_blank" rel="noopener">원문</a>
+      </h2>
+      <ul class="summary">
+        <li>한 개발자가 Google 계정이 정지됐다는 글을 올리자 Antigravity 사용 때문이라는 추측이 퍼졌다.</li>
+        <li>Google의 Varun Mohan은 오랜 미사용 뒤 체험판을 켠 것이 원인이었고 Antigravity와는 무관하다고 밝혔다.</li>
+        <li>같은 날 결제 계정이 얼어 유튜브 수익까지 막혔다는 글도 돌았고, Tim Sweeney와 머스크가 Google을 비판했다.</li>
+      </ul>
+      <div class="why"><em>왜</em> Gemini나 Antigravity를 쓰면서 개인 Google 계정 하나에 모든 걸 묶어 뒀다면 다시 볼 일이다. 업무용 계정을 따로 두면 위험을 나눌 수 있다.</div>
+    </article>
+    <article class="item">
+      <div class="who">Elon Musk · Demis Hassabis</div>
+      <h2 class="title">
+        <a href="articles-2026-11-30/karenbench-hall-monitor.html">머스크 “KarenBench 필요”, 하사비스 “감시 담당 AI 두자”</a>
+        <span class="domain">(x.com)</span>
+        <a class="ext-link" href="https://x.com/demishassabis/status/2126802664591958209" target="_blank" rel="noopener">원문</a>
+      </h2>
+      <ul class="summary">
+        <li>머스크가 초지능이 얼마나 참견하고 따지는지 재는 “KarenBench”를 누군가 만들어야 한다고 썼다.</li>
+        <li>Demis Hassabis는 이 글을 인용하며 AI·초지능 무리를 지켜보는 “감시 담당” AI가 유용할 거라고 답했다.</li>
+        <li>그는 그런 AI가 무리가 정해진 선을 넘지 않게 지키는 역할을 할 수 있다고 했다.</li>
+      </ul>
+      <div class="why"><em>왜</em> 에이전트 여러 개를 함께 돌린다면 감시만 맡는 에이전트를 따로 두는 설계를 생각해 볼 만하다.</div>
+    </article>
+    <article class="item">
+      <div class="who">Elon Musk</div>
+      <h2 class="title">
+        <a href="articles-2026-11-30/colossus2-tva-power.html">머스크 “Colossus 2에 기가와트급 전력 추가”</a>
+        <span class="domain">(x.com)</span>
+        <a class="ext-link" href="https://x.com/elonmusk/status/2127108500866126131" target="_blank" rel="noopener">원문</a>
+      </h2>
+      <ul class="summary">
+        <li>머스크가 Colossus 2를 테네시강 유역 개발공사(TVA) 전력망에 50만 볼트로 연결하는 영상을 올렸다.</li>
+        <li>그는 이 연결로 거의 1기가와트의 전력이 더해진다고 썼다.</li>
+        <li>글에서는 Colossus 2를 SpaceX 소속으로 표기했다.</li>
+      </ul>
+      <div class="why"><em>왜</em> 학습용 컴퓨트 경쟁이 이제 전력 계약과 송전망 싸움이라는 걸 다시 보여 준다. Grok 다음 모델 일정이 궁금하다면 이 전력 증설을 눈여겨볼 만하다.</div>
+    </article>
+    <article class="item">
+      <div class="who">Lenny’s Podcast · Simon Willison</div>
+      <h2 class="title">
+        <a href="articles-2026-11-30/lenny-willison-coding-solved.html">Simon Willison “코딩은 풀렸다, 이제 뭘 하나”</a>
+        <span class="domain">(lennysnewsletter.com)</span>
+        <a class="ext-link" href="https://www.lennysnewsletter.com/p/coding-is-solvednow-what-do-we-do" target="_blank" rel="noopener">원문</a>
+      </h2>
+      <ul class="summary">
+        <li>Simon Willison이 Lenny’s Podcast에 두 번째로 나와 지난 6개월 자기 코드의 98%를 AI가 썼다고 말했다.</li>
+        <li>그런데도 이렇게 열심히 일한 적이 없고, 머리가 이렇게 지친 적도 없다고 했다.</li>
+        <li>불가능하다고 봤던 프롬프트 인젝션이 풀렸을 수 있다는 생각과 2027년 예측도 나눴다.</li>
+      </ul>
+      <div class="why"><em>왜</em> AI로 일하면서 오히려 더 지친다고 느낀다면 들어 볼 만하다. 1시간 14분 분량이다.</div>
+    </article>
+    <article class="item">
+      <div class="who">Latent Space · Yohei Nakajima</div>
+      <h2 class="title">
+        <a href="articles-2026-11-30/latent-qwenputer.html">모델 가중치 안에 CPU와 에이전트 루프를 넣어 봤다</a>
+        <span class="domain">(youtube.com)</span>
+        <a class="ext-link" href="https://www.youtube.com/watch?v=FE8To1gW1Jw" target="_blank" rel="noopener">원문</a>
+      </h2>
+      <ul class="summary">
+        <li>BabyAGI를 만든 Yohei Nakajima가 Latent Space에 나와 Qwen 모델 가중치 안에 에이전트 루프를 넣은 실험을 소개했다.</li>
+        <li>먼저 다른 개발자들이 RISC-V CPU와 파일시스템을 모델 가중치에 컴파일해 넣었고, 그는 여기에 작업 목록 관리자를 더했다.</li>
+        <li>4B 모델 32번 실행 중 28번이 과제를 풀었지만, 그냥 Qwen이 29번을 더 빨리 풀었다.</li>
+      </ul>
+      <div class="why"><em>왜</em> 에이전트 하네스를 모델 밖에 둘지 안에 둘지 고민한다면 참고할 실험이다. 아직은 밖에 두는 쪽이 빠르다.</div>
+    </article>
+    <article class="item">
+      <div class="who">NYT · Kashmir Hill</div>
+      <h2 class="title">
+        <a href="articles-2026-11-30/nyt-ai-wingman.html">데이트를 몰래 녹음해 Claude에게 평가받는 남자</a>
+        <span class="domain">(nytimes.com)</span>
+        <a class="ext-link" href="https://www.nytimes.com/2026/11/29/technology/ai-dating-chatgpt-claude.html" target="_blank" rel="noopener">원문</a>
+      </h2>
+      <ul class="summary">
+        <li>NYT의 Kashmir Hill이 ChatGPT와 Claude로 데이트를 준비하고 복기하는 뉴욕 20대 남성을 취재했다.</li>
+        <li>그는 데이트 대화를 상대 몰래 녹음해 Claude에게 넘겼고, Claude는 “데이트 후 분석 보고서”를 만들어 줬다.</li>
+        <li>상대 여성은 기자에게 이 사실을 듣고 동의 없는 녹음은 괜찮지 않다고 말했다.</li>
+      </ul>
+      <div class="why"><em>왜</em> AI 비서가 사생활 깊숙이 들어올 때 무엇이 선을 넘는지 생각해 볼 사례다. 녹음 기능이 있는 메모 앱을 쓴다면 상대 동의부터 챙겨야 한다.</div>
+    </article>
+
+    <footer>agi-tracker · GeekNews 스타일 · 점수/댓글 없음</footer>
+  </div>
+</body>
+</html>
