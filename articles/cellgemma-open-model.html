@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>DeepMind CellGemma 공개, AI가 고른 약이 실험실에서 통했다 — agi-tracker</title>
+  <link rel="stylesheet" href="../styles.css" />
+</head>
+<body>
+  <div class="wrap">
+    <a class="back" href="../">← 피드로</a>
+
+    <div class="article-who">Demis Hassabis · Sundar Pichai (Google DeepMind) · <span class="article-date">2026-12-02 Seoul</span></div>
+    <h1 class="article-title">DeepMind CellGemma 공개, AI가 고른 약이 실험실에서 통했다</h1>
+    <div class="source-line">
+      원문 · <a href="https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/" target="_blank" rel="noopener">Google 블로그</a> · <a href="https://huggingface.co/google/cellgemma-e4b" target="_blank" rel="noopener">Hugging Face</a> · <a href="https://x.com/sundarpichai/status/2127810568619012413" target="_blank" rel="noopener">Sundar Pichai X</a> · <a href="https://x.com/demishassabis/status/2127850794989109276" target="_blank" rel="noopener">Demis Hassabis X</a>
+    </div>
+
+    <div class="article-body">
+      <h2>한눈에</h2>
+
+      <p>
+        Google DeepMind가 12월 1일(미국 시간) CellGemma를 공개했다. 사람 세포가 약이나 유전자 변화에 어떻게 반응할지 예측하는 모델이다. 가중치는 Apache 2.0 라이선스로 풀었다.
+      </p>
+
+      <p>
+        Sundar Pichai는 “AI와 생물학의 신나는 이정표”라고 했다. Demis Hassabis는 CellGemma가 이미 암 치료 연구를 앞당기고 있다고 썼다.
+      </p>
+
+      <h2>실험실에서 확인한 것</h2>
+
+      <p>
+        DeepMind는 대학 연구진과 함께 예측이 실제로 맞는지 시험했다. 과제는 CAR-T 치료가 잘 듣지 않는 암세포를 듣게 만드는 것이었다.
+      </p>
+
+      <p>
+        CAR-T는 면역세포가 암세포 표면의 특정 표지를 알아보고 공격하게 만드는 치료다. 혈액암에서는 큰 효과를 냈지만, 표지가 적은 고형암 세포에는 잘 듣지 않는다.
+      </p>
+
+      <p>
+        연구진은 GPNMB라는 표지를 늘리는 방법을 찾으려고 CellGemma로 가상 실험을 100만 번 넘게 돌렸다. 사람 유전자 약 2만 개와 약물 1만 5천 개가 대상이었다.
+      </p>
+
+      <p>
+        CellGemma가 고른 약 몇 가지는 실제 갑상선암 세포에서 GPNMB를 늘렸다. 이 약으로 미리 처리한 암세포는 GPNMB CAR-T 세포가 없앴다. CAR-T만 넣었을 때는 없애지 못했다.
+      </p>
+
+      <h2>어떻게 만들었나</h2>
+
+      <p>
+        5억 6,400만 개가 넘는 세포 상태로 학습했다. 화학 약물, 면역 신호 단백질, CRISPR 유전자 편집, 환자 종양 데이터의 실제 치료까지 네 종류를 다룬다.
+      </p>
+
+      <p>
+        사람 유전자 약 2만 개에 각각 전용 토큰을 줬다. 그래서 세포 하나를 활성 유전자가 순서대로 늘어선 “세포 문장”으로 읽는다.
+      </p>
+
+      <p>
+        크기는 DeepMind가 지난해 낸 27B 모델의 6분의 1이다. 그런데도 단순 평균 예측보다 실제 생물학 신호를 50% 가까이 더 잡는다고 했다. 연구에 쓴 32개 벤치마크 평가 모두에서 평균 예측을 이긴 모델은 CellGemma뿐이었다고 한다.
+      </p>
+
+      <h2>왜 중요한가</h2>
+
+      <p>
+        약 하나는 세포 안에서 여러 경로를 한꺼번에 건드린다. 그래서 실험실에서 하나씩 시험하면 느리고 비싸다. CellGemma는 실험 전에 유망한 후보를 추려 주는 역할이다.
+      </p>
+
+      <p>
+        모델이 작아서 대형 클라우드 없이 연구실 GPU 한 장으로 돌릴 수 있다. 민감한 데이터를 밖으로 보내지 않고 쓸 수 있다는 점도 크다.
+      </p>
+
+      <h2>어떻게 바뀌나</h2>
+
+      <p>
+        Hugging Face, Google Colab, Google AI Studio에서 바로 써 볼 수 있다. DeepMind는 함께 연구할 팀도 따로 받고 있다.
+      </p>
+
+      <p>
+        연구용이고 임상 진단이나 치료 결정에는 쓰면 안 된다. 예측은 반드시 실험으로 다시 확인해야 한다고 모델 카드에 적혀 있다.
+      </p>
+    </div>
+  </div>
+</body>
+</html>
