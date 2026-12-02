@@ -1002,6 +1002,11 @@
           "url": "https://newsletter.semianalysis.com/p/evaluating-recent-model-releases",
           "title": "SemiAnalysis: GDPx 1위는 Astra, 코딩은 약점",
           "summary": "GPT-6.2 Astra가 GDPx에서 19.3%로 1위를 했다. 칩 설계·재료과학·RSI에 강했지만 소프트웨어 엔지니어링은 Fable 5.2의 절반이었다."
+        },
+        {
+          "url": "https://x.com/SemiAnalysis_/status/2127996986179633645",
+          "title": "SemiAnalysis: AI 연구 과제 33.2%로 1위",
+          "summary": "GDPx의 RSI 부문에서 Astra가 33.2%로 이전 최고 GPT-6 Astra(24.9%)를 8.3%포인트 앞섰다. Claude Fable 5.2는 24.1%였다. 과제당 비용은 145.93달러로 가장 비쌌다."
         }
       ]
     },
@@ -1244,7 +1249,13 @@
       },
       "detail": "archive/articles-2026-12-01/dario-pace-frontier-part2.html",
       "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
-      "takes": []
+      "takes": [
+        {
+          "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
+          "title": "Dwarkesh: 대기 기간에 모델을 먼저 공개하라",
+          "summary": "Dwarkesh Patel이 Dario의 자기개선 대기 기간 제안에 조건을 붙였다. 새 모델은 외부에 공개한 뒤에야 다음 모델 개발에 쓰자는 안이다. Anthropic 다음 큰 모델은 고객이 14일 쓴 뒤 내부 연구에 쓰자고 했다."
+        }
+      ]
     },
     {
       "id": "deepmind-cellgemma",
@@ -1261,7 +1272,7 @@
         "label": "평균 예측을 이긴 벤치마크 평가 (연구에 쓴 모델 중 유일)",
         "source_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/"
       },
-      "detail": "articles/cellgemma-open-model.html",
+      "detail": "archive/articles-2026-12-02/cellgemma-open-model.html",
       "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
       "takes": []
     }
