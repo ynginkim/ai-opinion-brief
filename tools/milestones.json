@@ -1129,6 +1129,11 @@
           "url": "https://www.nytimes.com/2026/11/27/podcasts/hardfork-terence-tao.html",
           "title": "Hard Fork: 테렌스 타오 “AI는 통찰 없이 답만 준다”",
           "summary": "타오는 랩들이 외부 학자와 협업하지 않고 AI 증명을 동료 심사 없이 공개한다고 짚었다. 지금 AI는 창문 없는 헬기로 폭포에 곧장 내리는 셈이라고 비유했다."
+        },
+        {
+          "url": "https://terrytao.wordpress.com/2026/12/03/who-owns-the-embedding-of-your-mathematics/",
+          "title": "Tao 블로그: 수학자의 임베딩은 누구 것인가",
+          "summary": "게스트 Paul-Olivier Dehaye가 Alpöge의 증명이 기존 논증의 뼈대를 알아본 결과라고 짚었다. 그는 수학자들이 AI 회사에 자기 대화의 임베딩을 요구해야 한다고 했다."
         }
       ]
     },
@@ -1254,6 +1259,11 @@
           "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
           "title": "Dwarkesh: 대기 기간에 모델을 먼저 공개하라",
           "summary": "Dwarkesh Patel이 Dario의 자기개선 대기 기간 제안에 조건을 붙였다. 새 모델은 외부에 공개한 뒤에야 다음 모델 개발에 쓰자는 안이다. Anthropic 다음 큰 모델은 고객이 14일 쓴 뒤 내부 연구에 쓰자고 했다."
+        },
+        {
+          "url": "https://x.com/_sholtodouglas/status/2128310812976816608",
+          "title": "Sholto Douglas: 공개 지연은 2주부터",
+          "summary": "Anthropic의 Sholto Douglas가 공개 뒤 내부 사용 제안에 대체로 찬성했다. 90일은 너무 길다며 2주에서 시작해 정부가 조절하자고 했다."
         }
       ]
     },
@@ -1274,6 +1284,22 @@
       },
       "detail": "archive/articles-2026-12-02/cellgemma-open-model.html",
       "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+      "takes": []
+    },
+    {
+      "id": "anthropic-claude-invariant-subspace",
+      "date": "2026-12-03",
+      "lab": "anthropic",
+      "title": "Claude, 불변 부분공간 문제에 반례 제시",
+      "summary": "Anthropic이 내부 Claude 연구 모델이 찾은 불변 부분공간 문제의 반례를 논문과 Lean 4 증명으로 공개했다. 힐베르트 공간에서 수십 년 열려 있던 문제에 “아니다”라는 답을 낸 것이다. 기계 검증은 통과했고, 전문가 동료 심사는 아직이다.",
+      "axes": [
+        "science",
+        "reason"
+      ],
+      "impact": "big",
+      "key": null,
+      "detail": "articles/claude-invariant-subspace.html",
+      "url": "https://github.com/anthropics/formal-math/tree/main/isp-hilbert-spaces",
       "takes": []
     }
   ]
