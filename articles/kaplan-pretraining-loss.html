@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Anthropic도 사전학습 손실 곡선을 공개했다 — agi-tracker</title>
+  <link rel="stylesheet" href="../styles.css" />
+</head>
+<body>
+  <div class="wrap">
+    <a class="back" href="../">← 피드로</a>
+
+    <div class="article-who">Jared Kaplan (Anthropic) · <span class="article-date">2026-12-05 Seoul</span></div>
+    <h1 class="article-title">Anthropic도 사전학습 손실 곡선을 공개했다</h1>
+    <div class="source-line">
+      원문 · <a href="https://www.anthropic.com/research/measuring-capabilities-pacing-frontier" target="_blank" rel="noopener">Anthropic 글</a> · <a href="https://x.com/AnthropicAI/status/2128932614069444731" target="_blank" rel="noopener">Anthropic X</a>
+    </div>
+
+    <div class="article-body">
+      <h2>한눈에</h2>
+
+      <p>
+        Anthropic 최고과학책임자 Jared Kaplan이 12월 4일(미국 시간) 「프론티어 속도 조절을 위한 모델 능력 측정」이라는 글을 냈다. Claude 1부터 지금 내부에서 쓰는 가장 강한 모델까지 사전학습 손실이 어떻게 내려왔는지 그래프로 보여 준다.
+      </p>
+
+      <p>
+        지난달 OpenAI 수석과학자 Jakub Pachocki가 GPT-3.5 이후 손실 추세를 공개하며 제안한 내용에 대한 응답이다. Pachocki는 랩마다 손실 등으로 “공동 한도”를 정하고, AI를 이해하고 감시하는 능력이 따라올 때까지 넘지 말자고 했다.
+      </p>
+
+      <h2>눈에 띄는 숫자</h2>
+
+      <p>
+        Kaplan은 올해 Anthropic이 낸 Claude 모델 대부분이 1e26 FLOPs보다 적은 연산으로 학습됐다고 밝혔다. 프론티어를 끌어올린 모델도 포함이다. 학습 연산량은 바깥에서 늘 과대평가돼 왔다고 했다.
+      </p>
+
+      <p>
+        Claude 3.5, 3.6, 3.7 Sonnet은 손실이 거의 같은데 Anthropic 내부 능력 지수(AECI)는 130, 133, 140으로 달랐다. OpenAI 쪽에서도 GPT-4o·o1·o3는 손실이 비슷한데 AECI는 127에서 149까지 올랐다.
+      </p>
+
+      <h2>손실의 약점 세 가지</h2>
+
+      <p>
+        첫째, 손실은 사전학습 진전만 잡는다. 지난 몇 년 가장 큰 변화인 대규모 RL이 손실 그래프에는 거의 안 보인다.
+      </p>
+
+      <p>
+        둘째, 꾸미기 쉽다. 모델을 약하게 만들지 않고도 손실 숫자만 나빠 보이게 할 수 있다.
+      </p>
+
+      <p>
+        셋째, 사전학습만 묶으면 랩들은 RL을 더 키운다. Kaplan은 그쪽이 더 위험한 길일 수 있다고 봤다.
+      </p>
+
+      <h2>왜 중요한가</h2>
+
+      <p>
+        랩이 이런 내부 데이터를 내놓는 일은 드물다. 이제 두 선두 랩이 같은 질문에 숫자를 들고 마주 앉았다. 무엇을 기준으로 속도를 늦출지가 구체적인 기술 논쟁이 됐다.
+      </p>
+
+      <p>
+        Kaplan은 손실이 컴퓨트 총량보다는 훨씬 나은 지표라고 인정했다. 알고리즘 발전이 빨라서 연산량만으로는 능력을 짐작하기 어렵다는 이유다.
+      </p>
+
+      <h2>어떻게 바뀌나</h2>
+
+      <p>
+        그는 손실과 함께 세 가지를 추적하자고 제안했다. 학습을 마친 뒤의 전체 능력(ECI 같은 지수), 모델이 감시를 피할 수 있는지, AI가 AI 연구를 얼마나 빠르게 하고 사람이 아직 그 고리 안에 있는지다.
+      </p>
+
+      <p>
+        Dario Amodei가 낸 “새 모델을 일정 기간 AI 연구에 쓰지 않는” 안과도 함께 쓸 수 있다고 했다. 대기 기간 동안 지표로 모델을 살펴보자는 것이다.
+      </p>
+    </div>
+  </div>
+</body>
+</html>

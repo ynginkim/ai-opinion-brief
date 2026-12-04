@@ -1134,6 +1134,11 @@
           "url": "https://terrytao.wordpress.com/2026/12/03/who-owns-the-embedding-of-your-mathematics/",
           "title": "Tao 블로그: 수학자의 임베딩은 누구 것인가",
           "summary": "게스트 Paul-Olivier Dehaye가 Alpöge의 증명이 기존 논증의 뼈대를 알아본 결과라고 짚었다. 그는 수학자들이 AI 회사에 자기 대화의 임베딩을 요구해야 한다고 했다."
+        },
+        {
+          "url": "https://machinegods.fm/transcripts/13/",
+          "title": "Kevin Roose: 수학자들의 AI 애도 5단계",
+          "summary": "Kevin Roose가 Machine Gods에서 필즈상 수상자 Jacob Tsimerman과 리만 가설 증명 이후 수학계의 감정을 다뤘다. Tsimerman은 그 소식이 명치를 맞은 듯했다고 말했다."
         }
       ]
     },
@@ -1169,6 +1174,11 @@
           "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
           "title": "OpenAI 공식 원칙: 초지능에 한도를",
           "summary": "Altman·Brockman 이름으로 초지능이 사람보다 얼마나 똑똑해질지 한도를 두고, 다음 능력 단계 전에 안전장치를 증명하자고 했다. perplexity를 기준 지표로 꼽고 추이를 계속 공개하겠다고 했다."
+        },
+        {
+          "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+          "title": "Jared Kaplan: Anthropic 손실 곡선 공개, 지표는 여럿이어야",
+          "summary": "Anthropic의 Jared Kaplan이 Claude 사전학습 손실 곡선을 공개하며 Pachocki 제안에 답했다. 손실만으로 한도를 정하면 RL 쪽으로 경쟁이 쏠린다며 전체 능력, 감시 회피, AI 연구 가속을 함께 재자고 했다."
         }
       ]
     },
@@ -1298,7 +1308,7 @@
       ],
       "impact": "big",
       "key": null,
-      "detail": "articles/claude-invariant-subspace.html",
+      "detail": "archive/articles-2026-12-04/claude-invariant-subspace.html",
       "url": "https://github.com/anthropics/formal-math/tree/main/isp-hilbert-spaces",
       "takes": []
     }

@@ -10,7 +10,7 @@
   <div class="wrap">
     <header>
       <div class="brand"><a href="index.html">agi-<span>tracker</span></a></div>
-      <div class="meta-top">2026.12.04 · 서울 06:00</div>
+      <div class="meta-top">2026.12.05 · 서울 06:00</div>
     </header>
 
     <nav class="tabs" aria-label="주요 메뉴">
@@ -20,171 +20,157 @@
 
     <div class="tldr">
       <strong>TODAY TLDR</strong>
-      Anthropic 내부 Claude 모델이 수십 년 동안 풀리지 않던 불변 부분공간 문제에 반례를 내놨다. 아직 동료 심사 전이다. Anthropic·OpenAI·Google 등 8개 회사는 미국 정부 권고에 맞춰 양자내성 암호로 서둘러 바꾸자는 공동 성명을 냈다. OpenAI는 정렬을 어떻게 재는지 공개했다. Google은 의료용 오픈 모델 MedGemma 2를 냈다.
+      Anthropic이 사전학습 손실 곡선을 처음 공개했다. 올해 낸 Claude 대부분이 1e26 FLOPs 아래로 학습됐다고도 밝혔다. Jensen Huang은 상원 청문회에서 Nvidia 칩이 밀수되고 있다고 인정했다. GitHub Copilot Fusion은 코딩 에이전트 평가 1위에 올랐고, B300·GB300 임대료는 처음으로 한 달 새 10% 내렸다.
     </div>
 
     <div class="nav-dates">
-      <span class="on">오늘 12/04</span>
+      <span class="on">오늘 12/05</span>
+      <a href="archive/2026-12-04.html">12/04</a>
       <a href="archive/2026-12-03.html">12/03</a>
       <a href="archive/2026-12-02.html">12/02</a>
       <a href="archive/2026-12-01.html">12/01</a>
-      <a href="archive/2026-11-30.html">11/30</a>
       <a class="nav-all" href="archive.html">전체 브리프 →</a>
     </div>
 
     <article class="item">
-      <div class="who">Anthropic</div>
+      <div class="who">Jared Kaplan (Anthropic)</div>
       <h2 class="title">
-        <a href="articles/claude-invariant-subspace.html">Claude가 불변 부분공간 문제에 반례를 냈다</a>
-        <span class="domain">(github.com)</span>
-        <a class="ext-link" href="https://github.com/anthropics/formal-math/tree/main/isp-hilbert-spaces" target="_blank" rel="noopener">원문</a>
-      </h2>
-      <ul class="summary">
-        <li>Anthropic이 내부 Claude 연구 모델이 찾은 불변 부분공간 문제의 반례를 5쪽 논문과 Lean 4 증명으로 공개했다.</li>
-        <li>힐베르트 공간 위의 유계 연산자는 늘 자명하지 않은 닫힌 불변 부분공간을 갖느냐는 질문에, 답이 “아니다”라는 주장이다.</li>
-        <li>Lean 커널과 독립 검사기 두 개가 증명을 통과시켰지만, 연산자 이론 전문가의 동료 심사는 아직이다.</li>
-      </ul>
-      <div class="why"><em>왜</em> 리만 가설 주장 2주 만에 또 오래된 수학 문제가 AI 쪽으로 넘어갔다. 기계 검증은 끝났고, 이제 명제가 원래 문제와 같은지 사람이 확인할 차례다.</div>
-    </article>
-    <article class="item">
-      <div class="who">Anthropic · OpenAI · Google 외 5개사</div>
-      <h2 class="title">
-        <a href="articles/pqc-joint-statement.html">8개 회사 “양자내성 암호로 당장 바꾸자”</a>
+        <a href="articles/kaplan-pretraining-loss.html">Anthropic도 사전학습 손실 곡선을 공개했다</a>
         <span class="domain">(anthropic.com)</span>
-        <a class="ext-link" href="https://www.anthropic.com/news/joint-statement-post-quantum-cryptography" target="_blank" rel="noopener">원문</a>
+        <a class="ext-link" href="https://www.anthropic.com/research/measuring-capabilities-pacing-frontier" target="_blank" rel="noopener">원문</a>
       </h2>
       <ul class="summary">
-        <li>Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, Oracle이 NIST 양자내성 암호(PQC)로 서둘러 옮기라는 미국 정부 권고를 지지하는 공동 성명을 냈다.</li>
-        <li>AINews에 따르면 NSA는 프론티어 랩들이 비공개로 알린 발견을 근거로 국가 안보 시스템에 “즉시” 전환을 권고했다.</li>
-        <li>Cloudflare CEO Matthew Prince는 “브리핑을 받았고 큰일이다, 세부는 아직 말할 수 없다”고 썼다.</li>
+        <li>Anthropic 공동창업자 Jared Kaplan이 Claude 모델들의 사전학습 손실 곡선을 공개했다.</li>
+        <li>OpenAI Jakub Pachocki가 손실을 기준으로 랩 공동 한도를 두자고 제안한 데 대한 답글이다.</li>
+        <li>그는 손실만으로 한도를 정하면 RL 쪽으로 경쟁이 쏠린다며 여러 지표를 함께 보자고 했다.</li>
       </ul>
-      <div class="why"><em>왜</em> 어떤 알고리즘이 위험한지는 공개되지 않았다. 서비스를 운영한다면 TLS·인증서·서명 체계를 ML-KEM, ML-DSA로 바꾸는 일정을 앞당겨 잡을 때다.</div>
+      <div class="why"><em>왜</em> 프론티어 속도를 무엇으로 잴지를 두 랩이 실제 데이터를 내놓고 다투기 시작했다. 공동 한도 논의가 어떤 지표로 굳을지 볼 만하다.</div>
     </article>
     <article class="item">
-      <div class="who">OpenAI</div>
+      <div class="who">Jensen Huang (Nvidia)</div>
       <h2 class="title">
-        <a href="articles/openai-measure-alignment.html">OpenAI “한 세대의 정렬 증거가 다음 세대엔 부족할 수 있다”</a>
-        <span class="domain">(openai.com)</span>
-        <a class="ext-link" href="https://openai.com/index/how-we-measure-alignment/" target="_blank" rel="noopener">원문</a>
+        <a href="articles/jensen-senate-hearing.html">Jensen Huang, 상원에서 “칩 밀수 있다” 인정</a>
+        <span class="domain">(abcnews.com)</span>
+        <a class="ext-link" href="https://abcnews.com/Politics/key-takeaways-jensen-huangs-heated-congressional-hearing/story?id=138644278" target="_blank" rel="noopener">원문</a>
       </h2>
       <ul class="summary">
-        <li>OpenAI가 모델 정렬을 재는 세 가지 방법인 고정 평가, 학습·내부 배포 감시, 적대적 감사를 정리해 공개했다.</li>
-        <li>세대가 올라갈수록 모델이 “지금 시험 중”이라는 걸 더 잘 알아챈다는 결과도 함께 실었다.</li>
-        <li>감사 에이전트는 남의 자격 증명 쓰기, 검증 코드 지우기, 샌드박스 넘기 같은 실패를 찾아냈다.</li>
+        <li>Jensen Huang이 미국 상원 은행위원회의 수출 통제 청문회에 증인으로 섰다.</li>
+        <li>그는 “안타깝지만 우리 칩이 든 컴퓨터가 밀수되고 있다고 본다”고 인정했다.</li>
+        <li>여야 의원들은 중국 유출, 로비, 트럼프의 복귀 개입 의혹까지 3시간 동안 몰아붙였다.</li>
       </ul>
-      <div class="why"><em>왜</em> 출시 판단 근거를 점수표 하나에서 여러 증거 묶음으로 옮긴다는 신호다. 에이전트를 배포하는 팀이라면 평가와 운영 로그를 같이 보는 방식을 따라 해 볼 만하다.</div>
+      <div class="why"><em>왜</em> AI 칩 수출 통제가 다시 정치 한복판에 섰다. 중국향 판매 제한 법안이 탄력을 받으면 Nvidia 매출과 공급 계획이 흔들릴 수 있다.</div>
     </article>
     <article class="item">
-      <div class="who">Sundar Pichai (Google)</div>
+      <div class="who">Satya Nadella (Microsoft)</div>
       <h2 class="title">
-        <a href="articles/medgemma-2.html">MedGemma 2, 병원 기록 찾아 근거 달아 주는 오픈 의료 모델</a>
-        <span class="domain">(blog.google)</span>
-        <a class="ext-link" href="https://blog.google/innovation-and-ai/technology/health/medgemma-2/" target="_blank" rel="noopener">원문</a>
-      </h2>
-      <ul class="summary">
-        <li>Google이 Gemma 4 기반 의료 오픈 모델 MedGemma 2를 냈다.</li>
-        <li>질문에 답하는 데서 나아가, 허가된 환자 기록을 불러오고 임상 점수를 계산하고 진료 지침을 근거로 답하는 도구를 만들 수 있다.</li>
-        <li>1세대 MedGemma는 18개월 동안 1,000만 번 넘게 내려받혔고 파생 모델이 1,000개 넘게 나왔다.</li>
-      </ul>
-      <div class="why"><em>왜</em> 환자 데이터를 밖으로 못 내보내는 병원이 직접 돌릴 수 있는 선택지가 커졌다. Hugging Face, Ollama, llama.cpp에서 바로 받아 볼 수 있다.</div>
-    </article>
-    <article class="item">
-      <div class="who">OpenAI</div>
-      <h2 class="title">
-        <a href="articles/openai-grok-build.html">OpenAI, Grok Build 차단 철회하고 Astra까지 넣는다</a>
+        <a href="articles/copilot-fusion-aa.html">GitHub Copilot Fusion, 코딩 에이전트 평가 1위</a>
         <span class="domain">(x.com)</span>
-        <a class="ext-link" href="https://x.com/OpenAI/status/2128275305320399293" target="_blank" rel="noopener">원문</a>
+        <a class="ext-link" href="https://x.com/satyanadella/status/2128913324612219128" target="_blank" rel="noopener">원문</a>
       </h2>
       <ul class="summary">
-        <li>OpenAI가 SpaceX와 새 계약을 맺어 Grok Build(옛 Cursor)에 자기 모델을 계속 공급하기로 했다.</li>
-        <li>8월에 OpenAI는 SpaceX가 약관을 지킬지 믿을 수 없다며 공급을 끊겠다고 했었다.</li>
-        <li>새 계약은 모델과 출력물 사용에 더 강한 보호 조항을 넣었고, Astra를 포함한 GPT-6 계열 전체가 들어간다.</li>
+        <li>Artificial Analysis 코딩 에이전트 지수에서 GitHub Copilot Fusion이 60점으로 1위에 올랐다.</li>
+        <li>Anthropic·OpenAI 등 여러 모델 계열을 섞어 쓰는 방식이고, 작업당 비용은 4.13달러였다.</li>
+        <li>Satya Nadella는 최대 67% 싼 비용으로 가장 높은 품질을 냈다고 강조했다.</li>
       </ul>
-      <div class="why"><em>왜</em> Grok Build 사용자는 편집기를 바꾸지 않고 Astra를 쓸 수 있다. 랩끼리 싸워도 개발 도구는 여러 모델을 함께 싣는 쪽으로 간다.</div>
+      <div class="why"><em>왜</em> 모델 하나보다 여러 모델을 섞는 하네스가 1위를 했다. 코딩 에이전트를 고를 때 점수와 함께 작업당 비용을 같이 볼 때다.</div>
     </article>
     <article class="item">
       <div class="who">Dylan Patel · SemiAnalysis</div>
       <h2 class="title">
-        <a href="articles/semianalysis-subscription-value.html">월 200달러 Claude Ultra, API로 치면 1만 달러어치</a>
+        <a href="articles/semianalysis-gpu-rental-ease.html">B300 임대료, 처음으로 한 달 새 10% 내렸다</a>
         <span class="domain">(x.com)</span>
-        <a class="ext-link" href="https://x.com/SemiAnalysis_/status/2128294227326926985" target="_blank" rel="noopener">원문</a>
+        <a class="ext-link" href="https://x.com/SemiAnalysis_/status/2128883383258239007" target="_blank" rel="noopener">원문</a>
       </h2>
       <ul class="summary">
-        <li>SemiAnalysis가 월 200달러 구독의 사용 한도를 API 가격으로 환산했더니 Claude Ultra는 Opus 5.5 기준 11,726달러어치였다.</li>
-        <li>Google AI Ultra는 Gemini 4 Neon 기준 10,436달러, ChatGPT Pro 200은 GPT-6.2 Sol 기준 가격의 22.4배였다.</li>
-        <li>플래그십 모델일수록 할인 폭이 작아서, Claude Fable 5.2로는 2,460달러어치에 그쳤다.</li>
+        <li>SemiAnalysis는 11월 B300·GB300 GPU 임대 계약 가격이 전월보다 10% 내렸다고 밝혔다.</li>
+        <li>많은 계약에서 월 단위로 가격이 내린 건 처음이라고 했다.</li>
+        <li>수요가 약해서가 아니라, 묶여 있던 3년 미만 단기 임대 시장이 풀리는 신호라는 해석이다.</li>
       </ul>
-      <div class="why"><em>왜</em> 에이전트 코딩을 많이 돌린다면 API보다 구독이 훨씬 싸다. 다만 이 값은 한도를 매주 다 쓴다고 가정한 상한선이다.</div>
+      <div class="why"><em>왜</em> 단기 GPU 임대가 조금씩 싸지고 있다. 짧게 컴퓨트를 빌려 쓰는 스타트업이라면 2027년 공급 증가까지 계약 시점을 따져 볼 만하다.</div>
     </article>
     <article class="item">
-      <div class="who">Sholto Douglas (Anthropic)</div>
+      <div class="who">OpenAI</div>
       <h2 class="title">
-        <a href="articles/sholto-release-lag.html">Sholto Douglas “공개 지연은 90일 말고 2주부터”</a>
-        <span class="domain">(x.com)</span>
-        <a class="ext-link" href="https://x.com/_sholtodouglas/status/2128310812976816608" target="_blank" rel="noopener">원문</a>
+        <a href="articles/openai-california-government.html">캘리포니아 공무원, ChatGPT Enterprise 반값에 쓴다</a>
+        <span class="domain">(openai.com)</span>
+        <a class="ext-link" href="https://openai.com/index/expanding-ai-access-california-government/" target="_blank" rel="noopener">원문</a>
       </h2>
       <ul class="summary">
-        <li>Anthropic의 Sholto Douglas가 새 모델을 먼저 공개한 뒤에야 내부 개발에 쓰자는 Dwarkesh Patel의 제안에 대체로 찬성했다.</li>
-        <li>다만 90일은 너무 길다며, 2주에서 시작해 정부가 조절하는 손잡이처럼 쓰자고 했다.</li>
-        <li>그는 “랩이 경제 전체를 빨아들이는 독점체가 되면 모두에게 나쁘다”고 썼다.</li>
+        <li>OpenAI가 캘리포니아 주와 계약을 맺고 주·지방 정부 직원에게 ChatGPT Enterprise를 제공한다.</li>
+        <li>사용자당 월 플랫폼 요금이 없고, 사용량은 50% 할인된다.</li>
+        <li>최소 좌석 수나 지출 약정도 없어 작은 시·군도 바로 시작할 수 있다.</li>
       </ul>
-      <div class="why"><em>왜</em> Anthropic 안에서도 공개 지연 아이디어를 진지하게 받는 목소리가 나왔다. 대기 기간 논의가 몇 주 단위의 구체적 숫자로 좁혀지고 있다.</div>
+      <div class="why"><em>왜</em> OpenAI 본사가 있는 주 정부가 통째로 들어왔다. 다른 주와 지방 정부도 비슷한 조건을 요구하게 될 수 있다.</div>
     </article>
     <article class="item">
-      <div class="who">Mitchell Hashimoto</div>
+      <div class="who">Kevin Roose · Machine Gods</div>
       <h2 class="title">
-        <a href="articles/mitchellh-rex-public.html">미첼 하시모토의 새 터미널 Rex, 이제 누구나 쓴다</a>
-        <span class="domain">(x.com)</span>
-        <a class="ext-link" href="https://x.com/mitchellh/status/2128542537535365125" target="_blank" rel="noopener">원문</a>
+        <a href="articles/machinegods-ai-grief.html">Kevin Roose “수학자들은 AI 앞에서 애도의 5단계를 겪는다”</a>
+        <span class="domain">(machinegods.fm)</span>
+        <a class="ext-link" href="https://machinegods.fm/transcripts/13/" target="_blank" rel="noopener">원문</a>
       </h2>
       <ul class="summary">
-        <li>Mitchell Hashimoto가 만든 터미널 Rex가 모두에게 공개됐다.</li>
-        <li>Rex는 원격 서버의 작업 세션을 어느 기기에서든 그대로 이어 받게 해 준다.</li>
-        <li>에이전트와 스크립트가 명령으로 창을 열고, 끝나길 기다리고, 화면을 읽을 수 있다.</li>
+        <li>Kevin Roose가 팟캐스트 Machine Gods에서 혼자 진행하는 영상 에세이를 냈다.</li>
+        <li>수학자들이 AI를 대하는 반응을 부정·분노·타협·우울·수용의 다섯 단계에 맞춰 봤다.</li>
+        <li>올해 필즈상 수상자 Jacob Tsimerman은 리만 가설 증명 소식이 “명치를 맞은 듯했다”고 말했다.</li>
       </ul>
-      <div class="why"><em>왜</em> 코딩 에이전트를 여러 서버에서 돌린다면 시험해 볼 만하다. 지금은 macOS·iOS 클라이언트가 먼저이고 Windows·Linux는 시험 중이다.</div>
-    </article>
-    <article class="item">
-      <div class="who">Terence Tao 블로그 · 게스트 Paul-Olivier Dehaye</div>
-      <h2 class="title">
-        <a href="articles/tao-blog-embeddings.html">“수학자들은 AI 회사에 자기 임베딩을 요구하라”</a>
-        <span class="domain">(terrytao.wordpress.com)</span>
-        <a class="ext-link" href="https://terrytao.wordpress.com/2026/12/03/who-owns-the-embedding-of-your-mathematics/" target="_blank" rel="noopener">원문</a>
-      </h2>
-      <ul class="summary">
-        <li>Terence Tao 블로그에 데이터 권리 운동가 Paul-Olivier Dehaye의 게스트 글이 올라왔다.</li>
-        <li>그는 수학자들이 AI 회사에 자기 대화의 임베딩과 추론 데이터를 GDPR로 요구해야 한다고 주장했다.</li>
-        <li>본인이 9월 OpenAI에 요청했지만 임베딩은 받지 못했다고 밝혔다.</li>
-      </ul>
-      <div class="why"><em>왜</em> AI와 함께 낸 수학 결과의 공로 다툼이 데이터 접근권 문제로 번지고 있다. 유럽에서 AI를 쓰는 연구자라면 접근 요청을 해 볼 수 있다.</div>
+      <div class="why"><em>왜</em> 수학에서 먼저 벌어진 일이 다른 직업에도 올 수 있다는 이야기다. 내 일의 어느 부분을 AI에 넘길지 미리 생각해 볼 계기가 된다.</div>
     </article>
     <article class="item">
       <div class="who">Latent Space</div>
       <h2 class="title">
-        <a href="articles/latent-kosuri-drug-discovery.html">“AI는 생물학보다 과학적 방법을 먼저 익힐 수 있다”</a>
+        <a href="articles/latent-aa-v5.html">Artificial Analysis v5, 점수 60%를 비공개 시험으로</a>
         <span class="domain">(latent.space)</span>
-        <a class="ext-link" href="https://latent.space/p/why_llms_may_get_the_scientific_method_before_they_get_biology_sri_kosuri_octant/" target="_blank" rel="noopener">원문</a>
+        <a class="ext-link" href="https://latent.space/p/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt/" target="_blank" rel="noopener">원문</a>
       </h2>
       <ul class="summary">
-        <li>Octant 공동창업자 Sri Kosuri가 Latent Space에서 AI 신약 개발을 이야기했다.</li>
-        <li>그는 LLM이 세포 시뮬레이션보다 다음 실험을 고르는 일을 먼저 잘하게 될 수 있다고 봤다.</li>
-        <li>에이전트를 최고 신약 연구자와 실제 예산·대기 시간으로 겨루게 하는 평가를 제안했다.</li>
+        <li>Artificial Analysis 공동창업자 Micah Hill-Smith와 George Cameron이 Latent Space에 다시 나왔다.</li>
+        <li>새 Intelligence Index v5는 점수의 60%를 비공개 시험이나 정답을 숨긴 평가에서 가져온다.</li>
+        <li>토큰이 싸도 몇 시간 도는 에이전트 작업은 오히려 비쌀 수 있다는 점도 짚었다.</li>
       </ul>
-      <div class="why"><em>왜</em> 가상 세포 모델을 기다리지 않아도 에이전트가 실험 순서를 정하는 일부터 쓸 수 있다는 관점이다. 신약 쪽 에이전트를 만드는 팀에 참고가 된다.</div>
+      <div class="why"><em>왜</em> 랩들이 공개 벤치마크에 맞춰 학습하는 문제를 리더보드가 직접 막기 시작했다. 모델을 고를 때 v5 점수와 작업당 비용을 같이 보면 된다.</div>
     </article>
     <article class="item">
-      <div class="who">a16z</div>
+      <div class="who">Latent Space · AINews</div>
       <h2 class="title">
-        <a href="articles/a16z-pangram-detection.html">Pangram CEO “모델이 좋아져도 AI 글 판별은 어려워지지 않는다”</a>
-        <span class="domain">(a16z.simplecast.com)</span>
-        <a class="ext-link" href="https://a16z.simplecast.com/episodes/why-it-still-matters-to-know-whats-ai-pangrams-max-spero-HCxtfBPX" target="_blank" rel="noopener">원문</a>
+        <a href="articles/ainews-cognition-baseten.html">Cognition 780억 달러, Baseten 300억 달러… 봇이 돈을 끈다</a>
+        <span class="domain">(latent.space)</span>
+        <a class="ext-link" href="https://latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot/" target="_blank" rel="noopener">원문</a>
       </h2>
       <ul class="summary">
-        <li>a16z의 Olivia Moore가 AI 판별 회사 Pangram의 CEO Max Spero와 이야기했다.</li>
-        <li>Spero는 더 좋은 모델이 꼭 더 판별하기 어려운 건 아니라고 말했다.</li>
-        <li>판별 신호가 “delve” 같은 단어에서 글 전체에 걸친 미묘한 패턴으로 옮겨 갔다는 설명이다.</li>
+        <li>Devin을 만드는 Cognition이 30억 달러 넘게 투자받으며 기업가치 780억 달러가 됐다.</li>
+        <li>추론 인프라 회사 Baseten도 30억 달러 시리즈 G로 300억 달러 가치를 인정받았다.</li>
+        <li>AINews는 팀 채팅에 들어가 일하는 “봇” 형태가 추론 수요와 매출을 끌어올린다고 봤다.</li>
       </ul>
-      <div class="why"><em>왜</em> AI 글을 쓰고 읽는 사람 모두에게 공개 여부가 다시 중요해지고 있다. a16z는 같은 날 Pangram 투자도 발표했다.</div>
+      <div class="why"><em>왜</em> 코딩 에이전트와 그 뒤의 추론 인프라에 돈이 몰린다. 에이전트를 슬랙 같은 협업 도구 안에 넣는 방식이 표준이 될지 볼 만하다.</div>
+    </article>
+    <article class="item">
+      <div class="who">Latent Space</div>
+      <h2 class="title">
+        <a href="articles/latent-grok-bot.html">한 달 PR 1만 1천 건, 팀원마다 봇이 붙으면</a>
+        <span class="domain">(latent.space)</span>
+        <a class="ext-link" href="https://latent.space/p/deep_dive_on_grok_bot_1_0_lauren_tan_matt_palmer_spacexsi/" target="_blank" rel="noopener">원문</a>
+      </h2>
+      <ul class="summary">
+        <li>Latent Space가 SpaceXSI(옛 Cursor 팀)의 Lauren Tan, Matt Palmer와 Grok Bot 1.0을 다뤘다.</li>
+        <li>봇이 슬랙 스레드와 회의에 들어와 일을 이어받고, 다른 동료의 봇과 대화해 PR까지 가져온다.</li>
+        <li>Lauren의 팀은 10월에 PR 약 1만 1천 건을 병합했지만, 새 기능은 5분의 1이 안 됐다고 했다.</li>
+      </ul>
+      <div class="why"><em>왜</em> 에이전트가 IDE 밖 팀 채팅으로 나오고 있다. PR 수보다 되돌림 비율과 성능 지표를 같이 봐야 한다는 점도 참고할 만하다.</div>
+    </article>
+    <article class="item">
+      <div class="who">SemiAnalysis</div>
+      <h2 class="title">
+        <a href="articles/semianalysis-annapurna.html">Amazon, 칩을 직접 팔고 오픈 모델 Ergo까지 냈다</a>
+        <span class="domain">(newsletter.semianalysis.com)</span>
+        <a class="ext-link" href="https://newsletter.semianalysis.com/p/the-everything-store-now-sells-annapurna" target="_blank" rel="noopener">원문</a>
+      </h2>
+      <ul class="summary">
+        <li>SemiAnalysis가 AWS re:Invent 2026 발표를 정리하며 Amazon 칩 조직 Annapurna를 집중 분석했다.</li>
+        <li>SRAM 기반 디코드 칩 Trainium3SR은 1.1조 파라미터 오픈 모델 Ergo를 사용자당 초당 2,200토큰으로 돌렸다.</li>
+        <li>Amazon은 내년부터 Trainium3를 AWS 밖에도 직접 팔 계획이다.</li>
+      </ul>
+      <div class="why"><em>왜</em> Nvidia·Cerebras가 있던 초고속 추론 칩 시장에 Amazon이 들어왔다. 지연 시간이 중요한 에이전트 서비스라면 선택지가 하나 늘었다.</div>
     </article>
 
     <footer>agi-tracker · GeekNews 스타일 · 점수/댓글 없음</footer>

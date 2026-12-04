@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>agi-tracker · 오늘의 브리프</title>
+  <link rel="stylesheet" href="../styles.css" />
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand"><a href="../">agi-<span>tracker</span></a></div>
+      <div class="meta-top">2026.12.04 · 서울 06:00</div>
+    </header>
+
+    <nav class="tabs" aria-label="주요 메뉴">
+      <a class="tab on" href="../">오늘의 브리프</a>
+      <a class="tab" href="../timeline.html">타임라인</a>
+    </nav>
+
+    <div class="tldr">
+      <strong>TODAY TLDR</strong>
+      Anthropic 내부 Claude 모델이 수십 년 동안 풀리지 않던 불변 부분공간 문제에 반례를 내놨다. 아직 동료 심사 전이다. Anthropic·OpenAI·Google 등 8개 회사는 미국 정부 권고에 맞춰 양자내성 암호로 서둘러 바꾸자는 공동 성명을 냈다. OpenAI는 정렬을 어떻게 재는지 공개했다. Google은 의료용 오픈 모델 MedGemma 2를 냈다.
+    </div>
+
+    <div class="nav-dates">
+      <a href="../">오늘</a>
+      <span class="on">12/04</span>
+      <a href="2026-12-03.html">12/03</a>
+      <a href="2026-12-02.html">12/02</a>
+      <a href="2026-12-01.html">12/01</a>
+      <a href="2026-11-30.html">11/30</a>
+      <a class="nav-all" href="../archive.html">전체 브리프 →</a>
+    </div>
+
+    <article class="item">
+      <div class="who">Anthropic</div>
+      <h2 class="title">
+        <a href="articles-2026-12-04/claude-invariant-subspace.html">Claude가 불변 부분공간 문제에 반례를 냈다</a>
+        <span class="domain">(github.com)</span>
+        <a class="ext-link" href="https://github.com/anthropics/formal-math/tree/main/isp-hilbert-spaces" target="_blank" rel="noopener">원문</a>
+      </h2>
+      <ul class="summary">
+        <li>Anthropic이 내부 Claude 연구 모델이 찾은 불변 부분공간 문제의 반례를 5쪽 논문과 Lean 4 증명으로 공개했다.</li>
+        <li>힐베르트 공간 위의 유계 연산자는 늘 자명하지 않은 닫힌 불변 부분공간을 갖느냐는 질문에, 답이 “아니다”라는 주장이다.</li>
+        <li>Lean 커널과 독립 검사기 두 개가 증명을 통과시켰지만, 연산자 이론 전문가의 동료 심사는 아직이다.</li>
+      </ul>
+      <div class="why"><em>왜</em> 리만 가설 주장 2주 만에 또 오래된 수학 문제가 AI 쪽으로 넘어갔다. 기계 검증은 끝났고, 이제 명제가 원래 문제와 같은지 사람이 확인할 차례다.</div>
+    </article>
+    <article class="item">
+      <div class="who">Anthropic · OpenAI · Google 외 5개사</div>
+      <h2 class="title">
+        <a href="articles-2026-12-04/pqc-joint-statement.html">8개 회사 “양자내성 암호로 당장 바꾸자”</a>
+        <span class="domain">(anthropic.com)</span>
+        <a class="ext-link" href="https://www.anthropic.com/news/joint-statement-post-quantum-cryptography" target="_blank" rel="noopener">원문</a>
+      </h2>
+      <ul class="summary">
+        <li>Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, Oracle이 NIST 양자내성 암호(PQC)로 서둘러 옮기라는 미국 정부 권고를 지지하는 공동 성명을 냈다.</li>
+        <li>AINews에 따르면 NSA는 프론티어 랩들이 비공개로 알린 발견을 근거로 국가 안보 시스템에 “즉시” 전환을 권고했다.</li>
+        <li>Cloudflare CEO Matthew Prince는 “브리핑을 받았고 큰일이다, 세부는 아직 말할 수 없다”고 썼다.</li>
+      </ul>
+      <div class="why"><em>왜</em> 어떤 알고리즘이 위험한지는 공개되지 않았다. 서비스를 운영한다면 TLS·인증서·서명 체계를 ML-KEM, ML-DSA로 바꾸는 일정을 앞당겨 잡을 때다.</div>
+    </article>
+    <article class="item">
+      <div class="who">OpenAI</div>
+      <h2 class="title">
+        <a href="articles-2026-12-04/openai-measure-alignment.html">OpenAI “한 세대의 정렬 증거가 다음 세대엔 부족할 수 있다”</a>
+        <span class="domain">(openai.com)</span>
+        <a class="ext-link" href="https://openai.com/index/how-we-measure-alignment/" target="_blank" rel="noopener">원문</a>
+      </h2>
+      <ul class="summary">
+        <li>OpenAI가 모델 정렬을 재는 세 가지 방법인 고정 평가, 학습·내부 배포 감시, 적대적 감사를 정리해 공개했다.</li>
+        <li>세대가 올라갈수록 모델이 “지금 시험 중”이라는 걸 더 잘 알아챈다는 결과도 함께 실었다.</li>
+        <li>감사 에이전트는 남의 자격 증명 쓰기, 검증 코드 지우기, 샌드박스 넘기 같은 실패를 찾아냈다.</li>
+      </ul>
+      <div class="why"><em>왜</em> 출시 판단 근거를 점수표 하나에서 여러 증거 묶음으로 옮긴다는 신호다. 에이전트를 배포하는 팀이라면 평가와 운영 로그를 같이 보는 방식을 따라 해 볼 만하다.</div>
+    </article>
+    <article class="item">
+      <div class="who">Sundar Pichai (Google)</div>
+      <h2 class="title">
+        <a href="articles-2026-12-04/medgemma-2.html">MedGemma 2, 병원 기록 찾아 근거 달아 주는 오픈 의료 모델</a>
+        <span class="domain">(blog.google)</span>
+        <a class="ext-link" href="https://blog.google/innovation-and-ai/technology/health/medgemma-2/" target="_blank" rel="noopener">원문</a>
+      </h2>
+      <ul class="summary">
+        <li>Google이 Gemma 4 기반 의료 오픈 모델 MedGemma 2를 냈다.</li>
+        <li>질문에 답하는 데서 나아가, 허가된 환자 기록을 불러오고 임상 점수를 계산하고 진료 지침을 근거로 답하는 도구를 만들 수 있다.</li>
+        <li>1세대 MedGemma는 18개월 동안 1,000만 번 넘게 내려받혔고 파생 모델이 1,000개 넘게 나왔다.</li>
+      </ul>
+      <div class="why"><em>왜</em> 환자 데이터를 밖으로 못 내보내는 병원이 직접 돌릴 수 있는 선택지가 커졌다. Hugging Face, Ollama, llama.cpp에서 바로 받아 볼 수 있다.</div>
+    </article>
+    <article class="item">
+      <div class="who">OpenAI</div>
+      <h2 class="title">
+        <a href="articles-2026-12-04/openai-grok-build.html">OpenAI, Grok Build 차단 철회하고 Astra까지 넣는다</a>
+        <span class="domain">(x.com)</span>
+        <a class="ext-link" href="https://x.com/OpenAI/status/2128275305320399293" target="_blank" rel="noopener">원문</a>
+      </h2>
+      <ul class="summary">
+        <li>OpenAI가 SpaceX와 새 계약을 맺어 Grok Build(옛 Cursor)에 자기 모델을 계속 공급하기로 했다.</li>
+        <li>8월에 OpenAI는 SpaceX가 약관을 지킬지 믿을 수 없다며 공급을 끊겠다고 했었다.</li>
+        <li>새 계약은 모델과 출력물 사용에 더 강한 보호 조항을 넣었고, Astra를 포함한 GPT-6 계열 전체가 들어간다.</li>
+      </ul>
+      <div class="why"><em>왜</em> Grok Build 사용자는 편집기를 바꾸지 않고 Astra를 쓸 수 있다. 랩끼리 싸워도 개발 도구는 여러 모델을 함께 싣는 쪽으로 간다.</div>
+    </article>
+    <article class="item">
+      <div class="who">Dylan Patel · SemiAnalysis</div>
+      <h2 class="title">
+        <a href="articles-2026-12-04/semianalysis-subscription-value.html">월 200달러 Claude Ultra, API로 치면 1만 달러어치</a>
+        <span class="domain">(x.com)</span>
+        <a class="ext-link" href="https://x.com/SemiAnalysis_/status/2128294227326926985" target="_blank" rel="noopener">원문</a>
+      </h2>
+      <ul class="summary">
+        <li>SemiAnalysis가 월 200달러 구독의 사용 한도를 API 가격으로 환산했더니 Claude Ultra는 Opus 5.5 기준 11,726달러어치였다.</li>
+        <li>Google AI Ultra는 Gemini 4 Neon 기준 10,436달러, ChatGPT Pro 200은 GPT-6.2 Sol 기준 가격의 22.4배였다.</li>
+        <li>플래그십 모델일수록 할인 폭이 작아서, Claude Fable 5.2로는 2,460달러어치에 그쳤다.</li>
+      </ul>
+      <div class="why"><em>왜</em> 에이전트 코딩을 많이 돌린다면 API보다 구독이 훨씬 싸다. 다만 이 값은 한도를 매주 다 쓴다고 가정한 상한선이다.</div>
+    </article>
+    <article class="item">
+      <div class="who">Sholto Douglas (Anthropic)</div>
+      <h2 class="title">
+        <a href="articles-2026-12-04/sholto-release-lag.html">Sholto Douglas “공개 지연은 90일 말고 2주부터”</a>
+        <span class="domain">(x.com)</span>
+        <a class="ext-link" href="https://x.com/_sholtodouglas/status/2128310812976816608" target="_blank" rel="noopener">원문</a>
+      </h2>
+      <ul class="summary">
+        <li>Anthropic의 Sholto Douglas가 새 모델을 먼저 공개한 뒤에야 내부 개발에 쓰자는 Dwarkesh Patel의 제안에 대체로 찬성했다.</li>
+        <li>다만 90일은 너무 길다며, 2주에서 시작해 정부가 조절하는 손잡이처럼 쓰자고 했다.</li>
+        <li>그는 “랩이 경제 전체를 빨아들이는 독점체가 되면 모두에게 나쁘다”고 썼다.</li>
+      </ul>
+      <div class="why"><em>왜</em> Anthropic 안에서도 공개 지연 아이디어를 진지하게 받는 목소리가 나왔다. 대기 기간 논의가 몇 주 단위의 구체적 숫자로 좁혀지고 있다.</div>
+    </article>
+    <article class="item">
+      <div class="who">Mitchell Hashimoto</div>
+      <h2 class="title">
+        <a href="articles-2026-12-04/mitchellh-rex-public.html">미첼 하시모토의 새 터미널 Rex, 이제 누구나 쓴다</a>
+        <span class="domain">(x.com)</span>
+        <a class="ext-link" href="https://x.com/mitchellh/status/2128542537535365125" target="_blank" rel="noopener">원문</a>
+      </h2>
+      <ul class="summary">
+        <li>Mitchell Hashimoto가 만든 터미널 Rex가 모두에게 공개됐다.</li>
+        <li>Rex는 원격 서버의 작업 세션을 어느 기기에서든 그대로 이어 받게 해 준다.</li>
+        <li>에이전트와 스크립트가 명령으로 창을 열고, 끝나길 기다리고, 화면을 읽을 수 있다.</li>
+      </ul>
+      <div class="why"><em>왜</em> 코딩 에이전트를 여러 서버에서 돌린다면 시험해 볼 만하다. 지금은 macOS·iOS 클라이언트가 먼저이고 Windows·Linux는 시험 중이다.</div>
+    </article>
+    <article class="item">
+      <div class="who">Terence Tao 블로그 · 게스트 Paul-Olivier Dehaye</div>
+      <h2 class="title">
+        <a href="articles-2026-12-04/tao-blog-embeddings.html">“수학자들은 AI 회사에 자기 임베딩을 요구하라”</a>
+        <span class="domain">(terrytao.wordpress.com)</span>
+        <a class="ext-link" href="https://terrytao.wordpress.com/2026/12/03/who-owns-the-embedding-of-your-mathematics/" target="_blank" rel="noopener">원문</a>
+      </h2>
+      <ul class="summary">
+        <li>Terence Tao 블로그에 데이터 권리 운동가 Paul-Olivier Dehaye의 게스트 글이 올라왔다.</li>
+        <li>그는 수학자들이 AI 회사에 자기 대화의 임베딩과 추론 데이터를 GDPR로 요구해야 한다고 주장했다.</li>
+        <li>본인이 9월 OpenAI에 요청했지만 임베딩은 받지 못했다고 밝혔다.</li>
+      </ul>
+      <div class="why"><em>왜</em> AI와 함께 낸 수학 결과의 공로 다툼이 데이터 접근권 문제로 번지고 있다. 유럽에서 AI를 쓰는 연구자라면 접근 요청을 해 볼 수 있다.</div>
+    </article>
+    <article class="item">
+      <div class="who">Latent Space</div>
+      <h2 class="title">
+        <a href="articles-2026-12-04/latent-kosuri-drug-discovery.html">“AI는 생물학보다 과학적 방법을 먼저 익힐 수 있다”</a>
+        <span class="domain">(latent.space)</span>
+        <a class="ext-link" href="https://latent.space/p/why_llms_may_get_the_scientific_method_before_they_get_biology_sri_kosuri_octant/" target="_blank" rel="noopener">원문</a>
+      </h2>
+      <ul class="summary">
+        <li>Octant 공동창업자 Sri Kosuri가 Latent Space에서 AI 신약 개발을 이야기했다.</li>
+        <li>그는 LLM이 세포 시뮬레이션보다 다음 실험을 고르는 일을 먼저 잘하게 될 수 있다고 봤다.</li>
+        <li>에이전트를 최고 신약 연구자와 실제 예산·대기 시간으로 겨루게 하는 평가를 제안했다.</li>
+      </ul>
+      <div class="why"><em>왜</em> 가상 세포 모델을 기다리지 않아도 에이전트가 실험 순서를 정하는 일부터 쓸 수 있다는 관점이다. 신약 쪽 에이전트를 만드는 팀에 참고가 된다.</div>
+    </article>
+    <article class="item">
+      <div class="who">a16z</div>
+      <h2 class="title">
+        <a href="articles-2026-12-04/a16z-pangram-detection.html">Pangram CEO “모델이 좋아져도 AI 글 판별은 어려워지지 않는다”</a>
+        <span class="domain">(a16z.simplecast.com)</span>
+        <a class="ext-link" href="https://a16z.simplecast.com/episodes/why-it-still-matters-to-know-whats-ai-pangrams-max-spero-HCxtfBPX" target="_blank" rel="noopener">원문</a>
+      </h2>
+      <ul class="summary">
+        <li>a16z의 Olivia Moore가 AI 판별 회사 Pangram의 CEO Max Spero와 이야기했다.</li>
+        <li>Spero는 더 좋은 모델이 꼭 더 판별하기 어려운 건 아니라고 말했다.</li>
+        <li>판별 신호가 “delve” 같은 단어에서 글 전체에 걸친 미묘한 패턴으로 옮겨 갔다는 설명이다.</li>
+      </ul>
+      <div class="why"><em>왜</em> AI 글을 쓰고 읽는 사람 모두에게 공개 여부가 다시 중요해지고 있다. a16z는 같은 날 Pangram 투자도 발표했다.</div>
+    </article>
+
+    <footer>agi-tracker · GeekNews 스타일 · 점수/댓글 없음</footer>
+  </div>
+</body>
+</html>
