@@ -1311,6 +1311,26 @@
       "detail": "archive/articles-2026-12-04/claude-invariant-subspace.html",
       "url": "https://github.com/anthropics/formal-math/tree/main/isp-hilbert-spaces",
       "takes": []
+    },
+    {
+      "id": "openai-anthropic-crypto-weakness",
+      "date": "2026-12-06",
+      "lab": "anthropic",
+      "title": "OpenAI·Anthropic 모델, 인터넷 암호의 수학적 약점 발견",
+      "summary": "OpenAI와 Anthropic 연구진이 출시 전 모델을 시험하다가 지금 인터넷을 지키는 일부 암호에서 수학적 약점을 각자 찾았다. 두 회사는 미국 정부에 먼저 알렸고, 정부는 12월 2일 양자내성 암호 전환을 서두르라고 했다. 두 회사는 자기 시스템 전환을 2027년 상반기로 앞당긴다.",
+      "axes": [
+        "science",
+        "safety"
+      ],
+      "impact": "big",
+      "key": {
+        "value": "2027 상반기",
+        "label": "두 회사 자체 시스템의 양자내성 암호 전환 목표 (몇 년 뒤에서 앞당김)",
+        "source_url": "https://www.anthropic.com/news/joint-statement-cryptography"
+      },
+      "detail": "articles/openai-anthropic-crypto-weakness.html",
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "takes": []
     }
   ]
 }
