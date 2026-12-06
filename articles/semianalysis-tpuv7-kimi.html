@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>SemiAnalysis “TPUv7, 달러당 성능 GB200의 2.3배” — agi-tracker</title>
+  <link rel="stylesheet" href="../styles.css" />
+</head>
+<body>
+  <div class="wrap">
+    <a class="back" href="../">← 피드로</a>
+
+    <div class="article-who">Dylan Patel · SemiAnalysis · <span class="article-date">2026-12-07 Seoul</span></div>
+    <h1 class="article-title">SemiAnalysis “TPUv7, 달러당 성능 GB200의 2.3배”</h1>
+    <div class="source-line">
+      원문 · <a href="https://x.com/SemiAnalysis_/status/2129657234112090589" target="_blank" rel="noopener">SemiAnalysis X (1/2)</a> · <a href="https://x.com/SemiAnalysis_/status/2129657235903062390" target="_blank" rel="noopener">SemiAnalysis X (2/2)</a>
+    </div>
+
+    <div class="article-body">
+      <h2>한눈에</h2>
+
+      <p>
+        SemiAnalysis가 12월 6일(미국 시간) Google TPUv7의 새 추론 성능 결과를 소개했다. 대상은 파라미터 2.8조 개짜리 Kimi K3.1 Pro 모델이다.
+      </p>
+
+      <p>
+        에이전트처럼 긴 작업을 처리하는 추론에서 TPUv7은 Nvidia GB300 NVL72와 비슷한 성능을 냈다. GB200 NVL72와 비교하면 달러당 성능이 2.3배 넘게 높았다.
+      </p>
+
+      <h2>어떻게 했나</h2>
+
+      <p>
+        이번 결과에는 vLLM의 TPU 버전과 KV 캐시(앞서 계산한 내용을 저장해 두는 메모리)를 옮기는 기술이 쓰였다. 질문을 읽는 단계와 답을 쓰는 단계를 다른 칩에 나눠 맡기는 방식도 썼다.
+      </p>
+
+      <p>
+        Google은 TPU 묶음을 칩 80개짜리로 넓혀 이 구성을 돌렸다. Google과 vLLM을 만든 Inferact가 최적화를 절반씩 맡았다.
+      </p>
+
+      <h2>왜 중요한가</h2>
+
+      <p>
+        SemiAnalysis는 Nvidia가 강한 이유 중 하나가 개발자 생태계라고 짚었다. 이번 결과는 바깥 개발자들이 TPU를 쓰는 흐름이 빠르게 커지고 있다는 신호라고 봤다.
+      </p>
+
+      <p>
+        하루 전 SemiAnalysis는 vLLM이 6주 만에 GB300 NVL72에서 DeepSeek V4.1 Flash 성능을 1.7배 넘게 올렸다고도 전했다. 소프트웨어 최적화가 하드웨어만큼 비용을 바꾸는 중이다.
+      </p>
+
+      <h2>어떻게 바뀌나</h2>
+
+      <p>
+        큰 모델을 직접 서비스하는 회사라면 이제 GPU만 볼 이유가 줄었다. 다만 이번 수치는 특정 모델과 특정 작업 기준이라는 점은 기억해 둘 만하다.
+      </p>
+    </div>
+  </div>
+</body>
+</html>

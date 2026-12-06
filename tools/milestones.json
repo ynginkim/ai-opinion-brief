@@ -1328,9 +1328,15 @@
         "label": "두 회사 자체 시스템의 양자내성 암호 전환 목표 (몇 년 뒤에서 앞당김)",
         "source_url": "https://www.anthropic.com/news/joint-statement-cryptography"
       },
-      "detail": "articles/openai-anthropic-crypto-weakness.html",
+      "detail": "archive/articles-2026-12-06/openai-anthropic-crypto-weakness.html",
       "url": "https://www.anthropic.com/news/joint-statement-cryptography",
-      "takes": []
+      "takes": [
+        {
+          "url": "https://a16z.simplecast.com/episodes/sam-altman-were-on-the-eve-of-the-singularity-SWw0UeIm",
+          "title": "Sam Altman: 양자내성 암호 전환 경쟁",
+          "summary": "Sam Altman이 a16z 팟캐스트 첫 주제로 양자내성 암호 전환 경쟁을 다뤘다. 빠르게 좋아진 AI의 수학 능력 때문에 암호에 대한 생각이 바뀌었다고 했다."
+        }
+      ]
     }
   ]
 }
