@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>agi-tracker · 오늘의 브리프</title>
+  <link rel="stylesheet" href="../styles.css" />
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand"><a href="../">agi-<span>tracker</span></a></div>
+      <div class="meta-top">2026.12.07 · 서울 06:00</div>
+    </header>
+
+    <nav class="tabs" aria-label="주요 메뉴">
+      <a class="tab on" href="../">오늘의 브리프</a>
+      <a class="tab" href="../timeline.html">타임라인</a>
+    </nav>
+
+    <div class="tldr">
+      <strong>TODAY TLDR</strong>
+      Satya Nadella가 “AI를 얼마나 똑똑하게 만드느냐만큼, 일 하나에 얼마의 지능을 쓸지가 중요하다”는 에세이를 냈다. Sam Altman은 a16z 팟캐스트에서 “특이점 바로 앞에 와 있다”며 에이전트 수천 개를 한 문제에 붙이는 시대를 이야기했다. SemiAnalysis는 Google TPUv7이 에이전트 추론에서 GB200 NVL72보다 달러당 성능이 2.3배 넘게 높았다고 전했다. Google은 Antigravity에서 Gemini 4 Neon 캐시를 고쳐 같은 한도로 일을 75% 가까이 더 하게 했다.
+    </div>
+
+    <div class="nav-dates">
+      <a href="../">오늘</a>
+      <span class="on">12/07</span>
+      <a href="2026-12-06.html">12/06</a>
+      <a href="2026-12-05.html">12/05</a>
+      <a href="2026-12-04.html">12/04</a>
+      <a href="2026-12-03.html">12/03</a>
+      <a class="nav-all" href="../archive.html">전체 브리프 →</a>
+    </div>
+
+    <article class="item">
+      <div class="who">Satya Nadella (Microsoft)</div>
+      <h2 class="title">
+        <a href="articles-2026-12-07/nadella-two-frontiers.html">Satya Nadella “일마다 지능이 얼마나 필요한지 따져라”</a>
+        <span class="domain">(x.com)</span>
+        <a class="ext-link" href="https://x.com/satyanadella/status/2129601701812592963" target="_blank" rel="noopener">원문</a>
+      </h2>
+      <ul class="summary">
+        <li>Satya Nadella가 X에 에세이 「The Two Frontiers of Intelligence」를 올렸다.</li>
+        <li>더 똑똑한 AI를 만드는 경쟁 말고, 같은 결과를 더 싸게 내는 경쟁이 진짜 일이 일어나는 곳이라고 했다.</li>
+        <li>쉬운 일은 작은 모델에, 어렵고 중요한 일만 프론티어 모델에 보내라고 권했다.</li>
+      </ul>
+      <div class="why"><em>왜</em> 회사에서 AI를 쓴다면 “가장 좋은 모델” 대신 일마다 맞는 모델과 평가 기준부터 정하자는 이야기다.</div>
+    </article>
+    <article class="item">
+      <div class="who">Sam Altman (a16z)</div>
+      <h2 class="title">
+        <a href="articles-2026-12-07/altman-a16z-singularity.html">Sam Altman “특이점 바로 앞에 와 있다”</a>
+        <span class="domain">(a16z.simplecast.com)</span>
+        <a class="ext-link" href="https://a16z.simplecast.com/episodes/sam-altman-were-on-the-eve-of-the-singularity-SWw0UeIm" target="_blank" rel="noopener">원문</a>
+      </h2>
+      <ul class="summary">
+        <li>Sam Altman이 a16z 팟캐스트에서 Ben Horowitz·Erik Torenberg와 약 45분 동안 이야기했다.</li>
+        <li>그는 “샌프란시스코 사람들이 맞다, 우리는 특이점 바로 앞에 있다”고 말했다.</li>
+        <li>수학에서 에이전트 1만 개가 함께 일하는 것을 보고, 한 문제에 쓸 수 있는 컴퓨팅이 크게 늘었다고 했다.</li>
+      </ul>
+      <div class="why"><em>왜</em> OpenAI가 다음 모델을 “못 하던 발명을 하는 도구”로 본다는 신호다. 컴퓨팅 수요 전망을 읽을 때 참고할 만하다.</div>
+    </article>
+    <article class="item">
+      <div class="who">Dylan Patel · SemiAnalysis</div>
+      <h2 class="title">
+        <a href="articles-2026-12-07/semianalysis-tpuv7-kimi.html">SemiAnalysis “TPUv7, 달러당 성능 GB200의 2.3배”</a>
+        <span class="domain">(x.com)</span>
+        <a class="ext-link" href="https://x.com/SemiAnalysis_/status/2129657234112090589" target="_blank" rel="noopener">원문</a>
+      </h2>
+      <ul class="summary">
+        <li>SemiAnalysis는 Google TPUv7으로 2.8조 파라미터 모델 Kimi K3.1 Pro를 돌린 새 추론 결과를 공개했다.</li>
+        <li>에이전트 추론 작업에서 TPUv7은 GB300 NVL72와 맞먹고, GB200 NVL72보다 달러당 성능이 2.3배 넘게 높았다.</li>
+        <li>Google과 vLLM 팀 Inferact가 함께 최적화했다.</li>
+      </ul>
+      <div class="why"><em>왜</em> Nvidia 말고 TPU도 큰 모델 추론에서 진지한 선택지가 됐다. 추론 비용을 따지는 팀이라면 비교 대상에 넣을 만하다.</div>
+    </article>
+    <article class="item">
+      <div class="who">SemiAnalysis · Varun Mohan (Google)</div>
+      <h2 class="title">
+        <a href="articles-2026-12-07/antigravity-neon-cache.html">Antigravity, Neon 캐시 고쳐 같은 한도로 75% 더 일한다</a>
+        <span class="domain">(x.com)</span>
+        <a class="ext-link" href="https://x.com/SemiAnalysis_/status/2129380384475349205" target="_blank" rel="noopener">원문</a>
+      </h2>
+      <ul class="summary">
+        <li>SemiAnalysis는 Google이 Antigravity에서 Gemini 4 Neon의 캐시 문제를 고쳤다고 분석했다.</li>
+        <li>출시 첫 주 Neon 비용의 약 80%가 캐시 실패였는데, 지금은 약 40%로 줄었다.</li>
+        <li>Varun Mohan은 Antigravity 주간 사용자 500만 명 돌파와 함께 컨텍스트 사용량 표시 기능을 알렸다.</li>
+      </ul>
+      <div class="why"><em>왜</em> Antigravity 구독자는 같은 한도로 Neon을 더 오래 쓸 수 있다. API로 Neon을 쓰는 팀은 아직 이 개선을 받지 못했다는 점을 챙겨야 한다.</div>
+    </article>
+    <article class="item">
+      <div class="who">Elon Musk (SpaceXAI)</div>
+      <h2 class="title">
+        <a href="articles-2026-12-07/colossus2-double.html">Elon Musk “Colossus 2, 30일 안에 두 배”</a>
+        <span class="domain">(x.com)</span>
+        <a class="ext-link" href="https://x.com/elonmusk/status/2129507934644396418" target="_blank" rel="noopener">원문</a>
+      </h2>
+      <ul class="summary">
+        <li>Epoch AI 자료로 Colossus 2는 IT 전력 1,246MW로 세계에서 가장 큰 AI 데이터센터다.</li>
+        <li>Elon Musk는 이 숫자가 약 30일 안에 두 배 가까이 될 것이라고 답했다.</li>
+        <li>Epoch AI는 Colossus 2를 SpaceXAI·Anthropic·Cursor 등이 쓴다고 적었다.</li>
+      </ul>
+      <div class="why"><em>왜</em> Epoch 전망보다 빠른 속도라는 주장이다. 실제로 이뤄지는지는 Epoch의 다음 위성 사진 갱신으로 확인해 볼 만하다.</div>
+    </article>
+    <article class="item">
+      <div class="who">Sam Altman · Peter Steinberger</div>
+      <h2 class="title">
+        <a href="articles-2026-12-07/altman-dots-save-money.html">Sam Altman “Dots로 구독료보다 더 아낄 수 있다”</a>
+        <span class="domain">(x.com)</span>
+        <a class="ext-link" href="https://x.com/sama/status/2129644484980085159" target="_blank" rel="noopener">원문</a>
+      </h2>
+      <ul class="summary">
+        <li>Sam Altman은 Plus 구독 뒤 Dots에게 돈 아낄 방법을 찾게 하면 구독료보다 더 아낄 가능성이 크다고 썼다.</li>
+        <li>안 쓰는 구독 해지, 받을 수 있는 환불 찾기, 요금 협상 같은 일을 예로 들었다.</li>
+        <li>Peter Steinberger는 최신 모델이 자기 CLI 없이도 메신저 기록이 담긴 SQLite를 바로 연다고 했다.</li>
+      </ul>
+      <div class="why"><em>왜</em> OpenAI가 Dots를 “돈이 되는 비서”로 내세우기 시작했다. Plus를 쓴다면 구독 정리부터 맡겨 볼 만하다.</div>
+    </article>
+    <article class="item">
+      <div class="who">Lenny&#x27;s Podcast</div>
+      <h2 class="title">
+        <a href="articles-2026-12-07/lenny-fde-serval.html">Lenny’s Podcast “FDE, 지금 가장 빨리 크는 직무”</a>
+        <span class="domain">(lennysnewsletter.com)</span>
+        <a class="ext-link" href="https://www.lennysnewsletter.com/p/inside-techs-fastest-growing-role" target="_blank" rel="noopener">원문</a>
+      </h2>
+      <ul class="summary">
+        <li>Lenny Rachitsky가 Serval의 첫 FDE(현장 배치 엔지니어) Jack Gaul을 인터뷰했다.</li>
+        <li>FDE 채용 공고는 지난 1년 동안 400% 늘었다고 소개했다.</li>
+        <li>Serval은 기업가치 30억 달러가 넘는 AI 기반 ServiceNow 경쟁사로, PM을 한 번도 뽑지 않았다.</li>
+      </ul>
+      <div class="why"><em>왜</em> PM이나 엔지니어라면 고객 현장에 붙는 배치 직무가 다음 커리어 선택지가 될 수 있다.</div>
+    </article>
+    <article class="item">
+      <div class="who">Latent Space</div>
+      <h2 class="title">
+        <a href="articles-2026-12-07/latent-neurips-alphaxiv.html">Latent Space, alphaXiv와 고른 올해의 논문 100편</a>
+        <span class="domain">(latent.space)</span>
+        <a class="ext-link" href="https://latent.space/p/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026/" target="_blank" rel="noopener">원문</a>
+      </h2>
+      <ul class="summary">
+        <li>Latent Space가 NeurIPS 2026을 앞두고 alphaXiv 팀과 올해 다시 읽을 논문을 골랐다.</li>
+        <li>출연자 다섯 명이 한 편씩 골랐고, Recursive Language Models는 두 명이 골랐다.</li>
+        <li>긴 입력 처리, 루프 트랜스포머, 해석 가능성 검증 같은 주제가 올해 흐름으로 꼽혔다.</li>
+      </ul>
+      <div class="why"><em>왜</em> 연말에 올해 연구 흐름을 빠르게 따라잡고 싶다면 읽을 목록으로 쓰기 좋다.</div>
+    </article>
+    <article class="item">
+      <div class="who">Simon Willison</div>
+      <h2 class="title">
+        <a href="articles-2026-12-07/willison-datasette-agent.html">Simon Willison, SQLite 데이터 분석 비서 Datasette Agent 시연</a>
+        <span class="domain">(simonwillison.net)</span>
+        <a class="ext-link" href="https://simonwillison.net/2026/Dec/5/datasette-agent/" target="_blank" rel="noopener">원문</a>
+      </h2>
+      <ul class="summary">
+        <li>Simon Willison이 SQLite 데이터를 분석해 주는 AI 비서 Datasette Agent 시연 영상을 올렸다.</li>
+        <li>Datasette Charts와 연결돼 차트를 만들고, 데이터 빈 구간에 설명 주석도 단다.</li>
+        <li>agent.datasette.io 미리보기에서 GitHub 로그인으로 직접 써 볼 수 있다.</li>
+      </ul>
+      <div class="why"><em>왜</em> 작은 데이터는 SQLite에 넣고 대화로 분석하는 방식을 바로 시험해 볼 수 있다.</div>
+    </article>
+
+    <footer>agi-tracker · GeekNews 스타일 · 점수/댓글 없음</footer>
+  </div>
+</body>
+</html>
