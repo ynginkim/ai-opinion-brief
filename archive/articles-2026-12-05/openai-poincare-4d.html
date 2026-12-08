@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>OpenAI 모델이 매끄러운 4차원 푸앵카레 추측을 반증했다 — agi-tracker</title>
+  <link rel="stylesheet" href="../../styles.css" />
+</head>
+<body>
+  <div class="wrap">
+    <a class="back" href="../../">← 피드로</a>
+
+    <div class="article-who">OpenAI · <span class="article-date">2026-12-05 Seoul</span></div>
+    <h1 class="article-title">OpenAI 모델이 매끄러운 4차원 푸앵카레 추측을 반증했다</h1>
+    <div class="source-line">
+      원문 · <a href="https://github.com/openai/math/blob/main/CONTENTS.md#family-381" target="_blank" rel="noopener">openai/math 저장소 (family 381)</a> · <a href="https://github.com/openai/math/blob/main/history.md" target="_blank" rel="noopener">저장소 업데이트 기록</a> · <a href="https://github.com/openai/math/blob/main/lean/docs/381.md" target="_blank" rel="noopener">Lean 형식화 설명</a> · <a href="https://x.com/danintheory/status/2129019545725829150" target="_blank" rel="noopener">Dan Roberts X</a> · <a href="https://www.nature.com/articles/d41586-026-03994-0" target="_blank" rel="noopener">Nature 보도</a>
+    </div>
+
+    <div class="article-body">
+      <h2>한눈에</h2>
+
+      <p>
+        OpenAI가 12월 5일 오전(한국 시간) 공개 수학 저장소 openai/math에 원고 여섯 편과 Lean 증명을 올렸다. 저장소는 매끄러운 4차원 푸앵카레 추측이 거짓이라고 적었다.
+      </p>
+
+      <p>
+        원고를 올린 커밋은 한국 시간 오전 9시 56분에 찍혔다. 10분 뒤인 오전 10시 6분에 OpenAI의 Dan Roberts가 X에 “We made an exotic update to our math repo.”라고 썼다. 여기서 exotic은 위상적으로는 표준 구와 같지만 매끄럽게는 다른 ‘이국적 구’를 가리킨다.
+      </p>
+
+      <h2>어떤 문제인가</h2>
+
+      <p>
+        매끄러운 4차원 푸앵카레 추측은 이렇게 묻는다. 4차원 구와 위상적으로 같은 매끄러운 공간이 있다면, 그 공간은 매끄럽게도 표준 4차원 구와 같은가.
+      </p>
+
+      <p>
+        위상적으로 같다는 건 찢거나 붙이지 않고 늘이고 구부려서 겹칠 수 있다는 뜻이다. 매끄럽게 같다는 건 그 과정에서 어디에도 꺾인 곳이 없어야 한다는 뜻이다. Nature는 이 추측을 4차원에 남은 마지막 푸앵카레 문제로 소개했다.
+      </p>
+
+      <p>
+        3차원 푸앵카레 추측은 2000년대 초 페렐만이 풀었다. 4차원의 위상적 버전은 1982년 프리드먼이 풀었다. 매끄러운 4차원 버전만 수십 년 동안 열려 있었다.
+      </p>
+
+      <h2>어떻게 반증했나</h2>
+
+      <p>
+        원고 여섯 편은 이국적 4차원 구를 두 가지 방법으로 만든다. 하나는 호바노프 호몰로지를 쓰고, 다른 하나는 비가환 모노폴 개수를 쓴다.
+      </p>
+
+      <p>
+        호바노프 호몰로지 쪽 논문은 만든 공간들이 표준 4차원 구와 위상적으로 같다는 걸 먼저 보인다. 그다음 이 공간들의 호바노프 호몰로지가 표준 구와 다르다는 걸 계산한다. 매끄럽게 같은 공간이면 나올 수 없는 차이다.
+      </p>
+
+      <p>
+        OpenAI는 서로 다른 이국적 4차원 구가 무한히 많다고도 주장한다.
+      </p>
+
+      <h2>Lean은 어디까지 확인했나</h2>
+
+      <p>
+        저장소 업데이트 기록에 따르면, 함께 올린 Lean 증명은 표준 4차원 구와 위상동형이지만 미분동형이 아닌 매끄러운 4차원 다양체가 존재한다는 걸 보인다. 반례가 하나 있다는 것까지다.
+      </p>
+
+      <p>
+        Lean 형식화 설명은 이 증명이 동반 논문들의 논증과는 다르다고 적었다. 무한히 많다는 주장이나 호바노프 호몰로지 논증까지 Lean이 확인한 건 아니다.
+      </p>
+
+      <h2>반응</h2>
+
+      <p>
+        Nature는 12월 5일 이 발표를 보도했다. 올해 AI가 푼 가장 큰 수학 문제 중 하나로, 리만 가설과 나비에-스토크스 문제와 나란히 꼽았다.
+      </p>
+
+      <p>
+        함부르크대 수학자 Paul Wedrich는 Nature에 “세부 내용을 이제 막 보기 시작했다”고 말했다. 제안된 증명이 두 개 있고, 그중 한 구성은 Lean으로 옮겨 검증된 것으로 보인다고 했다.
+      </p>
+
+      <p>
+        텍사스대 오스틴의 위상수학자 Robert Gompf는 skein lasagna 기법이 강력하지만 계산이 아주 어렵다고 했다. 사람도 언젠가 해냈겠지만 AI가 어려운 계산을 훨씬 잘하는 것 같다고 말했다.
+      </p>
+
+      <p>
+        Nature는 Anthropic의 수학자 Levent Alpöge도 비슷한 결과를 얻었지만 공개하지 않았다고 전했다.
+      </p>
+
+      <h2>아직 남은 검토</h2>
+
+      <p>
+        Nature는 여섯 편의 원고가 아직 독립적으로 검증되지 않았다고 썼다. 전문가 동료 심사도 아직이다.
+      </p>
+
+      <p>
+        OpenAI 저장소 README도 형식화되지 않은 결과 일부에는 문제가 있을 수 있다고 적었다. 원고를 다듬어진 학술 논문이 아니라 날것의 연구 데이터로 봐 달라고 했다.
+      </p>
+    </div>
+  </div>
+</body>
+</html>

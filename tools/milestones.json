@@ -1313,6 +1313,26 @@
       "takes": []
     },
     {
+      "id": "openai-poincare-4d",
+      "date": "2026-12-05",
+      "lab": "openai",
+      "title": "OpenAI 모델, 매끄러운 4차원 푸앵카레 추측 반증",
+      "summary": "OpenAI가 내부 모델이 만든 원고 여섯 편과 Lean 증명을 공개 수학 저장소에 올렸다. 매끄러운 4차원 푸앵카레 추측이 거짓이라는 주장이다. Lean 증명이 확인하는 건 반례가 존재한다는 것까지다. 전문가 동료 심사는 아직이다.",
+      "axes": [
+        "science",
+        "reason"
+      ],
+      "impact": "big",
+      "key": {
+        "value": "6편",
+        "label": "함께 공개한 원고 (반례를 만드는 방법이 두 가지)",
+        "source_url": "https://github.com/openai/math/blob/main/history.md"
+      },
+      "detail": "archive/articles-2026-12-05/openai-poincare-4d.html",
+      "url": "https://github.com/openai/math/blob/main/CONTENTS.md#family-381",
+      "takes": []
+    },
+    {
       "id": "openai-anthropic-crypto-weakness",
       "date": "2026-12-06",
       "lab": "anthropic",
