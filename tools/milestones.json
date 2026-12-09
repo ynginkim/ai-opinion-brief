@@ -1355,6 +1355,11 @@
           "url": "https://a16z.simplecast.com/episodes/sam-altman-were-on-the-eve-of-the-singularity-SWw0UeIm",
           "title": "Sam Altman: 양자내성 암호 전환 경쟁",
           "summary": "Sam Altman이 a16z 팟캐스트 첫 주제로 양자내성 암호 전환 경쟁을 다뤘다. 빠르게 좋아진 AI의 수학 능력 때문에 암호에 대한 생각이 바뀌었다고 했다."
+        },
+        {
+          "url": "https://machinegods.fm/transcripts/14/",
+          "title": "Machine Gods: AI 암호 소동",
+          "summary": "Kevin Roose와 Casey Newton이 Reuters 보도를 인용해 Google·OpenAI·Anthropic이 NSA 요청으로 AI 암호 연구를 멈췄다고 전했다. NSA는 연구자 보안 인가 요구 등 추가 제한을 검토 중이라고 했다."
         }
       ]
     }
