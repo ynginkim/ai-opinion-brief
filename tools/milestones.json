@@ -1362,6 +1362,25 @@
           "summary": "Kevin Roose와 Casey Newton이 Reuters 보도를 인용해 Google·OpenAI·Anthropic이 NSA 요청으로 AI 암호 연구를 멈췄다고 전했다. NSA는 연구자 보안 인가 요구 등 추가 제한을 검토 중이라고 했다."
         }
       ]
+    },
+    {
+      "id": "deepmind-alphafold-kinome",
+      "date": "2026-12-10",
+      "lab": "googledeepmind",
+      "title": "AlphaFold Kinome, 세포 신호 배선도 예측하고 실험으로 확인",
+      "summary": "Google DeepMind가 어떤 키나아제(세포 스위치 효소)가 어떤 단백질을 켜고 끄는지 예측하는 AlphaFold Kinome을 공개했다. 학습한 적 없는 효모에서 새로 예측한 연결이 실제 세포 실험으로 확인됐다. 여섯 종에 대한 예측 1억 5천만 건 이상을 연구용으로 무료 공개했다.",
+      "axes": [
+        "science"
+      ],
+      "impact": "big",
+      "key": {
+        "value": "1억 5천만+",
+        "label": "무료 공개한 키나아제 신호 예측 수 (여섯 종)",
+        "source_url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/"
+      },
+      "detail": "articles/alphafold-kinome.html",
+      "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+      "takes": []
     }
   ]
 }
