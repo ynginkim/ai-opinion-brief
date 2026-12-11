@@ -1378,9 +1378,35 @@
         "label": "무료 공개한 키나아제 신호 예측 수 (여섯 종)",
         "source_url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/"
       },
-      "detail": "articles/alphafold-kinome.html",
+      "detail": "archive/articles-2026-12-11/alphafold-kinome.html",
       "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
       "takes": []
+    },
+    {
+      "id": "openai-gpt-6-3-astra",
+      "date": "2026-12-12",
+      "lab": "openai",
+      "title": "GPT-6.3 Astra, 하루 넘게 혼자 일하는 지속 모드",
+      "summary": "OpenAI가 새 대표 모델 GPT-6.3 Astra를 냈다. 에이전트 코딩 시험에서 Gemini 4 Neon과 Claude Fable 5.2를 앞섰다. 새 지속 모드로 한 요청에 몇 시간에서 하루 넘게 혼자 일하며, 미해결이던 수학 연구 문제 묶음 점수가 78.5%까지 올랐다.",
+      "axes": [
+        "agent",
+        "reason"
+      ],
+      "impact": "big",
+      "key": {
+        "value": "78.5%",
+        "label": "지속 모드(문제당 최대 24시간)로 푼 어려운 수학 연구 문제 비율",
+        "source_url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+      },
+      "detail": "articles/openai-gpt-6-3-astra.html",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "takes": [
+        {
+          "url": "https://www.lennysnewsletter.com/p/i-hated-gpt-62-gpt-63-astra-changed",
+          "title": "Claire Vo: 6.2는 싫었는데 6.3이 마음을 돌렸다",
+          "summary": "Claire Vo가 Lenny’s Newsletter 리뷰에서 지속 모드로 서브에이전트 70개를 밤새 돌려 코드 약 25만 줄을 지웠다고 했다. 다만 큰 그림을 놓치는 “형편없는 PM”이라는 약점도 짚었다."
+        }
+      ]
     }
   ]
 }

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Simon Willison “orjson 치명적 취약점, 패치 없음…지금 조치하라” — agi-tracker</title>
+  <link rel="stylesheet" href="../styles.css" />
+</head>
+<body>
+  <div class="wrap">
+    <a class="back" href="../">← 피드로</a>
+
+    <div class="article-who">Simon Willison · <span class="article-date">2026-12-12 Seoul</span></div>
+    <h1 class="article-title">Simon Willison “orjson 치명적 취약점, 패치 없음…지금 조치하라”</h1>
+    <div class="source-line">
+      원문 · <a href="https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/" target="_blank" rel="noopener">Simon Willison 블로그</a>
+    </div>
+
+    <div class="article-body">
+      <h2>한눈에</h2>
+
+      <p>
+        Simon Willison이 12월 11일 링크 글로 경고를 올렸다.
+      </p>
+
+      <p>
+        신뢰할 수 없는 곳에서 온 JSON을 orjson으로 처리한다면 지금 조치하라고 했다.
+      </p>
+
+      <h2>무엇을 하라는가</h2>
+
+      <ul>
+        <li>orjson을 아예 빼거나, 새 포크인 meteorjson으로 바꾸는 방법을 권했다.</li>
+        <li>쓰는 소프트웨어나 라이브러리가 orjson에 의존하는지도 확인하라고 했다.</li>
+        <li>orjson은 PyPI에서 155번째로 인기 있는 패키지이고, 의존하는 곳으로 vLLM, AutoGPT, Streamlit, DSPy가 꼽혔다.</li>
+      </ul>
+    </div>
+  </div>
+</body>
+</html>
