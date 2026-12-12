@@ -1398,15 +1398,45 @@
         "label": "지속 모드(문제당 최대 24시간)로 푼 어려운 수학 연구 문제 비율",
         "source_url": "https://openai.com/index/introducing-gpt-6-3-astra/"
       },
-      "detail": "articles/openai-gpt-6-3-astra.html",
+      "detail": "archive/articles-2026-12-12/openai-gpt-6-3-astra.html",
       "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
       "takes": [
         {
           "url": "https://www.lennysnewsletter.com/p/i-hated-gpt-62-gpt-63-astra-changed",
           "title": "Claire Vo: 6.2는 싫었는데 6.3이 마음을 돌렸다",
           "summary": "Claire Vo가 Lenny’s Newsletter 리뷰에서 지속 모드로 서브에이전트 70개를 밤새 돌려 코드 약 25만 줄을 지웠다고 했다. 다만 큰 그림을 놓치는 “형편없는 PM”이라는 약점도 짚었다."
+        },
+        {
+          "url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
+          "title": "Simon Willison: 사용량 3배가 진짜 큰일",
+          "summary": "Simon Willison은 6.3 Astra를 “정말 좋은 모델”이라 평하며 유료 사용량 3배 확대를 가장 큰 변화로 꼽았다. Fable 5.2는 1점 앞서려고 과제당 출력 토큰을 약 23만 개 더 쓴다고 짚었다."
+        },
+        {
+          "url": "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/",
+          "title": "Latent Space: 격차는 거의 메웠지만 환각은 늘었다",
+          "summary": "Artificial Analysis 종합 지수 64점으로 Fable 5.2(65점)에 이은 2위, 과제당 비용은 6.13달러로 Fable의 4분의 1 이하였다. 반면 지식 문제 환각률은 64%로 5포인트 올랐다."
         }
       ]
+    },
+    {
+      "id": "openai-math-transcendence",
+      "date": "2026-12-13",
+      "lab": "openai",
+      "title": "OpenAI, 확장 리만 가설·Schanuel 추측 원고 12편 공개",
+      "summary": "OpenAI가 수학 결과 저장소에 원고 12편을 올렸다. 확장 리만 가설, Schanuel 추측, abc 추측의 구체적 한계 같은 정수론 난제를 다룬다. 11월에 낸 텐서 기하학 이론에서 나온 결과라고 했고, 수학계 검증은 아직 남았다.",
+      "axes": [
+        "science",
+        "reason"
+      ],
+      "impact": "big",
+      "key": {
+        "value": "12편",
+        "label": "새로 올린 원고 (확장 리만 가설·Schanuel·abc 포함)",
+        "source_url": "https://github.com/openai/math/blob/main/history.md"
+      },
+      "detail": "articles/openai-math-transcendence.html",
+      "url": "https://github.com/openai/math/blob/main/history.md#december-12-2026",
+      "takes": []
     }
   ]
 }
