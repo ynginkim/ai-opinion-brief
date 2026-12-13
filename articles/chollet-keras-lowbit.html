@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Keras, 1~2비트 초저비트 양자화 지원 — agi-tracker</title>
+  <link rel="stylesheet" href="../styles.css" />
+</head>
+<body>
+  <div class="wrap">
+    <a class="back" href="../">← 피드로</a>
+
+    <div class="article-who">François Chollet (Keras) · <span class="article-date">2026-12-14 Seoul</span></div>
+    <h1 class="article-title">Keras, 1~2비트 초저비트 양자화 지원</h1>
+    <div class="source-line">
+      원문 · <a href="https://x.com/fchollet/status/2132158212090757612" target="_blank" rel="noopener">François Chollet X</a>
+    </div>
+
+    <div class="article-body">
+      <h2>한눈에</h2>
+
+      <p>
+        Keras를 만든 François Chollet이 새 기능을 소개했다.
+      </p>
+
+      <p>
+        KerasHub에 있는 어떤 모델이든 메모리를 줄이고 추론(답을 내는 계산)을 빠르게 할 수 있다고 했다.
+      </p>
+
+      <h2>무엇이 들어갔나</h2>
+
+      <ul>
+        <li>TernaryDense: 가중치를 -1, 0, 1 세 값만 쓰는 층.</li>
+        <li>2비트 패킹: 숫자 하나를 2비트로 묶어 저장.</li>
+        <li>GPTQ·AWQ: 이미 학습된 모델을 정확도 손실을 줄이며 압축하는 대표적인 방법.</li>
+      </ul>
+
+      <h2>왜 중요한가</h2>
+
+      <p>
+        모델이 커질수록 메모리가 비용과 속도의 병목이 된다.
+      </p>
+
+      <p>
+        이런 압축이 기본 기능이 되면, 노트북이나 휴대폰에서 도는 AI가 더 흔해진다.
+      </p>
+    </div>
+  </div>
+</body>
+</html>

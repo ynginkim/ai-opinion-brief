@@ -1360,6 +1360,11 @@
           "url": "https://machinegods.fm/transcripts/14/",
           "title": "Machine Gods: AI 암호 소동",
           "summary": "Kevin Roose와 Casey Newton이 Reuters 보도를 인용해 Google·OpenAI·Anthropic이 NSA 요청으로 AI 암호 연구를 멈췄다고 전했다. NSA는 연구자 보안 인가 요구 등 추가 제한을 검토 중이라고 했다."
+        },
+        {
+          "url": "https://a16z.simplecast.com/episodes/the-five-worlds-of-computing-tim-roughgarden-on-p-vs-np-LhBWSJZU",
+          "title": "a16z: P vs NP와 다섯 개의 세계",
+          "summary": "a16z의 Tim Roughgarden이 AI가 암호를 깰 수 있느냐는 걱정을 P vs NP와 Impagliazzo의 “다섯 개의 세계” 틀로 정리했다. AI 발전과 암호 안전이 꼭 한쪽만 이기는 싸움은 아니라고 했다."
         }
       ]
     },
@@ -1415,6 +1420,11 @@
           "url": "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/",
           "title": "Latent Space: 격차는 거의 메웠지만 환각은 늘었다",
           "summary": "Artificial Analysis 종합 지수 64점으로 Fable 5.2(65점)에 이은 2위, 과제당 비용은 6.13달러로 Fable의 4분의 1 이하였다. 반면 지식 문제 환각률은 64%로 5포인트 올랐다."
+        },
+        {
+          "url": "https://x.com/simonw/status/2131886021113713028",
+          "title": "Simon Willison: 6.2에서 6.3까지 3주 반",
+          "summary": "Simon Willison은 6.2(11월 17일)와 6.3(12월 11일) 사이가 3주 반뿐인데 6.3이 엄청난 업그레이드로 느껴진다고 했다. 한 달도 안 돼 어떻게 해냈는지 믿을 만한 분석을 찾았다."
         }
       ]
     },
@@ -1434,7 +1444,7 @@
         "label": "새로 올린 원고 (확장 리만 가설·Schanuel·abc 포함)",
         "source_url": "https://github.com/openai/math/blob/main/history.md"
       },
-      "detail": "articles/openai-math-transcendence.html",
+      "detail": "archive/articles-2026-12-13/openai-math-transcendence.html",
       "url": "https://github.com/openai/math/blob/main/history.md#december-12-2026",
       "takes": []
     }

@@ -22,7 +22,11 @@
     "https://latent.space/p/ainews-gemini-4-carbon/": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-carbon/",
     "https://latent.space/p/how_google_deepmind_post-trains_gemini_4_melvin_johnson_omar_sanseviero/": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/",
     "https://simonwillison.net/2026/Dec/11/gpt-63-astra/": "https://openai.com/index/introducing-gpt-6-3-astra/",
-    "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/": "https://openai.com/index/introducing-gpt-6-3-astra/"
+    "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/": "https://openai.com/index/introducing-gpt-6-3-astra/",
+    "https://x.com/simonw/status/2131886021113713028": "https://openai.com/index/introducing-gpt-6-3-astra/",
+    "https://x.com/gdb/status/2132187122912354581": "https://openai.com/index/introducing-gpt-6-3-astra/",
+    "https://x.com/badlogicgames/status/2131932931363074473": "https://openai.com/index/introducing-gpt-6-3-astra/",
+    "https://a16z.simplecast.com/episodes/the-five-worlds-of-computing-tim-roughgarden-on-p-vs-np-LhBWSJZU": "https://www.anthropic.com/news/joint-statement-cryptography"
   },
   "overrides": {
     "https://www.anthropic.com/news/claude-frontier-academy": {
