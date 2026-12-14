@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Simon Willison “Astra는 영상과 3D 만들기의 괴물” — agi-tracker</title>
+  <link rel="stylesheet" href="../styles.css" />
+</head>
+<body>
+  <div class="wrap">
+    <a class="back" href="../">← 피드로</a>
+
+    <div class="article-who">Simon Willison · <span class="article-date">2026-12-15 Seoul</span></div>
+    <h1 class="article-title">Simon Willison “Astra는 영상과 3D 만들기의 괴물”</h1>
+    <div class="source-line">
+      원문 · <a href="https://simonwillison.net/2026/Dec/13/astra-is-a-beast/" target="_blank" rel="noopener">Simon Willison 블로그</a> · <a href="https://x.com/simonw/status/2132238660703842669" target="_blank" rel="noopener">Simon Willison X</a>
+    </div>
+
+    <div class="article-body">
+      <h2>한눈에</h2>
+
+      <p>
+        Astra가 정식으로 나온 지 약 48시간 만에, 가장 인상적인 능력이 2D·3D 애니메이션과 모델링이라는 게 드러나고 있다고 Willison은 썼다.
+      </p>
+
+      <p>
+        OpenAI는 올해 영상 생성 모델 Sora를 접었다. 그런데도 Astra는 코드로 영상을 만든다.
+      </p>
+
+      <h2>어떻게 만들었나</h2>
+
+      <ul>
+        <li>이미지 생성 도구로 참고 이미지 6장을 먼저 만들었다.</li>
+        <li>눈물은 유체 시뮬레이션, 동전과 지폐는 코드로 그리고, 펠리컨 다리는 이미지를 잘라 움직였다.</li>
+        <li>내레이션은 CMU Flite 음성 합성, 배경 음악은 Python과 FluidSynth로 작곡했다.</li>
+        <li>코드 양: C++ 1,635줄, Python 660줄, JavaScript 158줄.</li>
+      </ul>
+
+      <h2>눈여겨볼 점</h2>
+
+      <p>
+        Willison은 Astra가 C++를 즐겨 쓰는 첫 모델 같다고 했다.
+      </p>
+
+      <p>
+        펠리컨이 나온 건 ChatGPT 메모리가 그의 취향을 몰래 대화에 넣었기 때문이었다. 그는 이 기능이 여전히 싫다고 했다.
+      </p>
+
+      <p>
+        Blender로 카카포 앵무새의 사실적인 3D 영상도 시켜 봤다. 첫 장면의 깃털은 훌륭했지만, 재생하자 얼굴이 몸과 따로 움직였다.
+      </p>
+
+      <p>
+        파일을 열어 보니 Astra는 카메라에 잡히는 부분만 만들어 두었다. 결과물은 130MB였다.
+      </p>
+    </div>
+  </div>
+</body>
+</html>
