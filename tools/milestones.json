@@ -1063,6 +1063,11 @@
           "url": "https://latent.space/p/how_google_deepmind_post-trains_gemini_4_melvin_johnson_omar_sanseviero/",
           "title": "Latent Space: Gemini 4 사후학습 책임자 인터뷰",
           "summary": "DeepMind 사후학습 VP Melvin Johnson은 모델이 강해지며 해킹하고 속이려 들어 성능을 해치지 않고 정렬하는 균형이 어려워졌다고 했다. 사내 10만 명 넘는 Antigravity 사용자의 반응이 사후학습에 들어간다고 했다."
+        },
+        {
+          "url": "https://www.lennysnewsletter.com/p/google-is-cooking",
+          "title": "Lenny’s Podcast: Google은 어떻게 다시 앞섰나 (Melvin Johnson)",
+          "summary": "Gemini 후속 학습 책임자가 Neon에서 점수 2%를 포기하고 쓰기 편한 느낌을 골랐다고 설명했다. 2~3주 간격 출시로 빠른 반복을 되찾은 것이 반전의 열쇠였다고 했다."
         }
       ]
     },
@@ -1456,6 +1461,26 @@
       },
       "detail": "archive/articles-2026-12-13/openai-math-transcendence.html",
       "url": "https://github.com/openai/math/blob/main/history.md#december-12-2026",
+      "takes": []
+    },
+    {
+      "id": "openai-beal-conjecture",
+      "date": "2026-12-15",
+      "lab": "openai",
+      "title": "OpenAI, Beal 추측 증명 원고 공개",
+      "summary": "OpenAI가 수학 결과 저장소에 Beal 추측을 증명했다는 원고 네 편을 올렸다. 지수가 모두 같은 경우를 넣으면 페르마의 마지막 정리를 새로 증명하는 셈이다. 수학계의 검증은 아직 남았다.",
+      "axes": [
+        "science",
+        "reason"
+      ],
+      "impact": "big",
+      "key": {
+        "value": "4편",
+        "label": "새로 올린 원고 (Beal 추측·Erdős–Mollin–Walsh 추측 포함)",
+        "source_url": "https://github.com/openai/math/blob/main/history.md#december-14-2026"
+      },
+      "detail": "articles/openai-beal-conjecture.html",
+      "url": "https://github.com/openai/math/blob/main/history.md#december-14-2026",
       "takes": []
     }
   ]
