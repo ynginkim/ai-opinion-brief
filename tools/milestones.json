@@ -1440,6 +1440,11 @@
           "url": "https://www.lennysnewsletter.com/p/how-i-ai-gpt-63-astra-review-how",
           "title": "How I AI: 뛰어난 엔지니어, 서툰 제품 전략가",
           "summary": "Claire Vo가 Astra와 Codex Persistent Mode를 72시간 써 봤다. 하룻밤에 하위 에이전트 70개가 코드 11만 7천 줄을 지웠지만, 무엇을 만들지는 맡기기 어렵다고 했다."
+        },
+        {
+          "url": "https://latent.space/p/ainews-template-substack-style-bd107cc9b44bc123/",
+          "title": "AINews: Astra가 파쇄 서류를 20분 만에 복원",
+          "summary": "Latent Space AINews가 Thijs Simonian의 사례를 소개했다. 그는 교차 절단 파쇄기로 자른 서류 네 장을 GPT-6.3 Astra가 사진 한 장만 보고 20분 만에 복원했다고 밝혔다."
         }
       ]
     },
@@ -1479,8 +1484,28 @@
         "label": "새로 올린 원고 (Beal 추측·Erdős–Mollin–Walsh 추측 포함)",
         "source_url": "https://github.com/openai/math/blob/main/history.md#december-14-2026"
       },
-      "detail": "articles/openai-beal-conjecture.html",
+      "detail": "archive/articles-2026-12-16/openai-beal-conjecture.html",
       "url": "https://github.com/openai/math/blob/main/history.md#december-14-2026",
+      "takes": []
+    },
+    {
+      "id": "deepmind-gemini-titanium",
+      "date": "2026-12-17",
+      "lab": "googledeepmind",
+      "title": "Gemini Titanium, 48시간 만에 제로데이 100개 넘게 찾은 방어 전용 모델",
+      "summary": "Google DeepMind가 사이버 방어 전용 프론티어 모델 Gemini Titanium을 내놨다. 다섯 보안 연구팀이 48시간 써 보고 제로데이 취약점 100개 이상을 보고했다. 해킹 능력이 강한 만큼 심사를 통과한 방어 파트너에게만 제공한다.",
+      "axes": [
+        "safety",
+        "agent"
+      ],
+      "impact": "small",
+      "key": {
+        "value": "100개+",
+        "label": "다섯 연구팀이 48시간 만에 찾은 제로데이",
+        "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
+      },
+      "detail": "articles/google-gemini-titanium.html",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
       "takes": []
     }
   ]
