@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Anthropic FlashProve, 암호학적 추론 증명 속도 30배 향상 — agi-tracker</title>
+  <link rel="stylesheet" href="../styles.css" />
+</head>
+<body>
+  <div class="wrap">
+    <a class="back" href="../">← 피드로</a>
+
+    <div class="article-who">Anthropic · <span class="article-date">2026-12-19 Seoul</span></div>
+    <h1 class="article-title">Anthropic FlashProve, 암호학적 추론 증명 속도 30배 향상</h1>
+    <div class="source-line">
+      원문 · <a href="https://www.anthropic.com/research/progress-on-flashprove" target="_blank" rel="noopener">Anthropic Research</a> · <a href="https://x.com/AnthropicAI/status/2133985631860846733" target="_blank" rel="noopener">Anthropic X</a>
+    </div>
+
+    <div class="article-body">
+      <h2>한눈에</h2>
+
+      <p>
+        Anthropic이 EPFL·MIT 연구진과 함께 개발한 암호학적 추론 증명 프로토타입 FlashProve를 업데이트했다. FlashProve는 모델 가중치를 공개하지 않고도 서버가 약속한 모델로 응답을 만들었다는 수학적 증거를 붙이는 도구다.
+      </p>
+
+      <p>
+        11월 첫 공개 때는 속도가 느리고 모델 구조를 공개해야 하는 한계가 있었다. 이번 버전은 처리량을 최대 30배 끌어올리고, 기업이 가장 숨기고 싶어 하는 모델 구조 보호와 안전 보호장치 실행 증명까지 추가했다.
+      </p>
+
+      <h2>바뀐 기능과 수치</h2>
+
+      <ul>
+        <li>처리량: 1,000토큰 요청 기준 H100당 초당 최대 3,680토큰(기존 110토큰에서 최대 30배)</li>
+        <li>모델 구조 숨김: 구조 후보군만 공개하고 실제 모델을 가린 상태에서 초당 2,900토큰 처리(Llama 4 Maverick과 NVIDIA Nemotron 3 Super로 실증)</li>
+        <li>보호장치 증명: 요청과 응답에 안전 필터가 실제로 돌아갔는지 모델 추론과 함께 암호학적으로 증명</li>
+      </ul>
+
+      <h2>어떻게 바뀌나</h2>
+
+      <p>
+        서버가 해킹돼 응답 토큰이 변조되거나 몰래 다른 모델로 교체되는 사고를 잡아내는 데 쓸 수 있다. Anthropic은 향후 AI 개발 속도 조절 합의를 검증하는 수단으로도 활용할 수 있다고 설명했다.
+      </p>
+    </div>
+  </div>
+</body>
+</html>

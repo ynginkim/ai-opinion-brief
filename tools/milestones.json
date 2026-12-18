@@ -1529,9 +1529,15 @@
         "label": "추측 검증 연구에 거는 최대 지원금",
         "source_url": "https://www.anthropic.com/conjectures"
       },
-      "detail": "articles/anthropic-claude-conjectures.html",
+      "detail": "archive/articles-2026-12-18/anthropic-claude-conjectures.html",
       "url": "https://www.anthropic.com/conjectures",
-      "takes": []
+      "takes": [
+        {
+          "url": "https://latent.space/p/ainews-claude-conjectures/",
+          "title": "AINews — 230만 단서에서 270건까지",
+          "summary": "11주 캠페인의 5단계 필터링(0.012% 선별)과 건당 현금 12만 달러·크레딧 10만 달러 보조금 조건을 정리했다. 초기 4건 외 전체 실험 성공률은 아직 미검증이라고 짚었다."
+        }
+      ]
     }
   ]
 }
