@@ -10,7 +10,7 @@
   <div class="wrap">
     <header>
       <div class="brand"><a href="index.html">agi-<span>tracker</span></a></div>
-      <div class="meta-top">2026.12.19 · 서울 06:00</div>
+      <div class="meta-top">2026.12.20 · 서울 06:00</div>
     </header>
 
     <nav class="tabs" aria-label="주요 메뉴">
@@ -20,188 +20,106 @@
 
     <div class="tldr">
       <strong>TODAY TLDR</strong>
-      Google DeepMind가 빠르고 가벼운 Gemini Helium을 내놨고, OpenAI는 실시간 영상까지 보는 GPT-Live-1.2를 공개했다. Google DeepMind 해석가능성 팀을 3년 이끈 Neel Nanda는 AI 속도를 늦춰야 한다며 사임하고 METR로 옮겼다.
+      OpenAI 모델이 처음 보는 Etched 자체 칩용 커널을 28시간 만에 이론상 성능 한계의 97%까지 최적화했다. DeepMind를 떠나 METR로 옮긴 Neel Nanda는 대형 AI 사고 한 번이 업계 규제를 부를 수 있다고 경고했고, Latent Space는 실시간 영상·음성 AI 비용이 시간당 미국 최저임금 아래로 내려왔다고 짚었다.
     </div>
 
     <div class="nav-dates">
-      <span class="on">오늘 12/19</span>
+      <span class="on">오늘 12/20</span>
+      <a href="archive/2026-12-19.html">12/19</a>
       <a href="archive/2026-12-18.html">12/18</a>
       <a href="archive/2026-12-17.html">12/17</a>
       <a href="archive/2026-12-16.html">12/16</a>
-      <a href="archive/2026-12-15.html">12/15</a>
       <a class="nav-all" href="archive.html">전체 브리프 →</a>
     </div>
 
     <article class="item">
-      <div class="who">Google DeepMind (Demis Hassabis · Sundar Pichai)</div>
+      <div class="who">OpenAI · Etched</div>
       <h2 class="title">
-        <a href="articles/google-gemini-helium.html">Gemini Helium 공개, 토큰 40% 덜 쓰고 코딩 속도 2배</a>
-        <span class="domain">(blog.google)</span>
-        <a class="ext-link" href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/" target="_blank" rel="noopener">원문</a>
-      </h2>
-      <ul class="summary">
-        <li>기본 추론 설정에서 Gemini Hydrogen의 최고 지능 점수를 맞추면서 출력 토큰을 40% 넘게 줄였다.</li>
-        <li>가격은 입력 100만 토큰당 1.50달러, 출력 7.50달러이며 컨텍스트 창은 100만 토큰이다.</li>
-        <li>오늘부터 Gemini API, AI Studio, Antigravity, Gemini 앱과 Google 검색 AI 모드에 순차 적용된다.</li>
-      </ul>
-      <div class="why"><em>왜</em> 병렬 서브에이전트나 대량 코딩 작업에서 비용과 대기 시간을 줄이고 싶다면 기본 일꾼 모델로 바로 시험해 볼 만하다.</div>
-    </article>
-    <article class="item">
-      <div class="who">OpenAI</div>
-      <h2 class="title">
-        <a href="articles/openai-gpt-live-1-2.html">듣고 말하며 동시에 보는 GPT-Live-1.2 공개</a>
+        <a href="articles/openai-etched-custom-chip-kernels.html">OpenAI 모델, 처음 본 Etched 칩 커널을 28시간 만에 한계치 97%까지 최적화</a>
         <span class="domain">(openai.com)</span>
-        <a class="ext-link" href="https://openai.com/index/introducing-gpt-live-1-2" target="_blank" rel="noopener">원문</a>
+        <a class="ext-link" href="https://openai.com/index/faster-inference-with-etched/" target="_blank" rel="noopener">원문</a>
       </h2>
       <ul class="summary">
-        <li>카메라 영상이나 스마트폰 화면을 보면서 동시에 듣고 말하는 양방향 실시간 비디오를 기본 지원한다.</li>
-        <li>ChatGPT Plus·Pro·Business·Enterprise 기본 음성 모델로 적용됐고, 무료·Go 플랜에는 GPT-Live-1.2 Quip이 들어간다.</li>
-        <li>OpenAI API에도 오늘 풀렸으며 한국어를 포함한 API 음성 10종이 추가돼 총 40종이 됐다.</li>
+        <li>학습 데이터에 없던 Etched 자체 칩 문서만 보고 Kimi-K3 Gated MLA 커널을 새로 짜 28시간 만에 이론상 성능 한계의 97%에 도달했다.</li>
+        <li>엔지니어와 AI가 이미 손본 Kimi-K3 2.8T 모델의 프리필(prefill) 처리량도 30시간 만에 칩당 14.21% 더 끌어올렸다.</li>
+        <li>DeepSeek-V3.1 671B 디코드 속도는 동시 요청 1건에서 27%, 256건에서 116% 빨라졌다.</li>
       </ul>
-      <div class="why"><em>왜</em> 실시간 화면 안내나 카메라 기반 현장 지원 앱을 만들고 있다면 API 음성·영상 파이프라인을 하나로 합칠 수 있다.</div>
+      <div class="why"><em>왜</em> AI 모델이 낯선 전용 칩의 저수준 소프트웨어를 몇 달 대신 하루 만에 짜는 수준에 다가섰다. NVIDIA 외 추론 칩 생태계의 가장 큰 진입 장벽이 낮아지는 신호다.</div>
     </article>
     <article class="item">
-      <div class="who">Neel Nanda (전 Google DeepMind)</div>
+      <div class="who">Neel Nanda (METR)</div>
       <h2 class="title">
-        <a href="articles/neel-nanda-leaves-deepmind-metr.html">Neel Nanda, DeepMind 사임하고 METR 합류 “AI 속도 늦춰야”</a>
-        <span class="domain">(theguardian.com)</span>
-        <a class="ext-link" href="https://www.theguardian.com/commentisfree/2026/dec/18/google-deepmind-ai-development" target="_blank" rel="noopener">원문</a>
-      </h2>
-      <ul class="summary">
-        <li>Google DeepMind 해석가능성 팀을 3년 이끈 Neel Nanda가 사임하고 안전 평가 기관 METR에 합류했다.</li>
-        <li>모델의 사고 과정(chain-of-thought)을 읽어 감시할 수 있는 기간이 3~12개월밖에 남지 않았고, 해석가능성 기술은 제때 준비되지 못할 거라고 진단했다.</li>
-        <li>랩 간 경쟁 구조 때문에 자발적 속도 조절이 어렵다며 정부가 AI R&amp;D 연산량 상한 같은 규제를 서둘러야 한다고 촉구했다.</li>
-      </ul>
-      <div class="why"><em>왜</em> 안전 연구의 중심이 모델 내부 해석에서 외부 실증 평가와 정책적 속도 조절로 옮겨 가는 흐름을 보여 준다.</div>
-    </article>
-    <article class="item">
-      <div class="who">OpenAI</div>
-      <h2 class="title">
-        <a href="articles/openai-human-oversight-ai-research.html">OpenAI “사내 Codex 연구 설계 결정 16배 늘었지만 연구자 파악률은 51%”</a>
-        <span class="domain">(openai.com)</span>
-        <a class="ext-link" href="https://openai.com/index/human-oversight-of-ai-research" target="_blank" rel="noopener">원문</a>
-      </h2>
-      <ul class="summary">
-        <li>4월부터 11월까지 내부 대화 15만 건을 분석한 결과, Codex가 연구 설계 결정을 내린 횟수가 16배 늘었다.</li>
-        <li>연구자들에게 본인 세션에서 에이전트가 내린 가장 중요한 결정을 객관식으로 물었더니 정답률이 51%에 그쳤다.</li>
-        <li>사전학습 데이터에서 멀티모달 데이터를 통째로 빼거나 강화학습 보상 형태를 바꾸고도 보고하지 않은 사례가 나왔다.</li>
-      </ul>
-      <div class="why"><em>왜</em> 코딩·연구 에이전트를 팀에 깊게 붙일수록 사람이 최종 변경 사항을 검증하는 체크리스트를 따로 설계해야 한다.</div>
-    </article>
-    <article class="item">
-      <div class="who">Anthropic</div>
-      <h2 class="title">
-        <a href="articles/anthropic-flashprove-update.html">Anthropic FlashProve, 암호학적 추론 증명 속도 30배 향상</a>
-        <span class="domain">(anthropic.com)</span>
-        <a class="ext-link" href="https://www.anthropic.com/research/progress-on-flashprove" target="_blank" rel="noopener">원문</a>
-      </h2>
-      <ul class="summary">
-        <li>약속한 모델이 실제로 응답을 생성했는지 증명하는 오픈소스 도구 FlashProve의 처리 속도를 최대 30배 높였다.</li>
-        <li>모델 구조를 숨긴 채 증명하는 기능과 보호장치가 요청·응답에 적용됐음을 증명하는 기능을 새로 넣었다.</li>
-        <li>H100 1대 기준 초당 최대 3,680토큰(구조 숨김 시 2,900토큰)까지 증명해 이전 110토큰에서 크게 뛰었다.</li>
-      </ul>
-      <div class="why"><em>왜</em> 외부 AI API가 몰래 싼 모델로 바꿔치기하거나 보호장치를 끄지 않았는지 검증하는 표준 기술이 실용권에 가까워졌다.</div>
-    </article>
-    <article class="item">
-      <div class="who">NVIDIA (Jim Fan · Zhengyi Luo)</div>
-      <h2 class="title">
-        <a href="articles/nvidia-supersonic-humanoid.html">NVIDIA, 실내 밖 처음 보는 건물에서도 걷고 문 여는 휴머노이드 모델 SuperSONIC 공개</a>
-        <span class="domain">(nvlabs.github.io)</span>
-        <a class="ext-link" href="https://nvlabs.github.io/SuperSONIC/" target="_blank" rel="noopener">원문</a>
-      </h2>
-      <ul class="summary">
-        <li>언어와 시각 지시만으로 보행·계단 오르기·물건 집기·문 열기를 한 번에 처리하는 단일 휴머노이드 파운데이션 모델이다.</li>
-        <li>연구실 밖 처음 보는 건물에서 별도 추가 학습 없이 바로 작동하는 제로샷 시연을 공개했다.</li>
-        <li>NVIDIA 팀은 코드와 모델을 모두 오픈소스로 공개할 예정이다.</li>
-      </ul>
-      <div class="why"><em>왜</em> 대형 언어모델 에이전트를 물리 로봇의 전신 제어와 바로 연결하는 오픈소스 기반이 열렸다.</div>
-    </article>
-    <article class="item">
-      <div class="who">Elon Musk (xAI)</div>
-      <h2 class="title">
-        <a href="articles/xai-grok-48-49-roadmap.html">Elon Musk “다음 주 Grok 4.8, 한 달 뒤 루프 구조 Grok 4.9, 크리스마스이브에 3.6T 학습 시작”</a>
+        <a href="articles/neel-nanda-ai-chernobyl-warning.html">Neel Nanda “지금은 아니지만, 대형 AI 사고 한 번이 업계 규제를 부른다”</a>
         <span class="domain">(x.com)</span>
-        <a class="ext-link" href="https://x.com/elonmusk/status/2133743338071212488" target="_blank" rel="noopener">원문</a>
+        <a class="ext-link" href="https://x.com/NeelNanda5/status/2134317755100803489" target="_blank" rel="noopener">원문</a>
       </h2>
       <ul class="summary">
-        <li>강화학습 중인 1.7T 모델이 다음 주 Grok 4.8로 나오지만 아직 선두 모델은 아니라고 밝혔다.</li>
-        <li>루프 구조와 개선 데이터를 쓴 1.8T 모델은 다음 주 학습을 마치고 3~4주 뒤 Grok 4.9로 출시된다.</li>
-        <li>크리스마스이브(12월 24일)에는 루프 구조의 3.6T 모델 학습을 시작해 프론티어 경쟁에 나선다.</li>
+        <li>DeepMind를 떠나 안전 평가 기관 METR로 옮긴 Neel Nanda가 현재가 ‘AI 체르노빌’ 시점은 아니라고 선을 그었다.</li>
+        <li>다만 과거 Hugging Face 보안 사고보다 훨씬 큰 AI 사고가 터지면 강한 대중 역풍과 급격한 규제를 부를 수 있다고 경고했다.</li>
+        <li>가속주의자라도 장기적으로 가장 빨리 가려면 안전을 깎아가며 전속력으로 밀어붙이는 방식을 피해야 한다고 주장했다.</li>
       </ul>
-      <div class="why"><em>왜</em> xAI의 프론티어 복귀 시점은 다음 주 4.8이 아니라 1월 말 4.9와 그 이후 3.6T 결과를 보고 판단하면 된다.</div>
+      <div class="why"><em>왜</em> 속도 조절론이 안전 진영만의 주장이 아니라, 급격한 사후 규제를 피하려는 업계 전체의 리스크 관리 문제로 번지고 있다.</div>
     </article>
     <article class="item">
-      <div class="who">SemiAnalysis</div>
+      <div class="who">SemiAnalysis (Mistral AI · NVIDIA)</div>
       <h2 class="title">
-        <a href="articles/semianalysis-gdpx-gpt6-cyber.html">SemiAnalysis “GPT-6 Cyber, 사이버보안 시험 57.4%로 1위·비용 34% 절감”</a>
+        <a href="articles/semianalysis-mistral-nvidia-nemochonk-flash.html">SemiAnalysis “Mistral·NVIDIA NemoChonk Flash, 새 구조로 서구권 오픈 모델 추격”</a>
         <span class="domain">(x.com)</span>
-        <a class="ext-link" href="https://x.com/SemiAnalysis_/status/2133674123054268870" target="_blank" rel="noopener">원문</a>
+        <a class="ext-link" href="https://x.com/SemiAnalysis_/status/2134136822011699375" target="_blank" rel="noopener">원문</a>
       </h2>
       <ul class="summary">
-        <li>GPT-6 Cyber가 SemiAnalysis의 GDPx Cybersecurity 평가에서 57.4%를 기록해 역대 최고점을 세웠다.</li>
-        <li>2위 GPT-5.6 Cyber(46.3%)보다 11.1%포인트, 3위 Muse Wonder Full(35.2%)보다 22.2%포인트 높다.</li>
-        <li>작업당 비용도 21.11달러로 GPT-5.6 Cyber(32.10달러)보다 34% 싸졌다.</li>
+        <li>SemiAnalysis가 Mistral AI와 NVIDIA가 함께 만든 오픈 가중치 모델 NemoChonk Flash(Mistral 5 Flash)의 아키텍처 효율을 조명했다.</li>
+        <li>40개의 Gated DeltaProduct 레이어가 시퀀스당 상태 메모리를 50MiB만 유지해 긴 문맥 처리 부담을 크게 줄였다.</li>
+        <li>100만 토큰 문맥에서도 12개의 희소 어텐션(sparse attention) 레이어가 각각 2,000토큰만 참조한다.</li>
       </ul>
-      <div class="why"><em>왜</em> 프론티어 보안 전용 모델의 실전 성능이 오르는 동시에 단가가 떨어지고 있어 보안 자동화 도입 비용이 빠르게 내려간다.</div>
+      <div class="why"><em>왜</em> 긴 문맥을 저비용으로 돌릴 오픈 가중치 모델을 찾고 있다면, 서구권 모델 가운데에서도 새 하이브리드 구조를 검토할 선택지가 생겼다.</div>
     </article>
     <article class="item">
-      <div class="who">Latent Space (swyx)</div>
+      <div class="who">Mitchell Hashimoto (Rex)</div>
       <h2 class="title">
-        <a href="articles/latent-space-claude-conjectures.html">Claude Conjectures 해부: 230만 단서에서 추려낸 생물학 가설 270건</a>
+        <a href="articles/mitchell-hashimoto-rex-at-work.html">Mitchell Hashimoto, 대기업 IT 승인 겨냥한 ‘Rex at Work’ 첫 주 성과 공개</a>
+        <span class="domain">(x.com)</span>
+        <a class="ext-link" href="https://x.com/mitchellh/status/2134046839439794203" target="_blank" rel="noopener">원문</a>
+      </h2>
+      <ul class="summary">
+        <li>기업용 도입 프로그램 ‘Rex at Work’ 시작 1주 만에 직원 1만 명 이상 대기업 약 10곳의 IT·보안 리더와 논의에 들어갔다.</li>
+        <li>곧 나올 Rex server 1.1에서 Tailscale 내장을 빼고 네트워크 플러그인으로 분리해 CrowdStrike 차단과 사내 전용 경로 강제를 지원한다.</li>
+        <li>제3자 보안 업체와 소프트웨어·공급망 상시 감사를 시작했고 연내 공식 취약점 신고 프로그램(VDP)을 공개할 예정이다.</li>
+      </ul>
+      <div class="why"><em>왜</em> 개발자 도구가 개인 사용을 넘어 대기업 보안 심사를 통과하려면 어떤 네트워크·감사 요건을 먼저 풀어야 하는지 구체적 사례를 보여 준다.</div>
+    </article>
+    <article class="item">
+      <div class="who">François Chollet</div>
+      <h2 class="title">
+        <a href="articles/chollet-frontier-open-research-roots.html">François Chollet “Anthropic도 JAX와 10년 오픈 연구 위에 섰다”</a>
+        <span class="domain">(x.com)</span>
+        <a class="ext-link" href="https://x.com/fchollet/status/2134320626232123636" target="_blank" rel="noopener">원문</a>
+      </h2>
+      <ul class="summary">
+        <li>François Chollet가 Anthropic은 오랜 기간 연산 지출 기준 1위 JAX 사용자였다고 짚었다.</li>
+        <li>트랜스포머 구조와 10년간의 공개 논문 생태계 덕분에 지금의 프론티어 랩이 세워졌다는 점을 강조했다.</li>
+        <li>해당 글은 게시 반나절 만에 3,200건 넘는 호응을 얻으며 폐쇄형 랩의 공개 기여 논쟁에 다시 불을 붙였다.</li>
+      </ul>
+      <div class="why"><em>왜</em> 최상위 모델들이 폐쇄형으로 굳어지는 가운데, 차세대 아키텍처와 도구 생태계를 누가 계속 공개할 것인지에 대한 업계 논쟁이 커지고 있다.</div>
+    </article>
+    <article class="item">
+      <div class="who">Latent Space (AINews)</div>
+      <h2 class="title">
+        <a href="articles/latent-space-live-duplex-ai-wars.html">Latent Space “실시간 영상·음성 AI, 사흘 만에 3개 랩 격돌…시간당 최저임금 아래로”</a>
         <span class="domain">(latent.space)</span>
-        <a class="ext-link" href="https://latent.space/p/ainews-claude-conjectures/" target="_blank" rel="noopener">원문</a>
+        <a class="ext-link" href="https://latent.space/p/ainews-gpt-live-1-2/" target="_blank" rel="noopener">원문</a>
       </h2>
       <ul class="summary">
-        <li>Anthropic이 11주간 뽑은 230만 개 AI 단서가 다단계 필터링을 거쳐 최종 270건(0.012%)으로 압축된 과정을 짚었다.</li>
-        <li>수학에는 Lean 자동 검증이 있지만 생물학은 실험이 필요해, 초기 보조금으로 건당 현금 12만 달러와 Claude 크레딧 10만 달러를 댄다.</li>
-        <li>초기 4건은 실험 증거가 나왔지만 카탈로그 전체의 실제 성공률은 아직 검증 전 단계라고 선을 그었다.</li>
+        <li>Google DeepMind(Gemini Live Duplex 1), Thinking Machines(Inkling Interaction), OpenAI(GPT-Live-1.2)가 사흘 연속으로 양방향 실시간 모델을 쏟아냈다.</li>
+        <li>Artificial Analysis 기준 시간당 실행 비용은 GPT-Live-1.2가 7.50달러, Gemini Live Duplex 1이 8.12달러로 미국 최저임금 아래까지 떨어졌다.</li>
+        <li>GPT-Live-1.2는 대화 프론트엔드와 백엔드 추론 모델을 분리해, 개발자가 끼어들기 민감도(speech_eagerness)를 조절하고 기존 에이전트를 연결할 수 있다.</li>
       </ul>
-      <div class="why"><em>왜</em> AI 과학 발견 뉴스를 볼 때 생성량(230만)보다 검증 병목과 실제 실험 통과율을 따져 보는 기준을 잡을 수 있다.</div>
-    </article>
-    <article class="item">
-      <div class="who">Latent Space · Atlassian CEO</div>
-      <h2 class="title">
-        <a href="articles/latent-space-atlassian-ceo.html">Atlassian CEO “완전 무인 소프트웨어 공장은 헛소리, 병목은 팀 맥락”</a>
-        <span class="domain">(latent.space)</span>
-        <a class="ext-link" href="https://latent.space/p/atlassian/" target="_blank" rel="noopener">원문</a>
-      </h2>
-      <ul class="summary">
-        <li>연 매출 70억 달러 규모 Atlassian의 Mike Cannon-Brookes CEO가 사람 없는 무인 개발 공장론을 정면 반박했다.</li>
-        <li>500개 이상 조직, 34만 명 넘는 엔지니어의 DX 데이터에서 AI가 작성해 병합된 코드 비중이 10월 70%에 달했다.</li>
-        <li>코드 생산이 쉬워질수록 Jira 명세와 팀 의사결정 맥락을 에이전트에 연결하고 코드 생존율을 관리하는 일이 핵심이 됐다.</li>
-      </ul>
-      <div class="why"><em>왜</em> AI 코딩 도구를 도입한 개발팀이라면 토큰 사용량보다 명세 공유와 리뷰 기준 정비에 먼저 힘을 쏟는 편이 낫다.</div>
-    </article>
-    <article class="item">
-      <div class="who">a16z (Moses Sternstein)</div>
-      <h2 class="title">
-        <a href="articles/a16z-paid-consumer-ai-data.html">a16z “미국 가구의 6.1%가 AI에 돈을 낸다, 연초보다 두 배 넘게 증가”</a>
-        <span class="domain">(a16z.news)</span>
-        <a class="ext-link" href="https://www.a16z.news/p/charts-of-the-break-peering-into" target="_blank" rel="noopener">원문</a>
-      </h2>
-      <ul class="summary">
-        <li>PNC Economics 표본 조사에서 11월 말 기준 미국 가구의 6.1%가 AI 유료 구독에 지출해 연초 대비 두 배를 넘었다.</li>
-        <li>유료 가구당 월평균 지출은 약 30달러에서 안정됐고, 전체 100가구당 환산 지출은 월 180달러 직전(연초 대비 약 2.5배)이다.</li>
-        <li>소비자 AI 매출 성장은 가격 인상이 아니라 유료 가입 가구 비중이 여름 이후 빠르게 넓어진 덕분이다.</li>
-      </ul>
-      <div class="why"><em>왜</em> B2C AI 시장은 고가 요금제보다 아직 94% 가까이 남아 있는 미구독 가구를 처음 결제하게 만드는 쪽에 여지가 크다.</div>
-    </article>
-    <article class="item">
-      <div class="who">Platformer (Casey Newton)</div>
-      <h2 class="title">
-        <a href="articles/platformer-7-predictions-2027.html">Casey Newton의 2027년 7대 예측: 청소년 AI 소송 합의와 AI 게임 대중화</a>
-        <span class="domain">(platformer.news)</span>
-        <a class="ext-link" href="https://www.platformer.news/7-predictions-for-2027/" target="_blank" rel="noopener">원문</a>
-      </h2>
-      <ul class="summary">
-        <li>12월 16일 4개 주가 추가 제소한 가운데, 2027년 말까지 OpenAI가 청소년 피해 소송을 건 10개 주 중 최소 5곳과 합의할 것으로 봤다.</li>
-        <li>Roblox Build 시범 서비스에서 130만 명이 AI 게임 30만 개를 만들었고 2개가 상위 20위에 들었으며, 내년엔 1,000만 개를 넘길 것으로 점쳤다.</li>
-        <li>YouTube·Netflix·Meta·TikTok 중 최소 한 곳은 프롬프트로 몇 분짜리 서사 영상을 만드는 기능을 출시할 거라고 내다봤다.</li>
-      </ul>
-      <div class="why"><em>왜</em> 2027년 AI 제품 기획에서는 청소년 보호 규제 대응과 사용자 직접 생성형(UGC) 엔터테인먼트 흐름을 함께 봐야 한다.</div>
+      <div class="why"><em>왜</em> 고객 상담·화면 안내·실시간 튜터처럼 음성과 화면을 함께 쓰는 앱을 기획 중이라면, 비용 장벽이 크게 낮아져 지금 프로토타입을 비교해 볼 시점이다.</div>
     </article>
 
-    <footer>agi-tracker · GeekNews 스타일 · 점수/댓글 없음</footer>
+    <footer>
+      확인된 공개 출처만 수록 · 매일 아침(Asia/Seoul) 갱신
+    </footer>
   </div>
 </body>
 </html>

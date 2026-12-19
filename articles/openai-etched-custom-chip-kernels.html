@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>OpenAI 모델, 처음 본 Etched 칩 커널을 28시간 만에 한계치 97%까지 최적화 — agi-tracker</title>
+  <link rel="stylesheet" href="../styles.css" />
+</head>
+<body>
+  <div class="wrap">
+    <a class="back" href="../">← 피드로</a>
+
+    <div class="article-who">OpenAI · Etched · <span class="article-date">2026-12-20 Seoul</span></div>
+    <h1 class="article-title">OpenAI 모델, 처음 본 Etched 칩 커널을 28시간 만에 한계치 97%까지 최적화</h1>
+    <div class="source-line">
+      원문 · <a href="https://openai.com/index/faster-inference-with-etched/" target="_blank" rel="noopener">OpenAI</a>
+    </div>
+
+    <div class="article-body">
+      <h2>한눈에</h2>
+      <p>
+        OpenAI가 AI 전용 칩 스타트업 Etched와 협업해, 모델이 처음 접하는 하드웨어용 추론 커널을 스스로 작성하고 최적화한 결과를 공개했다. 새 칩이 나올 때마다 숙련 엔지니어가 몇 달씩 매달려야 했던 저수준 최적화 작업을 하루 남짓으로 줄일 수 있는지 시험한 사례다.
+      </p>
+      <p>
+        Etched의 칩 구조와 프로그래밍 환경은 OpenAI 모델의 학습 데이터에 들어 있지 않았다. 모델은 공식 문서만 읽고 Kimi-K3 Gated MLA 커널을 바닥부터 구현한 뒤, 실측 피드백을 반복해 28시간 만에 이론상 성능 한계(roofline)의 97%까지 끌어올렸다. 수치 정확도도 기존 기준과 코사인 유사도 0.999를 넘겼다.
+      </p>
+
+      <h2>주요 수치</h2>
+      <ul>
+        <li>Kimi-K3 Gated MLA 커널(처음부터 작성): 28시간 만에 성능 한계치의 97% 달성, 코사인 유사도 0.999 초과</li>
+        <li>Kimi-K3 2.8T 프리필(prefill) 처리량: 기존 최적화본 대비 30시간 만에 칩당 14.21% 향상</li>
+        <li>DeepSeek-V3.1 671B 디코드 속도: 동시 요청 1건 27%, 16건 49%, 256건 116% 향상 (KL 발산 0.015 이하)</li>
+        <li>Kimi KDA 디코드 커널(동시 8건): 엔지니어 기준선 대비 21.25% 개선</li>
+      </ul>
+
+      <h2>어떻게 바뀌나</h2>
+      <p>
+        그동안 AI 칩 시장에서 NVIDIA의 가장 단단한 해자는 칩 자체보다 CUDA 소프트웨어 생태계였다. AI 모델이 문서와 측정값만으로 낯선 칩의 고성능 커널을 직접 뽑아내면, 신생 칩 제조사가 소프트웨어 인력 부족으로 발목 잡히는 시간이 크게 줄어든다. 벤처 투자자 Vinod Khosla도 이번 발표를 공유하며 NVIDIA에 곧 실질적인 경쟁자가 생길 것이라고 평했다.
+      </p>
+    
+    </div>
+  </div>
+</body>
+</html>

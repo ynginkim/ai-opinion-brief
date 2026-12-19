@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>SemiAnalysis “Mistral·NVIDIA NemoChonk Flash, 새 구조로 서구권 오픈 모델 추격” — agi-tracker</title>
+  <link rel="stylesheet" href="../styles.css" />
+</head>
+<body>
+  <div class="wrap">
+    <a class="back" href="../">← 피드로</a>
+
+    <div class="article-who">SemiAnalysis (Mistral AI · NVIDIA) · <span class="article-date">2026-12-20 Seoul</span></div>
+    <h1 class="article-title">SemiAnalysis “Mistral·NVIDIA NemoChonk Flash, 새 구조로 서구권 오픈 모델 추격”</h1>
+    <div class="source-line">
+      원문 · <a href="https://x.com/SemiAnalysis_/status/2134136822011699375" target="_blank" rel="noopener">X (@SemiAnalysis_)</a>
+    </div>
+
+    <div class="article-body">
+      <h2>한눈에</h2>
+      <p>
+        반도체·AI 인프라 분석 매체 SemiAnalysis가 Mistral AI와 NVIDIA가 공동 개발한 오픈 가중치 모델 NemoChonk Flash(Mistral 5 Flash)의 내부 구조를 짚었다. 서구권 랩들이 새로운 모델 아키텍처로 오픈 모델 경쟁에서 빠르게 따라붙고 있다는 평가다.
+      </p>
+      <p>
+        Mistral 5 Flash는 전체 422B 파라미터 중 추론 시 24B만 활성화하는 구조로, Artificial Analysis 지능 지수에서 40.4점을 기록했다. Mistral은 이 모델이 훨씬 작은 크기로 최신 대형 오픈 모델들과 맞먹는 성능을 낸다고 밝혔다.
+      </p>
+
+      <h2>주요 수치</h2>
+      <ul>
+        <li>모델 규모: 전체 422B 파라미터, 활성 24B 파라미터 (Mistral 5 Flash)</li>
+        <li>상태 메모리: 40개 Gated DeltaProduct 레이어 전체가 시퀀스당 50MiB만 유지</li>
+        <li>100만 토큰 문맥 연산: 12개 희소 어텐션 레이어가 각각 2,000토큰만 참조</li>
+      </ul>
+
+      <h2>어떻게 바뀌나</h2>
+      <p>
+        100만 토큰급 긴 문맥을 표준 어텐션만으로 돌리면 KV 캐시 메모리가 급격히 불어난다. Gated DeltaProduct와 희소 어텐션을 섞은 구조는 긴 코드베이스나 문서를 사내 GPU에서 직접 서빙할 때 메모리 병목을 낮추는 실용적 해법으로 자리 잡고 있다.
+      </p>
+    
+    </div>
+  </div>
+</body>
+</html>
