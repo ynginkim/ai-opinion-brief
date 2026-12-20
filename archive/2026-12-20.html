@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>agi-tracker · 오늘의 브리프</title>
+  <link rel="stylesheet" href="../styles.css" />
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand"><a href="../index.html">agi-<span>tracker</span></a></div>
+      <div class="meta-top">2026.12.20 · 서울 06:00</div>
+    </header>
+
+    <nav class="tabs" aria-label="주요 메뉴">
+      <a class="tab" href="../index.html">오늘의 브리프</a>
+      <a class="tab" href="../timeline.html">타임라인</a>
+    </nav>
+
+    <div class="tldr">
+      <strong>TODAY TLDR</strong>
+      OpenAI 모델이 처음 보는 Etched 자체 칩용 커널을 28시간 만에 이론상 성능 한계의 97%까지 최적화했다. DeepMind를 떠나 METR로 옮긴 Neel Nanda는 대형 AI 사고 한 번이 업계 규제를 부를 수 있다고 경고했고, Latent Space는 실시간 영상·음성 AI 비용이 시간당 미국 최저임금 아래로 내려왔다고 짚었다.
+    </div>
+
+    <div class="nav-dates">
+      <span class="on">오늘 12/20</span>
+      <a href="2026-12-19.html">12/19</a>
+      <a href="2026-12-18.html">12/18</a>
+      <a href="2026-12-17.html">12/17</a>
+      <a href="2026-12-16.html">12/16</a>
+      <a class="nav-all" href="../archive.html">전체 브리프 →</a>
+    </div>
+
+    <article class="item">
+      <div class="who">OpenAI · Etched</div>
+      <h2 class="title">
+        <a href="articles-2026-12-20/openai-etched-custom-chip-kernels.html">OpenAI 모델, 처음 본 Etched 칩 커널을 28시간 만에 한계치 97%까지 최적화</a>
+        <span class="domain">(openai.com)</span>
+        <a class="ext-link" href="https://openai.com/index/faster-inference-with-etched/" target="_blank" rel="noopener">원문</a>
+      </h2>
+      <ul class="summary">
+        <li>학습 데이터에 없던 Etched 자체 칩 문서만 보고 Kimi-K3 Gated MLA 커널을 새로 짜 28시간 만에 이론상 성능 한계의 97%에 도달했다.</li>
+        <li>엔지니어와 AI가 이미 손본 Kimi-K3 2.8T 모델의 프리필(prefill) 처리량도 30시간 만에 칩당 14.21% 더 끌어올렸다.</li>
+        <li>DeepSeek-V3.1 671B 디코드 속도는 동시 요청 1건에서 27%, 256건에서 116% 빨라졌다.</li>
+      </ul>
+      <div class="why"><em>왜</em> AI 모델이 낯선 전용 칩의 저수준 소프트웨어를 몇 달 대신 하루 만에 짜는 수준에 다가섰다. NVIDIA 외 추론 칩 생태계의 가장 큰 진입 장벽이 낮아지는 신호다.</div>
+    </article>
+    <article class="item">
+      <div class="who">Neel Nanda (METR)</div>
+      <h2 class="title">
+        <a href="articles-2026-12-20/neel-nanda-ai-chernobyl-warning.html">Neel Nanda “지금은 아니지만, 대형 AI 사고 한 번이 업계 규제를 부른다”</a>
+        <span class="domain">(x.com)</span>
+        <a class="ext-link" href="https://x.com/NeelNanda5/status/2134317755100803489" target="_blank" rel="noopener">원문</a>
+      </h2>
+      <ul class="summary">
+        <li>DeepMind를 떠나 안전 평가 기관 METR로 옮긴 Neel Nanda가 현재가 ‘AI 체르노빌’ 시점은 아니라고 선을 그었다.</li>
+        <li>다만 과거 Hugging Face 보안 사고보다 훨씬 큰 AI 사고가 터지면 강한 대중 역풍과 급격한 규제를 부를 수 있다고 경고했다.</li>
+        <li>가속주의자라도 장기적으로 가장 빨리 가려면 안전을 깎아가며 전속력으로 밀어붙이는 방식을 피해야 한다고 주장했다.</li>
+      </ul>
+      <div class="why"><em>왜</em> 속도 조절론이 안전 진영만의 주장이 아니라, 급격한 사후 규제를 피하려는 업계 전체의 리스크 관리 문제로 번지고 있다.</div>
+    </article>
+    <article class="item">
+      <div class="who">SemiAnalysis (Mistral AI · NVIDIA)</div>
+      <h2 class="title">
+        <a href="articles-2026-12-20/semianalysis-mistral-nvidia-nemochonk-flash.html">SemiAnalysis “Mistral·NVIDIA NemoChonk Flash, 새 구조로 서구권 오픈 모델 추격”</a>
+        <span class="domain">(x.com)</span>
+        <a class="ext-link" href="https://x.com/SemiAnalysis_/status/2134136822011699375" target="_blank" rel="noopener">원문</a>
+      </h2>
+      <ul class="summary">
+        <li>SemiAnalysis가 Mistral AI와 NVIDIA가 함께 만든 오픈 가중치 모델 NemoChonk Flash(Mistral 5 Flash)의 아키텍처 효율을 조명했다.</li>
+        <li>40개의 Gated DeltaProduct 레이어가 시퀀스당 상태 메모리를 50MiB만 유지해 긴 문맥 처리 부담을 크게 줄였다.</li>
+        <li>100만 토큰 문맥에서도 12개의 희소 어텐션(sparse attention) 레이어가 각각 2,000토큰만 참조한다.</li>
+      </ul>
+      <div class="why"><em>왜</em> 긴 문맥을 저비용으로 돌릴 오픈 가중치 모델을 찾고 있다면, 서구권 모델 가운데에서도 새 하이브리드 구조를 검토할 선택지가 생겼다.</div>
+    </article>
+    <article class="item">
+      <div class="who">Mitchell Hashimoto (Rex)</div>
+      <h2 class="title">
+        <a href="articles-2026-12-20/mitchell-hashimoto-rex-at-work.html">Mitchell Hashimoto, 대기업 IT 승인 겨냥한 ‘Rex at Work’ 첫 주 성과 공개</a>
+        <span class="domain">(x.com)</span>
+        <a class="ext-link" href="https://x.com/mitchellh/status/2134046839439794203" target="_blank" rel="noopener">원문</a>
+      </h2>
+      <ul class="summary">
+        <li>기업용 도입 프로그램 ‘Rex at Work’ 시작 1주 만에 직원 1만 명 이상 대기업 약 10곳의 IT·보안 리더와 논의에 들어갔다.</li>
+        <li>곧 나올 Rex server 1.1에서 Tailscale 내장을 빼고 네트워크 플러그인으로 분리해 CrowdStrike 차단과 사내 전용 경로 강제를 지원한다.</li>
+        <li>제3자 보안 업체와 소프트웨어·공급망 상시 감사를 시작했고 연내 공식 취약점 신고 프로그램(VDP)을 공개할 예정이다.</li>
+      </ul>
+      <div class="why"><em>왜</em> 개발자 도구가 개인 사용을 넘어 대기업 보안 심사를 통과하려면 어떤 네트워크·감사 요건을 먼저 풀어야 하는지 구체적 사례를 보여 준다.</div>
+    </article>
+    <article class="item">
+      <div class="who">François Chollet</div>
+      <h2 class="title">
+        <a href="articles-2026-12-20/chollet-frontier-open-research-roots.html">François Chollet “Anthropic도 JAX와 10년 오픈 연구 위에 섰다”</a>
+        <span class="domain">(x.com)</span>
+        <a class="ext-link" href="https://x.com/fchollet/status/2134320626232123636" target="_blank" rel="noopener">원문</a>
+      </h2>
+      <ul class="summary">
+        <li>François Chollet가 Anthropic은 오랜 기간 연산 지출 기준 1위 JAX 사용자였다고 짚었다.</li>
+        <li>트랜스포머 구조와 10년간의 공개 논문 생태계 덕분에 지금의 프론티어 랩이 세워졌다는 점을 강조했다.</li>
+        <li>해당 글은 게시 반나절 만에 3,200건 넘는 호응을 얻으며 폐쇄형 랩의 공개 기여 논쟁에 다시 불을 붙였다.</li>
+      </ul>
+      <div class="why"><em>왜</em> 최상위 모델들이 폐쇄형으로 굳어지는 가운데, 차세대 아키텍처와 도구 생태계를 누가 계속 공개할 것인지에 대한 업계 논쟁이 커지고 있다.</div>
+    </article>
+    <article class="item">
+      <div class="who">Latent Space (AINews)</div>
+      <h2 class="title">
+        <a href="articles-2026-12-20/latent-space-live-duplex-ai-wars.html">Latent Space “실시간 영상·음성 AI, 사흘 만에 3개 랩 격돌…시간당 최저임금 아래로”</a>
+        <span class="domain">(latent.space)</span>
+        <a class="ext-link" href="https://latent.space/p/ainews-gpt-live-1-2/" target="_blank" rel="noopener">원문</a>
+      </h2>
+      <ul class="summary">
+        <li>Google DeepMind(Gemini Live Duplex 1), Thinking Machines(Inkling Interaction), OpenAI(GPT-Live-1.2)가 사흘 연속으로 양방향 실시간 모델을 쏟아냈다.</li>
+        <li>Artificial Analysis 기준 시간당 실행 비용은 GPT-Live-1.2가 7.50달러, Gemini Live Duplex 1이 8.12달러로 미국 최저임금 아래까지 떨어졌다.</li>
+        <li>GPT-Live-1.2는 대화 프론트엔드와 백엔드 추론 모델을 분리해, 개발자가 끼어들기 민감도(speech_eagerness)를 조절하고 기존 에이전트를 연결할 수 있다.</li>
+      </ul>
+      <div class="why"><em>왜</em> 고객 상담·화면 안내·실시간 튜터처럼 음성과 화면을 함께 쓰는 앱을 기획 중이라면, 비용 장벽이 크게 낮아져 지금 프로토타입을 비교해 볼 시점이다.</div>
+    </article>
+
+    <footer>
+      확인된 공개 출처만 수록 · 매일 아침(Asia/Seoul) 갱신
+    </footer>
+  </div>
+</body>
+</html>

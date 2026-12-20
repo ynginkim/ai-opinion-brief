@@ -1538,6 +1538,26 @@
           "summary": "11주 캠페인의 5단계 필터링(0.012% 선별)과 건당 현금 12만 달러·크레딧 10만 달러 보조금 조건을 정리했다. 초기 4건 외 전체 실험 성공률은 아직 미검증이라고 짚었다."
         }
       ]
+    },
+    {
+      "id": "openai-bsd-rank-conjecture",
+      "date": "2026-12-20",
+      "lab": "openai",
+      "title": "OpenAI, 밀레니엄 난제 ‘BSD 계수 추측’ 증명 원고 공개",
+      "summary": "OpenAI가 수학 결과 저장소에 버치-스위너턴다이어(BSD) 계수 추측과 테이트-샤파레비치 군 유한성을 증명했다는 원고 네 편을 올렸다. 유리수 위의 모든 타원곡선에 대해 계수 등식을 보이고 Lean 형식화 안내도 함께 붙였다. 최고차항 계수 공식은 일부 남았고 수학계의 독립 검증도 아직 끝나지 않았다.",
+      "axes": [
+        "science",
+        "reason"
+      ],
+      "impact": "big",
+      "key": {
+        "value": "4편",
+        "label": "BSD 계수 추측·테이트-샤파레비치 유한성 원고 (Lean 안내 포함)",
+        "source_url": "https://github.com/openai/math/blob/main/history.md#december-19-2026"
+      },
+      "detail": "articles/openai-bsd-rank-conjecture.html",
+      "url": "https://github.com/openai/math/blob/main/history.md#december-19-2026",
+      "takes": []
     }
   ]
 }
