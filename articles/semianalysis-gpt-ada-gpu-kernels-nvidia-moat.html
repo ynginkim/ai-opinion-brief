@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>GPT-Ada가 짠 GPU 커널, 구형 GB300으로 차세대 Rubin 추론 효율 추월 — agi-tracker</title>
+  <link rel="stylesheet" href="../styles.css" />
+</head>
+<body>
+  <div class="wrap">
+    <a class="back" href="../">← 피드로</a>
+
+    <div class="article-who">SemiAnalysis (OpenAI 검증) · <span class="article-date">2026-12-22 Seoul</span></div>
+    <h1 class="article-title">GPT-Ada가 짠 GPU 커널, 구형 GB300으로 차세대 Rubin 추론 효율 추월</h1>
+    <div class="source-line">
+      원문 · <a href="https://x.com/SemiAnalysis_/status/2135088438672073184" target="_blank" rel="noopener">X (@SemiAnalysis_)</a>
+    </div>
+
+    <div class="article-body">
+<h2>한눈에</h2>
+      <p>SemiAnalysis가 OpenAI와 공동 검증한 결과를 공개하며 GPT-Ada가 NVIDIA의 ‘소프트웨어 해자’ 상당 부분을 우회했다고 전했다. AI 에이전트가 GPU 저수준 커널과 다중 GPU 스케줄링을 직접 다시 작성해 한 세대 앞선 하드웨어의 공개 구현을 성능으로 추월했다.</p>
+
+      <h2>검증 수치 (Kimi K3.1-Pro · AgentX 1.0)</h2>
+      <ul>
+        <li><strong>AMD MI355X:</strong> GPT-Ada가 작성한 코드로 돌린 MI355X가 공개 최고 수준 NVIDIA GB300 NVL72 구현 대비 달러당 토큰 효율에서 최대 2.09배 앞섰다.</li>
+        <li><strong>NVIDIA GB300 vs Vera Rubin:</strong> GPT-Ada 스택을 얹은 GB300 NVL72가 사용자당 초당 300토큰 이상 구간에서 공개 Vera Rubin NVL72 구현을 추월했고, 500토큰 구간에서는 달러당 토큰이 2.14배 높았다.</li>
+        <li><strong>비용 절감 추산:</strong> OpenAI와 SemiAnalysis는 목표 생성 속도에 따라 같은 트래픽을 처리하는 데 드는 1억 달러 규모 하드웨어 비용을 최소 2,800만 달러까지 줄일 수 있다고 추산했다.</li>
+        <li><strong>사내 적용:</strong> OpenAI 내부에서도 GPT-Ada 에이전트 팀이 Codex용 GPT-6.3 Astra 추론 처리량을 비슷한 지연 시간에서 30% 이상 높였다.</li>
+      </ul>
+
+      <h2>왜 중요한가</h2>
+      <p>그동안 AMD 같은 경쟁 칩이 NVIDIA를 따라잡기 어려웠던 핵심 이유는 CUDA와 최적화 라이브러리 생태계였다. AI 모델이 타깃 하드웨어에 맞춰 커널을 자동으로 짜는 수준에 도달하면, 사람이 쌓아 올린 소프트웨어 장벽이 빠르게 얇아진다.</p>
+
+      <h2>어떻게 바뀌나</h2>
+      <p>OpenAI는 이미 차세대 모델에 AMD MI455X와 NVIDIA Vera Rubin용 커널 작성 능력을 학습시키고 있다. 반대로 말하면 NVIDIA 칩 역시 AI 커널 최적화의 수혜를 받기 때문에, 앞으로 하드웨어 경쟁은 소프트웨어 생태계보다 순수 실리콘 대역폭·전력 효율 싸움으로 압축될 가능성이 높다.</p>
+    </div>
+  </div>
+</body>
+</html>

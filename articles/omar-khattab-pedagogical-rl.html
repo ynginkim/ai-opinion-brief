@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Omar Khattab “강화학습 자기개선, 온폴리시 집착 버려야 샘플 효율 뚫린다” — agi-tracker</title>
+  <link rel="stylesheet" href="../styles.css" />
+</head>
+<body>
+  <div class="wrap">
+    <a class="back" href="../">← 피드로</a>
+
+    <div class="article-who">Omar Khattab · <span class="article-date">2026-12-22 Seoul</span></div>
+    <h1 class="article-title">Omar Khattab “강화학습 자기개선, 온폴리시 집착 버려야 샘플 효율 뚫린다”</h1>
+    <div class="source-line">
+      원문 · <a href="https://x.com/lateinteraction/status/2135089122922602948" target="_blank" rel="noopener">X (@lateinteraction)</a>
+    </div>
+
+    <div class="article-body">
+<h2>한눈에</h2>
+      <p>DSPy 제작자이자 MIT 연구자인 Omar Khattab이 X에서 ‘교육적 강화학습(Pedagogical RL)’ 연구(Souradip Chakraborty, Noah Ziems)를 소개하며 현재 강화학습 기반 자기개선의 병목을 짚었다.</p>
+
+      <h2>무엇을 지적했나</h2>
+      <p>최근 강화학습 사후학습이 큰 성과를 내고 있지만, 실제로는 그 앞단인 중간학습(mid-training) 단계에 막대한 인간 노력이 투입됐기 때문에 작동하는 경우가 많다는 지적이다. 모델이 원래 풀지 못하는 고난도 문제에서는 정답 샘플 자체가 거의 나오지 않아 학습이 멈춘다.</p>
+      <p>Khattab은 자기개선에 엄격한 온폴리시(현재 정책이 직접 만든 데이터로만 학습하는 방식)가 꼭 필요하지 않다고 설명했다. 대신 언어모델이 ‘학습에 쓸 수 있을 만큼 충분히 온폴리시에 가까운’ 올바른 시도(rollout)를 어떻게 뽑아낼지 스스로 추론하게 만들면, 샘플 효율이 크게 올라가고 자기 한계를 넘는 과제도 익힐 수 있다.</p>
+
+      <h2>왜 중요한가</h2>
+      <p>프론티어 랩들이 강화학습 연산량을 급격히 늘리는 가운데, 정답이 드문 난제에서 학습 신호를 만드는 효율이 곧 비용과 천장을 가른다. 사람이 단계별 데이터를 일일이 깔아주지 않아도 모델이 스스로 중간 단계를 설계하는 방향은 연구 자동화의 핵심 퍼즐이다.</p>
+
+      <h2>어떻게 바뀌나</h2>
+      <p>강화학습 파이프라인을 운영하는 팀들은 단순 반복 샘플링(rejection sampling)이나 순수 온폴리시 업데이트에서 벗어나, 모델이 스스로 힌트·경로를 구성해 학습 효율을 높이는 방식에 더 많은 실험 비중을 두게 될 가능성이 크다.</p>
+    </div>
+  </div>
+</body>
+</html>

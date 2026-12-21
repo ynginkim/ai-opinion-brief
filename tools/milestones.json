@@ -1555,9 +1555,61 @@
         "label": "BSD 계수 추측·테이트-샤파레비치 유한성 원고 (Lean 안내 포함)",
         "source_url": "https://github.com/openai/math/blob/main/history.md#december-19-2026"
       },
-      "detail": "articles/openai-bsd-rank-conjecture.html",
+      "detail": "archive/articles-2026-12-21/openai-bsd-rank-conjecture.html",
       "url": "https://github.com/openai/math/blob/main/history.md#december-19-2026",
       "takes": []
+    },
+    {
+      "id": "openai-voyager-gpt-ada",
+      "date": "2026-12-21",
+      "lab": "openai",
+      "title": "OpenAI, 파트너 전용 프로그램 ‘Voyager’와 첫 모델 GPT-Ada 공개",
+      "summary": "OpenAI가 기업·연구기관에 차세대 프론티어 모델을 제공하는 Voyager 프로그램과 첫 모델 GPT-Ada를 공개했다. GPT-Ada는 리눅스를 부팅하는 64비트 RISC-V CPU 코어를 처음부터 설계해 기준 코어 대비 평균 5배 처리량을 냈고, GPU 커널 최적화로 구형 GB300 효율을 차세대 Rubin 이상으로 끌어올렸다.",
+      "axes": [
+        "agent",
+        "compute"
+      ],
+      "impact": "big",
+      "key": {
+        "value": "5.0×",
+        "label": "직접 설계한 64비트 RISC-V 코어의 기준 대비 평균 처리량",
+        "source_url": "https://openai.com/index/voyager/"
+      },
+      "detail": "articles/openai-voyager-gpt-ada.html",
+      "url": "https://openai.com/index/voyager/",
+      "takes": [
+        {
+          "url": "https://x.com/SemiAnalysis_/status/2135088438672073184",
+          "title": "SemiAnalysis — GPT-Ada 커널 최적화로 NVIDIA 소프트웨어 해자 우회",
+          "summary": "GPT-Ada가 작성한 추론 스택으로 AMD MI355X가 공개 GB300 구현을 달러당 토큰에서 최대 2.09배 앞섰고, GB300은 500 tok/s 기준 Rubin을 2.14배 추월했다고 검증했다."
+        }
+      ]
+    },
+    {
+      "id": "anthropic-claude-opus-5-6-sonnet-5-6",
+      "date": "2026-12-22",
+      "lab": "anthropic",
+      "title": "Anthropic, Claude Opus 5.6·Sonnet 5.6 출시…GDPx 1위·가격 동결",
+      "summary": "Anthropic이 코딩·분석·공간 추론 성능을 크게 높인 Claude Opus 5.6과 Sonnet 5.6을 기존 가격 그대로 내놨다. Opus 5.6은 FrontierCode 2.0 57.6%와 SemiAnalysis GDPx 33.7%로 선두에 올랐고, Sonnet 5.6은 무료 요금제 기본 모델이 됐다.",
+      "axes": [
+        "reason",
+        "agent"
+      ],
+      "impact": "big",
+      "key": {
+        "value": "33.7%",
+        "label": "Opus 5.6의 SemiAnalysis GDPx 점수 (1위, GPT-Ada 33.6%)",
+        "source_url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+      },
+      "detail": "articles/anthropic-claude-opus-5-6-sonnet-5-6.html",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "takes": [
+        {
+          "url": "https://www.lennysnewsletter.com/p/opus-56-sonnet-great-code-bad-ideas",
+          "title": "Claire Vo (Lenny’s) — Opus 5.6·Sonnet 5.6 1주 실전 리뷰",
+          "summary": "Opus 5.6은 12시간 자율 작업과 1회 0.14달러 Devin 클론 구현을 해냈지만 먼저 묻지 않고 27개 코스를 고치는 과잉 성향이 있고, 일상 작업은 반값인 Sonnet 5.6으로 대체됐다고 평했다."
+        }
+      ]
     }
   ]
 }
