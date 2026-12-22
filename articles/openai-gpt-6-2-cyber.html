@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>OpenAI, 바이너리 취약점 발굴·패치 모델 ‘GPT-6.2 Cyber’ 공개 — agi-tracker</title>
+  <link rel="stylesheet" href="../styles.css" />
+</head>
+<body>
+  <div class="wrap">
+    <a class="back" href="../">← 피드로</a>
+
+    <div class="article-who">OpenAI (Sam Altman · Greg Brockman) · <span class="article-date">2026-12-23 Seoul</span></div>
+    <h1 class="article-title">OpenAI, 바이너리 취약점 발굴·패치 모델 ‘GPT-6.2 Cyber’ 공개</h1>
+    <div class="source-line">
+      원문 · <a href="https://openai.com/index/introducing-gpt-6-2-cyber/" target="_blank" rel="noopener">OpenAI</a>
+    </div>
+
+    <div class="article-body">
+<h2>한눈에</h2>
+      <p>OpenAI가 취약점 발굴, 패치 작성, 자체 패치 검증(레드팀)까지 스스로 수행하는 보안 특화 모델 GPT-6.2 Cyber를 공개했다. 보안 연구자를 위한 Daybreak 프로그램도 함께 넓혀, Daybreak Red 고객 전체에 GPT-6.3 Astra를, Daybreak Blue 알파 참여자에게는 GPT-6 Astra와 GPT-6.1 Sol을 더 적은 거부 정책으로 개방했다.</p>
+      <p>가장 눈에 띄는 변화는 소스코드가 없는 환경에서의 작동이다. GPT-6.2 Cyber는 컴파일된 바이너리와 펌웨어를 직접 분석해 취약점을 찾고, 패치 코드를 써 넣은 뒤 스스로 만든 에뮬레이터나 실제 장비에서 패치가 통하는지 검증한다.</p>
+
+      <h2>주요 수치와 내부 테스트 결과</h2>
+      <ul>
+        <li><strong>ExploitBench Plus(Chrome 렌더러 임의 코드 실행):</strong> GPT-6.2 Cyber 82.7%, Gemini Titanium 63.5%, Mythos 5.2 36.5%. Gemini 대비 출력 토큰을 5배 이상 덜 썼다.</li>
+        <li><strong>SemiAnalysis GDPx 사이버보안:</strong> GPT-6.2 Cyber 64.8%(1위), GPT-6 Cyber 57.4%, 비 OpenAI 최고 모델 Muse Wonder Full 35.2%.</li>
+        <li><strong>API 가격(SemiAnalysis 집계):</strong> 입력 40달러·출력 200달러(100만 토큰 기준), 작업당 평균 비용은 45.80달러로 GPT-6 Cyber(21.11달러)의 두 배 수준이다.</li>
+        <li><strong>내부 테스트 발견 사례:</strong> Greg Brockman이 주요 운영체제와 하드웨어 보안 장치, 최신 휴대폰, 공유기에서 취약점 연쇄 공격을 찾아냈고, 모델이 공유기 펌웨어를 직접 패치했다. 기업용 방화벽의 무인증 원격 루트 실행과 게스트 와이파이발 액세스포인트 루트 탈취 취약점도 확인했다.</li>
+      </ul>
+
+      <h2>왜 중요한가</h2>
+      <p>사람이 위협 모델과 큰 목표만 던져 줘도 모델이 고위험 취약점 연쇄를 끝까지 찾아내고 패치까지 검증하는 단계에 들어섰다. 공격자보다 먼저 배포 바이너리를 자동 스캔해 막아야 하는 속도의 싸움이 본격화됐다.</p>
+
+      <h2>어떻게 바뀌나</h2>
+      <p>GPT-6.2 Cyber는 Amazon Bedrock을 포함해 선별된 Daybreak Red 고객에게 먼저 열린다. OpenAI는 새해에 더 많은 방어자와 오픈소스 메인테이너가 최신 보안 모델에 접근할 수 있도록 Daybreak Blue 범위를 단계적으로 넓힐 계획이다.</p>
+    </div>
+  </div>
+</body>
+</html>

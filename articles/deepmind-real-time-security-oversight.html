@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Google DeepMind, 에이전트 실시간 보안 감시기 공개…공격 성공률 4배 낮춰 — agi-tracker</title>
+  <link rel="stylesheet" href="../styles.css" />
+</head>
+<body>
+  <div class="wrap">
+    <a class="back" href="../">← 피드로</a>
+
+    <div class="article-who">Google DeepMind (Pushmeet Kohli · Raluca Ada Popa) · <span class="article-date">2026-12-23 Seoul</span></div>
+    <h1 class="article-title">Google DeepMind, 에이전트 실시간 보안 감시기 공개…공격 성공률 4배 낮춰</h1>
+    <div class="source-line">
+      원문 · <a href="https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/" target="_blank" rel="noopener">Google DeepMind</a>
+    </div>
+
+    <div class="article-body">
+<h2>한눈에</h2>
+      <p>Google DeepMind가 자율 AI 에이전트의 행동을 실행 직전에 가로채 검사하는 ‘보안 감시 에이전트(security oversight agent)’의 초기 평가 결과와 기술 백서를 공개했다. 웹페이지나 문서, 코드 저장소에 몰래 숨긴 악성 지시(간접 프롬프트 인젝션)로 에이전트가 데이터를 빼돌리거나 무단 명령을 실행하는 공격을 막기 위한 장치다.</p>
+      <p>고정 규칙만으로는 열린 작업을 다루기 어렵고, 순수 AI 감시기는 그 자체가 속을 수 있다. DeepMind는 정적 보안 규칙과 Google 보안 도구를 뼈대로 두고 필요한 순간에만 AI 추론을 덧붙이는 혼합 구조를 택했다.</p>
+
+      <h2>핵심 평가 수치</h2>
+      <ul>
+        <li><strong>순수 AI 감시기 대비 4배 방어:</strong> 외부 오픈소스 공격 프레임워크를 쓴 적대적 에이전트 테스트에서 공격 성공률이 순수 AI 감시기보다 4배 낮았다.</li>
+        <li><strong>제3자 평가 약 3배 개선:</strong> Gray Swan AI가 Gemini 3.8 Flash 기반 에이전트를 평가한 결과, 기존 보호장치만 썼을 때보다 프롬프트 인젝션 성공률이 약 3배 줄었다.</li>
+        <li><strong>다중 에이전트 레드팀 절반 차단:</strong> 여러 AI 에이전트가 협력해 간접 프롬프트 인젝션을 짜내는 자동 레드팀 공격 성공률을 절반으로 낮췄다.</li>
+        <li><strong>현업 방해 최소화:</strong> Google 내부 개발자의 수천만 건 실제 작업 중 약 99%가 별도 중단 없이 통과했다.</li>
+      </ul>
+
+      <h2>왜 중요한가</h2>
+      <p>단순 프롬프트·응답 필터링만으로는 다단계 도구를 호출하는 에이전트를 지키기 어렵다. 일상 작업은 조용히 넘기고, 낯선 외부 사이트로 데이터를 보내거나 저장하지 않은 파일을 지우는 고위험 행동만 멈춰 승인을 묻는 방식이 현실적인 방어 표준으로 자리 잡고 있다.</p>
+
+      <h2>어떻게 바뀌나</h2>
+      <p>Google은 이 감시기를 Google Antigravity의 Auto 모드(명령 실행·웹 링크 접근 등)와 Gemini 앱의 코드 실행 기능에 순차 적용하기 시작했다. 에이전트 자동화 범위를 넓히면서 보안 사고 부담을 줄이는 기반이 된다.</p>
+    </div>
+  </div>
+</body>
+</html>
