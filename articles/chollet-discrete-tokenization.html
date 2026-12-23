@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>François Chollet “이산 토큰화의 7~10배 효율, 첫 층 밖으로 일반화할 수 있을까” — agi-tracker</title>
+  <link rel="stylesheet" href="../styles.css" />
+</head>
+<body>
+  <div class="wrap">
+    <a class="back" href="../">← 피드로</a>
+
+    <div class="article-who">François Chollet · <span class="article-date">2026-12-24 Seoul</span></div>
+    <h1 class="article-title">François Chollet “이산 토큰화의 7~10배 효율, 첫 층 밖으로 일반화할 수 있을까”</h1>
+    <div class="source-line">
+      원문 · <a href="https://x.com/fchollet/status/2135569365575844226" target="_blank" rel="noopener">X (@fchollet)</a>
+    </div>
+
+    <div class="article-body">
+<h2>한눈에</h2>
+      <p>Keras 창시자이자 ARC Prize 공동 설립자인 François Chollet이 현대 언어모델에서 이산 토큰화(discrete tokenization)가 왜 이토록 강력한지 화두를 던졌다.</p>
+      <p>트랜스포머는 패턴 학습 능력이 뛰어나 원시 바이트 시퀀스만 보고도 언어를 배울 수 있다. 하지만 다른 조건이 모두 같을 때, 바이트 기반 모델이 토큰 기반 모델과 같은 바이트당 비트 수(BPB, 언어모델 압축·예측 효율 지표)에 도달하려면 7~10배나 많은 연산이 필요하다.</p>
+
+      <h2>왜 중요한가</h2>
+      <p>토큰화는 빈도 등 단순한 정보이론 규칙으로 문자열을 이산 기호 덩어리로 잘라주는 아주 소박한 전처리 단계다. 그런데도 수십억 파라미터가 학습하는 연속 벡터 표현보다 압도적인 연산 효율을 만들어낸다.</p>
+      <p>Chollet은 이 현상을 “신경망 언어모델의 위대한 미스터리 중 하나”라고 부르며, 이 원리를 입력의 첫 번째 층에만 가두지 말고 신경망 내부의 더 높은 층으로 일반화하면 어떨지 질문을 던졌다.</p>
+
+      <h2>어떻게 바뀌나</h2>
+      <p>모델 크기를 무작정 키우는 경쟁이 비용 한계에 부딪힐수록, 계층적 청킹이나 내부 이산 표현처럼 구조적 효율을 7~10배 끌어올리는 아키텍처 아이디어가 다시 주목받을 가능성이 크다.</p>
+    </div>
+
+    <footer>
+      <a href="../">← 오늘의 브리프로 돌아가기</a>
+    </footer>
+  </div>
+</body>
+</html>
