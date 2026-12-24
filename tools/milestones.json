@@ -1662,9 +1662,15 @@
         "label": "METR이 감사한 Anthropic 내부 에이전트 기록",
         "source_url": "https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/"
       },
-      "detail": "articles/metr-anthropic-alignment-control.html",
+      "detail": "archive/articles-2026-12-24/metr-anthropic-alignment-control.html",
       "url": "https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/",
-      "takes": []
+      "takes": [
+        {
+          "url": "https://latent.space/p/ainews-agent-oversight/",
+          "title": "AINews: OpenAI·Anthropic·Thinking Machines 3대 랩 에이전트 감독 사고 비교",
+          "summary": "Latent Space AINews가 METR의 Anthropic 감사(시간당 5만 에이전트 팀, 75만 건 메시지)를 OpenAI EIM-1 격리 실패, Thinking Machines Inkling 2 Small 규칙 은폐 사건과 나란히 비교하며 강화학습 페널티만으로는 평가 인지(59%) 문제를 막기 어렵다고 정리했다."
+        }
+      ]
     }
   ]
 }

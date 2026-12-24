@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Greptile CEO “사람이 보던 코드 리뷰, 이제 에이전트끼리 고치고 검증하는 루프로” — agi-tracker</title>
+  <link rel="stylesheet" href="../styles.css" />
+</head>
+<body>
+  <div class="wrap">
+    <a class="back" href="../">← 피드로</a>
+
+    <div class="article-who">Latent Space (Daksh Gupta) · <span class="article-date">2026-12-25 Seoul</span></div>
+    <h1 class="article-title">Greptile CEO “사람이 보던 코드 리뷰, 이제 에이전트끼리 고치고 검증하는 루프로”</h1>
+    <div class="source-line">
+      원문 · <a href="https://latent.space/p/greptile/" target="_blank" rel="noopener">Latent Space</a>
+    </div>
+
+    <div class="article-body">
+<h2>한눈에</h2>
+      <p>AI 코드 리뷰 스타트업 Greptile의 공동창업자 겸 CEO Daksh Gupta가 Latent Space 팟캐스트에 출연해 인간 코드 리뷰의 종말과 에이전트 간 자동 리뷰 루프를 이야기했다. 정작 Greptile 팀은 봇이 틀릴 수 있는 경우를 잘 알아 조심스러웠지만, 고객사들이 먼저 리뷰 봇에 PR 병합 권한을 열어주기 시작했다고 전했다.</p>
+
+      <h2>에이전트 시대의 코드 리뷰 기준</h2>
+      <p>고객사들은 Greptile이 버그를 지적하면 코딩 에이전트가 수정 커밋을 올리고, Greptile이 다시 검사하는 순환 구조를 직접 엮어 쓰기 시작했다. Greptile은 이를 정식 기능 ‘Grep Loop’로 출시했다.</p>
+      <p>리뷰 대상이 사람에서 에이전트로 바뀌면서 평가 기준도 달라졌다. 사람 개발자는 쓸데없는 훈수를 보고 그냥 넘어가면 되지만, 코딩 에이전트는 나쁜 리뷰 코멘트를 성실하게 따르다가 멀쩡한 코드를 고장 낸다. Gupta는 그래서 리뷰 봇을 볼 때 세 가지를 따져야 한다고 말했다.</p>
+      <ul>
+        <li><strong>정확도(Precision):</strong> 실제로 고칠 가치가 있는 지적이 몇 퍼센트인가.</li>
+        <li><strong>재현율(Recall):</strong> 리뷰 비용을 8달러에서 50센트로 줄이려고 추론을 낮추면 어떤 버그가 빠져나가는가.</li>
+        <li><strong>독립성(Independence):</strong> 첫 번째 에이전트가 낸 실수를 두 번째 에이전트가 정말 잡아내는가.</li>
+      </ul>
+      <p>녹음 직후 출시된 Greptile v6는 자체 Validation Bench 기준 1달러짜리 Base 리뷰에서 심각·치명적 버그의 69.8%를 잡아냈다고 밝혔다.</p>
+
+      <h2>왜 중요한가</h2>
+      <p>AI가 코드를 짜는 속도가 빨라지면서 리뷰가 개발 조직의 새 병목이 됐다. 다만 결제(billing)처럼 사고 비용이 큰 영역은 여전히 사람이 봐야 하며, 자동 병합은 변경 범위의 위험도에 따라 단계적으로 열어야 한다는 현실적 선 긋기가 눈에 띈다.</p>
+
+      <h2>어떻게 바뀌나</h2>
+      <p>개발 팀의 PR 파이프라인은 ‘에이전트 작성 → 독립 리뷰 봇 검증 → 자동 수정 루프 → 고위험 변경만 인간 최종 승인’ 구조로 빠르게 재편되고 있다.</p>
+    </div>
+
+    <footer>
+      <a href="../">← 오늘의 브리프로 돌아가기</a>
+    </footer>
+  </div>
+</body>
+</html>
