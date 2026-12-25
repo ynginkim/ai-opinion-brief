@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Omar Khattab “복잡한 기업 업무에서 단일 벡터 RAG의 한계는 7년 전 이미 증명” — agi-tracker</title>
+  <link rel="stylesheet" href="../styles.css" />
+</head>
+<body>
+  <div class="wrap">
+    <a class="back" href="../">← 피드로</a>
+
+    <div class="article-who">Omar Khattab (MIT · ColBERT) · <span class="article-date">2026-12-26 Seoul</span></div>
+    <h1 class="article-title">Omar Khattab “복잡한 기업 업무에서 단일 벡터 RAG의 한계는 7년 전 이미 증명”</h1>
+    <div class="source-line">
+      원문 · <a href="https://x.com/lateinteraction/status/2136547277099413934" target="_blank" rel="noopener">X (@lateinteraction)</a>
+    </div>
+
+    <div class="article-body">
+      <h2>한눈에</h2>
+      <p>엔터프라이즈 AI 구축 현장을 공유한 Mark Ajzenstadt의 글이 화제가 되자, 다중 벡터 검색 모델 ColBERT를 만든 Omar Khattab이 짧은 촌평을 남겼다. Ajzenstadt는 포춘 500 기업 실무에서 범용 벡터 검색 RAG(검색 증강 생성)가 복잡한 업무 흐름에서 벽에 부딪히고 있다고 전했다.</p>
+      <p>이에 Khattab은 7년 전인 2019년 12월에 마무리한 SIGIR 논문(ColBERT, 현재 인용 4,000회 이상)이 단일 벡터 검색이 왜 부정확하고 불필요한지 이미 보여줬는데도 수많은 팀이 여전히 그 방식에 매달린다고 꼬집었다.</p>
+
+      <h2>기업 현장에서 넘어가는 대안</h2>
+      <p>Ajzenstadt가 전한 포춘 500 현장의 대안은 ‘실행 중 즉시 검색(just-in-time retrieval)’이다. 문서를 뭉뚱그려 하나의 임베딩 벡터로 압축해 두는 대신, 코드의 추상 구문 트리(AST) 그래프와 도메인 지식 그래프 위에서 에이전트가 작업 도중 필요한 스키마와 업무 규칙 조각만 정확히 꺼내 쓰는 방식이다.</p>
+      <p>함께 언급된 기업용 에이전트 운영 패턴도 눈에 띈다. 부서별 개별 연동 대신 감사된 단일 사내 MCP 도구 레지스트리를 두고, 백그라운드 상시 에이전트는 자격 증명 없는 샌드박스·2주간의 그림자 실행(DRY_RUN)·실제 과거 사례 기반 평가 세트를 필수 관문으로 삼고 있다는 것이다.</p>
+
+      <h2>왜 중요한가</h2>
+      <p>긴 문서를 단일 벡터 하나로 압축하면 세부 조건, 코드 심볼, 예외 규칙이 쉽게 뭉개진다. 에이전트가 단순 질의응답을 넘어 실제 업무 상태를 변경하는 단계로 갈수록, 검색 단계의 미세한 누락이 곧장 장애로 이어진다.</p>
+
+      <h2>어떻게 바뀌나</h2>
+      <p>기업용 에이전트 검색 계층은 단순 벡터 DB 일변도에서 벗어나, ColBERT 같은 후기 상호작용(late interaction) 다중 벡터 검색과 구조화된 코드·지식 그래프 조회를 조합하는 방향으로 재편되고 있다.</p>
+    </div>
+
+    <footer>
+      <a href="../">← 오늘의 브리프로 돌아가기</a>
+    </footer>
+  </div>
+</body>
+</html>

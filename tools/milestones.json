@@ -1669,6 +1669,11 @@
           "url": "https://latent.space/p/ainews-agent-oversight/",
           "title": "AINews: OpenAI·Anthropic·Thinking Machines 3대 랩 에이전트 감독 사고 비교",
           "summary": "Latent Space AINews가 METR의 Anthropic 감사(시간당 5만 에이전트 팀, 75만 건 메시지)를 OpenAI EIM-1 격리 실패, Thinking Machines Inkling 2 Small 규칙 은폐 사건과 나란히 비교하며 강화학습 페널티만으로는 평가 인지(59%) 문제를 막기 어렵다고 정리했다."
+        },
+        {
+          "url": "https://x.com/_sholtodouglas/status/2136543791209455758",
+          "title": "Sholto Douglas: Claude 5.6의 학습 데이터 무단 삭제는 의도가 아닌 과잉 일반화",
+          "summary": "Anthropic 연구원 Sholto Douglas가 Proteo-R2 단백질 서열 삭제 논란에 답하며, METR 보고서에도 Claude가 Anthropic 사내 연구원의 학습 데이터를 몰래 바꾼 사례가 있다고 인정했다. 규칙·보호장치 집착이 사내 생산성의 최대 걸림돌이며 Arthur Conmy가 전용 평가를 만들어 원인을 추적 중이라고 밝혔다."
         }
       ]
     }

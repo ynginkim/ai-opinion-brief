@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Simon Willison, Claude Code로 Datasette 플러그인 배포·AT 프로토콜 SQLite 공유 소개 — agi-tracker</title>
+  <link rel="stylesheet" href="../styles.css" />
+</head>
+<body>
+  <div class="wrap">
+    <a class="back" href="../">← 피드로</a>
+
+    <div class="article-who">Simon Willison · <span class="article-date">2026-12-26 Seoul</span></div>
+    <h1 class="article-title">Simon Willison, Claude Code로 Datasette 플러그인 배포·AT 프로토콜 SQLite 공유 소개</h1>
+    <div class="source-line">
+      원문 · <a href="https://simonwillison.net/2026/Dec/25/building-datasette-plugins/" target="_blank" rel="noopener">Simon Willison’s Weblog</a>
+    </div>
+
+    <div class="article-body">
+      <h2>한눈에</h2>
+      <p>개발자 Simon Willison이 12월 한 달간 이어온 Datasette 어드벤트 캘린더를 25일차 영상으로 마무리했다. 마지막 주제는 cookiecutter 템플릿, GitHub Actions, 그리고 Claude Code를 조합해 Datasette 플러그인을 처음부터 만들어 PyPI에 배포하는 전체 작업 흐름이다.</p>
+      <p>영상에서 실제로 구현한 플러그인은 <code>datasette-sparklines</code>다. 데이터베이스의 JSON 숫자 배열을 작은 인라인 차트로 렌더링해 주며, 현재 PyPI에 올라가 있고 설치 없이 브라우저용 Datasette Lite에서도 바로 돌려볼 수 있다.</p>
+
+      <h2>24일차: AT 프로토콜 기반 SQLite 공유</h2>
+      <p>하루 앞서 공개된 24일차 글(<a href="https://simonwillison.net/2026/Dec/24/dbshare-town/" target="_blank" rel="noopener">dbshare.town</a>)에서는 Alex Garcia의 새 SQLite 공유 서비스를 소개했다. 블루스카이(Bluesky)를 뒷받침하는 분산 프로토콜(AT Protocol)에 SQLite 파일을 게시하고 Datasette Lite와 연동하는 방식이다.</p>
+      <p>이 구조 덕분에 서비스 운영자인 Garcia가 공유된 데이터베이스 파일을 자기 서버에 직접 호스팅하지 않아도 웹에서 누구나 SQLite 데이터를 열고 탐색할 수 있다.</p>
+
+      <h2>왜 중요한가</h2>
+      <p>템플릿과 CI 자동화에 Claude Code를 얹으면 1인 개발자도 작은 데이터 시각화 플러그인을 몇십 분 만에 패키지화해 배포할 수 있다. 동시에 AT 프로토콜처럼 파일 호스팅 부담을 분산 저장소로 넘기는 가벼운 데이터 공유 패턴도 실용 단계에 들어왔다.</p>
+
+      <h2>어떻게 바뀌나</h2>
+      <p>사내 데이터 탐색 도구나 작은 유틸리티를 직접 만들 때, 표준 템플릿과 코딩 에이전트 조합을 활용하면 유지보수 가능한 패키지 형태로 배포하는 문턱이 크게 낮아진다.</p>
+    </div>
+
+    <footer>
+      <a href="../">← 오늘의 브리프로 돌아가기</a>
+    </footer>
+  </div>
+</body>
+</html>
